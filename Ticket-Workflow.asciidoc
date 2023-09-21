@@ -1,0 +1,66 @@
+This page defines how the Github ticket labels work together and fit into an overall workflow.
+
+## Source Labeling
+
+When creating a new ticket, one of the following labels should be applied to distinguish the source and purpose of the ticket:
+
+https://github.com/nasa-ammos/anms/labels/bug[bug]::
+Used to indicate that the ticket represents a misbehavior of the ANMS or the inability to achieve a specific goal that is a system requirement.
+Any behavior that results in loss of user-input data, including lack of user acknowledgement, can be considered a bug.
+A behavior which is unexpected but correct is considered an _enhancement_.
+https://github.com/nasa-ammos/anms/labels/enhancement[enhancement]::
+Used to indicate that the ticket represents a desired improvement of the ANMS, or a behavior which violates the https://en.wikipedia.org/wiki/Principle_of_least_astonishment[Principle of least surprise] and is confusing.
+https://github.com/nasa-ammos/anms/labels/documentation[documentation]::
+Used to indicate that the ticket represents a deviation of actual behavior from internally-documented behavior.
+This applies to software source comments only, issues in the ANMS Product Guide or User Guide are managed in a separate repository https://github.com/NASA-AMMOS/anms-docs[anms-docs].
+
+## Triage Labeling
+
+Once a ticket has been added, it must be examined and have https://en.wikipedia.org/wiki/Software_bug#Bug_management[triage labels] applied to it to enable later filtering.
+Different labels are used for different triage and filtering aspects, as described below.
+
+### Severity Labels
+
+The severity labels are taken from the NASA _MGSS Implementation and Maintenance Task Requirements_ (MIMTaR) document with names and detailed definitions as follows:
+
+https://github.com/nasa-ammos/anms/labels/CRIT-1[CRIT-1] Critical::
+Defect makes the software unusable for mission operations.
+https://github.com/nasa-ammos/anms/labels/CRIT-1[CRIT-2] Major::
+Defect has significant impact on usability of delivered software for mission operations.
+User experience is difficult and/or cumbersome.
+Workaround available is arduous.
+https://github.com/nasa-ammos/anms/labels/CRIT-1[CRIT-3] Moderate::
+Defect has moderate to mild impact on usability of delivered software for mission operations.
+User experience is degraded but workable.
+https://github.com/nasa-ammos/anms/labels/CRIT-1[CRIT-4] Minor::
+Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software.
+
+### Feedback Labels
+
+For tickets which are not assigned to a release milestone, or when tickets need additional reporter feedback, the following labels can be applied:
+
+https://github.com/nasa-ammos/anms/labels/question[question]::
+Used to indicate that the reporter needs to answer a question in the ticket comment before more work can be done on the issue.
+https://github.com/nasa-ammos/anms/labels/help%20wanted[help wanted]::
+Used to indicate that the developer attention is needed to analyze some detail in the ticket before more work can be done on the issue.
+
+## Closure Disposition Labels
+
+One of the following labels are applied when the ticket is closed:
+
+https://github.com/nasa-ammos/anms/labels/duplicate[duplicate]::
+This means the ticket is reporting an identical behavior or misbehavior to another ticket.
+Higher-numbered tickets are always the duplicate of the lower-numbered original ticket.
+The original ticket is linked-to for reference in a comment on the duplicate.
+https://github.com/nasa-ammos/anms/labels/invalid[invalid]::
+This means that the reported misbehavior was not due to a software problem, but possibly an environmental or configuration issue.
+https://github.com/nasa-ammos/anms/labels/wontfix[wontfix]::
+This means that the reported misbehavior is a valid bug, but that a decision has been made to not address the issue.
+The ticket may be reopened at a later time or left closed.
+
+## Release Milestone Assignment
+
+Separate from labels on a ticket, there is a single milestone field which can be used to assign a ticket to a specific planned release milestone.
+When a ticket is assigned to a milestone, that means that work is expected to be done for that issue to be resolved for that release.
+Snapshots of milestone assignments are made in _release plans_ at the start of each development cycle and used as a baseline for what changes will be in that release.
+Each release plan is documented as a separate wiki paged named similar to "ANMSv1.1 Release Plan".
