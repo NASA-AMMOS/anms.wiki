@@ -1,6 +1,6 @@
 This page defines how the Github ticket labels work together and fit into an overall workflow.
 
-## Source Labeling
+# Source Labeling
 
 When creating a new ticket, one of the following labels should be applied to distinguish the source and purpose of the ticket:
 
@@ -14,12 +14,12 @@ https://github.com/nasa-ammos/anms/labels/documentation[documentation]::
 Used to indicate that the ticket represents a deviation of actual behavior from internally-documented behavior.
 This applies to software source comments only, issues in the ANMS Product Guide or User Guide are managed in a separate repository https://github.com/NASA-AMMOS/anms-docs[anms-docs].
 
-## Triage Labeling
+# Triage Labeling
 
 Once a ticket has been added, it must be examined and have https://en.wikipedia.org/wiki/Software_bug#Bug_management[triage labels] applied to it to enable later filtering.
 Different labels are used for different triage and filtering aspects, as described below.
 
-### Severity Labels
+## Severity Labels
 
 The severity labels are taken from the NASA _MGSS Implementation and Maintenance Task Requirements_ (MIMTaR) document with names and detailed definitions as follows:
 
@@ -35,7 +35,7 @@ User experience is degraded but workable.
 https://github.com/nasa-ammos/anms/labels/CRIT-1[CRIT-4] Minor::
 Defect means software does not work as originally intended, but the defect has little impact on the usability of the delivered software.
 
-### Feedback Labels
+## Feedback Labels
 
 For tickets which are not assigned to a release milestone, or when tickets need additional reporter feedback, the following labels can be applied:
 
@@ -44,7 +44,7 @@ Used to indicate that the reporter needs to answer a question in the ticket comm
 https://github.com/nasa-ammos/anms/labels/help%20wanted[help wanted]::
 Used to indicate that the developer attention is needed to analyze some detail in the ticket before more work can be done on the issue.
 
-## Closure Disposition Labels
+# Closure Disposition Labels
 
 One of the following labels are applied when the ticket is closed:
 
@@ -58,24 +58,24 @@ https://github.com/nasa-ammos/anms/labels/wontfix[wontfix]::
 This means that the reported misbehavior is a valid bug, but that a decision has been made to not address the issue.
 The ticket may be reopened at a later time or left closed.
 
-## Release Markings
+# Release Markings
 
 The following other fields of a ticket indicate how it is progressing through the workflow.
 
-### Milestone
+## Milestone
 
 Separate from labels on a ticket, there is a single milestone field which can be used to assign a ticket to a specific planned release milestone.
 When a ticket is assigned to a milestone, that means that work is expected to be done for that issue to be resolved for that release.
 Snapshots of milestone assignments are made in _release plans_ at the start of each development cycle and used as a baseline for what changes will be in that release.
 Each release plan is documented as a separate wiki paged named similar to "ANMSv1.1 Release Plan".
 
-### Assignees
+## Assignees
 
 Once a ticket has been accepted into a milestone, a developer is assigned to the ticket to make changes.
 Any ticket assigned to a milestone but without an assignee is in the backlog for that milestone.
 After adding assignees and work begins, the project status will change to "In Progress" and the assignee is the person currently working the ticket.
 
-### Project Status
+## Project Status
 
 All of the tickets in the ANMS are marked for the https://github.com/orgs/NASA-AMMOS/projects/8[ANMS Project] to allow status views on the work.
 When tickets are first added to a milestone, their status begins as "Todo".
