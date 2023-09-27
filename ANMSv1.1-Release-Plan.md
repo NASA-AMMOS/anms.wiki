@@ -52,14 +52,50 @@ TBD
 
 ## Commitments
 
+No specific issues.
+
 ## Improvements
+
+Specific issues:
+* [#54 Agent details modal](../../issues/54)
+* [#55 Move agent management controls into modal](../../issues/55)
+* [#56 Filter ARI builder input on "ctrl"](../../issues/56)
 
 ## Defect Repairs
 
+Specific issues:
+* [#2 nm adding reports to ctlr table](../../issues/2)
+* [#11 ION NM fails to handle hex string with blank space](../../issues/11)
+* [#22 dedicated component builders](../../issues/22)
+* [#23 Improve accessibility of UI](../../issues/23)
+* [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../../issues/29)
+* [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../../issues/41)
+
 ## Sustaining Activities
+
+Specific issues:
+* [#52 Update RHEL version for AMMOS compatibility](../../issues/52)
+* [#53 Update docker and docker compose for support compatibility](../../issues/53)
 
 ## Documentation
 
+No specific issues.
+
 ## Other
+
+No specific issues.
+
+# Last Approved Release Line Items
+
+This table counts tickets in earlier revisions of this Release Plan.
+
+|  | First Approval | At TRR | At DDR
+|--|--|--|--
+| Commitments | 
+| Improvements | 
+| Defect Repairs | 
+| Sustaining Activities | 
+| Documentation | 
+| Other | 
 
 # Release Plan Revision
