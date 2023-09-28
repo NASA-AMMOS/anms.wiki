@@ -1,5 +1,7 @@
 This document conforms to the MGSS Dynamic Release Planning Definition and Process.
 
+The associated repository milestones are [ANMSv1.1](../../milestone/2) and [CAMPv2.1.0](../../../anms-camp/milestone/1).
+
 # Identification of Products
 
 | AMMOS Configuration ID | Program Set Name | Program Set Version Number
@@ -35,7 +37,7 @@ No deviations are planned.
 
 # Delivery Risks
 
-No risks have been identified.
+Some of the UI changes are based on initial user feedback and need prototyping to settle on a detailed design.
 
 # Release Activities
 
