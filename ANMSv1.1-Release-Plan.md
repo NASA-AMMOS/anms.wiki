@@ -1,6 +1,8 @@
 This document conforms to the MGSS Dynamic Release Planning Definition and Process.
 
-The associated repository milestones are [ANMSv1.1](../../milestone/2) and [CAMPv2.1.0](../../../anms-camp/milestone/1).
+The associated repository milestones are [ANMS v1.1](../../milestone/2) 
+and [ACE v1.0.1](../../../anms-ace/milestone/1)
+and [CAMP v2.1.0](../../../anms-camp/milestone/1).
 
 # Identification of Products
 
