@@ -50,7 +50,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-TBD
+Hours allocated: TBD
+
+Hours available: TBD
+
+Margin: TBD
 
 # Current Release Line Items
 
@@ -80,6 +84,11 @@ Specific issues:
 Specific issues:
 * [#52 Update RHEL version for AMMOS compatibility](../../issues/52)
 * [#53 Update docker and docker compose for support compatibility](../../issues/53)
+* [#57 Fix Code scanning issue Set number 1](../../issues/57)
+* [#58 Fix Code scanning issue Set number 2](../../issues/58)
+* [#59 Fix Code scanning issue Set number 3](../../issues/59)
+* [#60 Fix Code scanning issue Set number 4](../../issues/60)
+* [#61 Fix Code scanning issue Set number 5](../../issues/61)
 
 ## Documentation
 
