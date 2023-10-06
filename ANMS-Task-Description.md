@@ -11,7 +11,7 @@ The Asynchronous Network Management System (ANMS) is a toolset with a graphical 
 The ANMS is deployed to a single RedHat Enterprise Linux (RHEL) host via Docker containers managed by a Docker Compose [configuration](../blob/main/docker-compose.yml).
 The compose configuration pulls its environment from an associated `.env` file used to parameterize the deployment.
 
-All of the host configuration can itself be managed by a Puppet module [anms](../main/puppet/modules/anms) with an example of a simple deployment with default options in [site.pp manifest](../main/puppet/manifests/site.pp).
+All of the host configuration can itself be managed by a Puppet module [anms](../blob/main/puppet/modules/anms) with an example of a simple deployment with default options in [site.pp manifest](../blob/main/puppet/manifests/site.pp).
 
 ## Software Dependencies
 
