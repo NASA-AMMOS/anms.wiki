@@ -68,6 +68,7 @@ Specific issues:
 * [#54 Agent details modal](../../issues/54)
 * [#55 Move agent management controls into modal](../../issues/55)
 * [#56 Filter ARI builder input on "ctrl"](../../issues/56)
+* [CAMP #2 C headers don't have C++ extern wrapper](../../../anms-camp/issues/2)
 
 ## Defect Repairs
 
@@ -92,7 +93,9 @@ Specific issues:
 
 ## Documentation
 
-No specific issues.
+Specific issues:
+* [ACE #3 Add environment uses to the CLI tool doc](../../../anms-ace/issues/3)
+* [CAMP #4 Add environment uses to the CLI tool doc](../../../anms-camp/issues/4)
 
 ## Other
 
@@ -112,3 +115,4 @@ This table counts tickets in earlier revisions of this Release Plan.
 | Other | 
 
 # Release Plan Revision
+
