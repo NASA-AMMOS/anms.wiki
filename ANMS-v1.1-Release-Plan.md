@@ -1,8 +1,8 @@
 This document conforms to the MGSS Dynamic Release Planning Definition and Process.
 
-The associated repository milestones are [ANMS v1.1](../../milestone/2) 
-and [ACE v1.0.1](../../../anms-ace/milestone/1)
-and [CAMP v2.1.0](../../../anms-camp/milestone/1).
+The associated repository milestones are [ANMS v1.1](../milestone/2) 
+and [ACE v1.0.1](../../anms-ace/milestone/1)
+and [CAMP v2.1.0](../../anms-camp/milestone/1).
 
 # Identification of Products
 
@@ -66,36 +66,36 @@ No specific issues.
 
 Specific issues:
 * [#54 Agent details modal](../../issues/54)
-* [#55 Move agent management controls into modal](../../issues/55)
-* [#56 Filter ARI builder input on "ctrl"](../../issues/56)
-* [CAMP #2 C headers don't have C++ extern wrapper](../../../anms-camp/issues/2)
+* [#55 Move agent management controls into modal](../issues/55)
+* [#56 Filter ARI builder input on "ctrl"](../issues/56)
+* [CAMP #2 C headers don't have C++ extern wrapper](../../anms-camp/issues/2)
 
 ## Defect Repairs
 
 Specific issues:
-* [#2 nm adding reports to ctlr table](../../issues/2)
-* [#11 ION NM fails to handle hex string with blank space](../../issues/11)
-* [#22 dedicated component builders](../../issues/22)
-* [#23 Improve accessibility of UI](../../issues/23)
-* [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../../issues/29)
-* [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../../issues/41)
+* [#2 nm adding reports to ctlr table](../issues/2)
+* [#11 ION NM fails to handle hex string with blank space](../issues/11)
+* [#22 dedicated component builders](../issues/22)
+* [#23 Improve accessibility of UI](../issues/23)
+* [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../issues/29)
+* [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../issues/41)
 
 ## Sustaining Activities
 
 Specific issues:
-* [#52 Update RHEL version for AMMOS compatibility](../../issues/52)
-* [#53 Update docker and docker compose for support compatibility](../../issues/53)
-* [#57 Fix Code scanning issue Set number 1](../../issues/57)
-* [#58 Fix Code scanning issue Set number 2](../../issues/58)
-* [#59 Fix Code scanning issue Set number 3](../../issues/59)
-* [#60 Fix Code scanning issue Set number 4](../../issues/60)
-* [#61 Fix Code scanning issue Set number 5](../../issues/61)
+* [#52 Update RHEL version for AMMOS compatibility](../issues/52)
+* [#53 Update docker and docker compose for support compatibility](../issues/53)
+* [#57 Fix Code scanning issue Set number 1](../issues/57)
+* [#58 Fix Code scanning issue Set number 2](../issues/58)
+* [#59 Fix Code scanning issue Set number 3](../issues/59)
+* [#60 Fix Code scanning issue Set number 4](../issues/60)
+* [#61 Fix Code scanning issue Set number 5](../issues/61)
 
 ## Documentation
 
 Specific issues:
-* [ACE #3 Add environment uses to the CLI tool doc](../../../anms-ace/issues/3)
-* [CAMP #4 Add environment uses to the CLI tool doc](../../../anms-camp/issues/4)
+* [ACE #3 Add environment uses to the CLI tool doc](../../anms-ace/issues/3)
+* [CAMP #4 Add environment uses to the CLI tool doc](../../anms-camp/issues/4)
 
 ## Other
 
