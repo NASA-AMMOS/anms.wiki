@@ -64,7 +64,7 @@ No specific issues.
 
 ## Improvements
 
-Specific issues:
+Specific issues with `enhancement` label:
 * [#54 Agent details modal](../../issues/54)
 * [#55 Move agent management controls into modal](../issues/55)
 * [#56 Filter ARI builder input on "ctrl"](../issues/56)
@@ -72,7 +72,7 @@ Specific issues:
 
 ## Defect Repairs
 
-Specific issues:
+Specific issues with `bug` label:
 * [#2 nm adding reports to ctlr table](../issues/2)
 * [#11 ION NM fails to handle hex string with blank space](../issues/11)
 * [#22 dedicated component builders](../issues/22)
@@ -82,7 +82,7 @@ Specific issues:
 
 ## Sustaining Activities
 
-Specific issues:
+Specific issues with `sustainment` label:
 * [#52 Update RHEL version for AMMOS compatibility](../issues/52)
 * [#53 Update docker and docker compose for support compatibility](../issues/53)
 * [#57 Fix Code scanning issue Set number 1](../issues/57)
@@ -93,7 +93,7 @@ Specific issues:
 
 ## Documentation
 
-Specific issues:
+Specific issues with `documentation` label:
 * [ACE #3 Add environment uses to the CLI tool doc](../../anms-ace/issues/3)
 * [CAMP #4 Add environment uses to the CLI tool doc](../../anms-camp/issues/4)
 
