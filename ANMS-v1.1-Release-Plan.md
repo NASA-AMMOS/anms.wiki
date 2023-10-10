@@ -52,7 +52,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 Hours allocated: TBD
 
-Hours available: TBD
+Hours available: 455 total staff
 
 Margin: TBD
 
