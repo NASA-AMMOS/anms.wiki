@@ -25,7 +25,7 @@ This will affect users from the DSN exercising the ANMS for their DTN roll-out.
 
 # Controlling Documents
 
-The following documents are being used for this release:
+In addition to the JPL-managed [MGSS Controlling and Reference Documents](https://wiki.jpl.nasa.gov/display/MGSS/MGSS+Controlling+and+Reference+Documents), the following documents are being used for this release:
 
 | Title | Document Number
 |--|--
