@@ -68,9 +68,9 @@ Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#54 Agent details modal](../../issues/54) |  | TBD | no
-| [#55 Move agent management controls into modal](../issues/55) |  | TBD | no
-| [#56 Filter ARI builder input on "ctrl"](../issues/56) |  | TBD | no
+| [#54 Agent details modal](../issues/54) |  | 32 | no
+| [#55 Move agent management controls into modal](../issues/55) |  | 32 | no
+| [#56 Filter ARI builder input on "ctrl"](../issues/56) |  | 8 | no
 | [CAMP #2 C headers don't have C++ extern wrapper](../../anms-camp/issues/2) |  | 1 | no
 
 ## Defect Repairs
@@ -79,12 +79,12 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#2 nm adding reports to ctlr table](../issues/2) |  | TBD | no
-| [#11 ION NM fails to handle hex string with blank space](../issues/11) |  | TBD | no
-| [#22 dedicated component builders](../issues/22) |  | TBD | no
-| [#23 Improve accessibility of UI](../issues/23) |  | TBD | no
-| [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../issues/29) |  | TBD | no
-| [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../issues/41) |  | TBD | no
+| [#2 nm adding reports to ctlr table](../issues/2) |  | 16 | no
+| [#11 ION NM fails to handle hex string with blank space](../issues/11) |  | 8 | no
+| [#22 dedicated component builders](../issues/22) |  | 48 | no
+| [#23 Improve accessibility of UI](../issues/23) |  | 16 | no
+| [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../issues/29) |  | 16 | no
+| [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../issues/41) |  | 16 | no
 
 ## Sustaining Activities
 
@@ -94,11 +94,11 @@ Specific issues with `sustainment` label:
 |--|--|--|--
 | [#52 Update RHEL version for AMMOS compatibility](../issues/52) |  | 16 | no
 | [#53 Update docker and docker compose for support compatibility](../issues/53) |  | 6 | no
-| [#57 Fix Code scanning issue Set number 1](../issues/57) |  | TBD | yes
-| [#58 Fix Code scanning issue Set number 2](../issues/58) |  | TBD | yes
-| [#59 Fix Code scanning issue Set number 3](../issues/59) |  | TBD | yes
-| [#60 Fix Code scanning issue Set number 4](../issues/60) |  | TBD | yes
-| [#61 Fix Code scanning issue Set number 5](../issues/61) |  | TBD | yes
+| [#57 Fix Code scanning issue Set number 1](../issues/57) |  | 8 | yes
+| [#58 Fix Code scanning issue Set number 2](../issues/58) |  | 8 | yes
+| [#59 Fix Code scanning issue Set number 3](../issues/59) |  | 8 | yes
+| [#60 Fix Code scanning issue Set number 4](../issues/60) |  | 8 | yes
+| [#61 Fix Code scanning issue Set number 5](../issues/61) |  | 8 | yes
 
 ## Documentation
 
