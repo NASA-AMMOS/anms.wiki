@@ -50,11 +50,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: TBD
+Hours allocated: 257 sum
 
 Hours available: 455 total staff
 
-Margin: TBD
+Margin: 198 hours, 43%
 
 # Current Release Line Items
 
