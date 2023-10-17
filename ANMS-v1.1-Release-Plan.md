@@ -119,12 +119,12 @@ This table counts tickets in earlier revisions of this Release Plan.
 
 |  | First Approval | At TRR | At DDR
 |--|--|--|--
-| Commitments | 
-| Improvements | 
-| Defect Repairs | 
-| Sustaining Activities | 
-| Documentation | 
-| Other | 
+| Commitments | 0 |
+| Improvements | 4 |
+| Defect Repairs | 6 |
+| Sustaining Activities | 7 |
+| Documentation | 2 |
+| Other | 0 |
 
 # Release Plan Revision
 
