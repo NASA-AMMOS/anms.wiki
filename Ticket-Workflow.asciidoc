@@ -8,8 +8,14 @@ https://github.com/nasa-ammos/anms/labels/bug[bug]::
 Used to indicate that the ticket represents a misbehavior of the ANMS or the inability to achieve a specific goal that is a system requirement.
 Any behavior that results in loss of user-input data, including lack of user acknowledgement, can be considered a bug.
 A behavior which is unexpected but correct is considered an _enhancement_.
+
 https://github.com/nasa-ammos/anms/labels/enhancement[enhancement]::
 Used to indicate that the ticket represents a desired improvement of the ANMS, or a behavior which violates the https://en.wikipedia.org/wiki/Principle_of_least_astonishment[Principle of least surprise] and is confusing.
+
+https://github.com/nasa-ammos/anms/labels/sustainment[sustainment]::
+Used to indicate that the ticket represents a sustainment activity, such as updating external library versions or operating system base images.
+These are different than `enhancement` tickets because they are typically related to infrastructure and not user-visible changes.
+
 https://github.com/nasa-ammos/anms/labels/documentation[documentation]::
 Used to indicate that the ticket represents a deviation of actual behavior from internally-documented behavior.
 This applies to software source comments only, issues in the ANMS Product Guide or User Guide are managed in a separate repository https://github.com/NASA-AMMOS/anms-docs[anms-docs].
