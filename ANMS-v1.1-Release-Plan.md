@@ -117,6 +117,20 @@ No specific issues.
 
 This table counts tickets in earlier revisions of this Release Plan.
 
+|  | First Approval | At TRR | At DDR
+|--|--|--|--
+| Commitments | 0 |
+| Improvements | [54](https://github.com/NASA-AMMOS/anms/issues/54) |
+| | [55](https://github.com/NASA-AMMOS/anms/issues/55)
+| | [56](https://github.com/NASA-AMMOS/anms/issues/56)
+| | [CAMP 2](https://github.com/NASA-AMMOS/anms-camp/issues/2)
+| Defect Repairs | 6 |
+| Sustaining Activities | 7 |
+| Documentation | 2 |
+| Other | 0 |
+
+# Release Plan Revision
+
 |  | First Approval(MGSSAITS-1665) | At TRR | At DDR
 |--|--|--|--
 | Commitments | 0 |
@@ -125,6 +139,3 @@ This table counts tickets in earlier revisions of this Release Plan.
 | Sustaining Activities | 7 |
 | Documentation | 2 |
 | Other | 0 |
-
-# Release Plan Revision
-
