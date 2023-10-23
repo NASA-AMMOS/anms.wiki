@@ -117,7 +117,7 @@ No specific issues.
 
 This table counts tickets in earlier revisions of this Release Plan.
 
-|  | First Approval | At TRR | At DDR
+|  | First Approval(MGSSAITS-1665) | At TRR | At DDR
 |--|--|--|--
 | Commitments | 0 |
 | Improvements | 4 |
