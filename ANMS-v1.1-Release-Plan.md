@@ -137,8 +137,8 @@ This table counts tickets in earlier revisions of this Release Plan.
 | | [59](https://github.com/NASA-AMMOS/anms/issues/59)
 | | [60](https://github.com/NASA-AMMOS/anms/issues/60)
 | | [61](https://github.com/NASA-AMMOS/anms/issues/61)
-| Documentation |  [ACE #3 ](https://github.com/NASA-AMMOS/anms-ace/issues/3 |
-|[CAMP #4 ](https://github.com/NASA-AMMOS/anms-camp/issues/4)
+| Documentation |  [ACE #3 ](https://github.com/NASA-AMMOS/anms-ace/issues/3) |
+| | [CAMP #4 ](https://github.com/NASA-AMMOS/anms-camp/issues/4)
 | Other |  |
 
 # Release Plan Revision
