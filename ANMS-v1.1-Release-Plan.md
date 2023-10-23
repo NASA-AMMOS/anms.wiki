@@ -145,6 +145,6 @@ This table counts tickets in earlier revisions of this Release Plan.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval(MGSSAITS-1665) | 0 | 4 | 6 | 7 | 2 |0
+| First Approval (MGSSAITS-1665) | 0 | 4 | 6 | 7 | 2 |0
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
