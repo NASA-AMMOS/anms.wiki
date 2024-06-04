@@ -46,7 +46,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 | Milestone | Scheduled Date
 |--|--
 | Test Readiness Review | 6 June 2024
-| Delivery and Deployment Review | 26 August 2024
+| Delivery and Deployment Review | 22 August 2024
 
 # Work Resources and Margin
 
