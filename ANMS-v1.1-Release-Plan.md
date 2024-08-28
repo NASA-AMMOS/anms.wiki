@@ -119,19 +119,19 @@ This table counts tickets in earlier revisions of this Release Plan.
 
 |  | First Approval | At TRR | At DDR
 |--|--|--|--
-| Commitments | 0 |
-| Improvements | [54](https://github.com/NASA-AMMOS/anms/issues/54) |
+| Commitments | 0 | 0 | 0
+| Improvements | [54](https://github.com/NASA-AMMOS/anms/issues/54) | Add [113](https://github.com/NASA-AMMOS/anms/issues/113)
 | | [55](https://github.com/NASA-AMMOS/anms/issues/55)
 | | [56](https://github.com/NASA-AMMOS/anms/issues/56)
 | | [CAMP #2](https://github.com/NASA-AMMOS/anms-camp/issues/2)
-| Defect Repairs | [2](https://github.com/NASA-AMMOS/anms/issues/2)  |
-| | [11](https://github.com/NASA-AMMOS/anms/issues/11)
-| | [22](https://github.com/NASA-AMMOS/anms/issues/22)
-| | [23](https://github.com/NASA-AMMOS/anms/issues/23)
-| | [29](https://github.com/NASA-AMMOS/anms/issues/29)
-| | [41](https://github.com/NASA-AMMOS/anms/issues/41)
-| Sustaining Activities | [52](https://github.com/NASA-AMMOS/anms/issues/52)  |
-| | [53](https://github.com/NASA-AMMOS/anms/issues/53)
+| Defect Repairs | [2](https://github.com/NASA-AMMOS/anms/issues/2) | Add [5](https://github.com/NASA-AMMOS/anms/issues/5)
+| | [11](https://github.com/NASA-AMMOS/anms/issues/11) | Add [88](https://github.com/NASA-AMMOS/anms/issues/88)
+| | [22](https://github.com/NASA-AMMOS/anms/issues/22) | Add [94](https://github.com/NASA-AMMOS/anms/issues/94)
+| | [23](https://github.com/NASA-AMMOS/anms/issues/23) | Add [111](https://github.com/NASA-AMMOS/anms/issues/111)
+| | [29](https://github.com/NASA-AMMOS/anms/issues/29) | Add [116](https://github.com/NASA-AMMOS/anms/issues/116)
+| | [41](https://github.com/NASA-AMMOS/anms/issues/41) | Add [117](https://github.com/NASA-AMMOS/anms/issues/117)
+| Sustaining Activities | [52](https://github.com/NASA-AMMOS/anms/issues/52) | Add [51](https://github.com/NASA-AMMOS/anms/issues/51)
+| | [53](https://github.com/NASA-AMMOS/anms/issues/53) | Add [73](https://github.com/NASA-AMMOS/anms/issues/73)
 | | [57](https://github.com/NASA-AMMOS/anms/issues/57)
 | | [58](https://github.com/NASA-AMMOS/anms/issues/58)
 | | [59](https://github.com/NASA-AMMOS/anms/issues/59)
@@ -146,5 +146,5 @@ This table counts tickets in earlier revisions of this Release Plan.
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 4 | 6 | 7 | 2 |0
-| TRR |  |  |  |  |  |  |
-| DDR |  |  |  |  |  |  |
+| TRR | 0 | 4 | 6 | 9 | 2 | 0 |
+| DDR | 0 | 5 | 12 | 9 | 2 | 0 |
