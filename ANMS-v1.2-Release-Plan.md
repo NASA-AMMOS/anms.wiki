@@ -84,6 +84,8 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
+| [#121 no table generation](../issues/121) | | 16 | no
+| ... | | |
 | [#2 nm adding reports to ctlr table](../issues/2) |  | 16 | no
 | [#11 ION NM fails to handle hex string with blank space](../issues/11) |  | 8 | no
 | [#22 dedicated component builders](../issues/22) |  | 48 | no
