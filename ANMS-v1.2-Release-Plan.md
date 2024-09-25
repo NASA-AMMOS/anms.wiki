@@ -3,8 +3,8 @@ NOTE: This is the *draft* of the release plan which will be finished by the firs
 This document conforms to the MGSS Dynamic Release Planning Definition and Process.
 
 The associated repository milestones are [ANMS v1.2](../milestone/3) 
-and [ACE v1.0.1](../../anms-ace/milestone/1)
-and [CAMP v2.1.0](../../anms-camp/milestone/1). (need to update links to DTNMA ACE and CAMP repos)
+and [ACE v2.0.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/1)
+and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note the 01 January 2025 due date for the ACE and CAMP milestones. 
 
 # Identification of Products
 
@@ -48,10 +48,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 | Milestone | Scheduled Date
 |--|--
-| Test Readiness Review | ?
+| Test Readiness Review | 22 May 2025
 | Delivery and Deployment Review | 29 August 2025
 
 # Work Resources and Margin
+NOTE: Delete this section?
 
 Hours allocated: ? sum
 
@@ -65,18 +66,16 @@ Margin: ? hours, ?%
 
 No specific issues.
 
-NOTE: The rest of the page is copied data from ANMS v1.1 release plan and needs to be properly updated
-
 ## Improvements
 
 Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#54 Agent details modal](../issues/54) |  | 32 | no
-| [#55 Move agent management controls into modal](../issues/55) |  | 32 | no
-| [#56 Filter ARI builder input on "ctrl"](../issues/56) |  | 8 | no
-| [CAMP #2 C headers don't have C++ extern wrapper](../../anms-camp/issues/2) |  | 1 | no
+| [#134 Podman compatibility with ANMS](../issues/134) |  |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
 
 ## Defect Repairs
 
@@ -84,14 +83,14 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#121 no table generation](../issues/121) | | 16 | no
-| ... | | |
-| [#2 nm adding reports to ctlr table](../issues/2) |  | 16 | no
-| [#11 ION NM fails to handle hex string with blank space](../issues/11) |  | 8 | no
-| [#22 dedicated component builders](../issues/22) |  | 48 | no
-| [#23 Improve accessibility of UI](../issues/23) |  | 16 | no
-| [#29 ANMS_FUN_DAP_002 (Received Reports): Missing reports](../issues/29) |  | 16 | no
-| [#41 ANMS_FUN_DAP_004 (Message Groups): Incomplete results](../issues/41) |  | 16 | no
+| [#121 no table generation](../issues/121) | |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
+|  |  |  | no
 
 ## Sustaining Activities
 
@@ -99,13 +98,13 @@ Specific issues with `sustainment` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#52 Update RHEL version for AMMOS compatibility](../issues/52) |  | 16 | no
-| [#53 Update docker and docker compose for support compatibility](../issues/53) |  | 6 | no
-| [#57 Fix Code scanning issue Set number 1](../issues/57) |  | 8 | yes
-| [#58 Fix Code scanning issue Set number 2](../issues/58) |  | 8 | yes
-| [#59 Fix Code scanning issue Set number 3](../issues/59) |  | 8 | yes
-| [#60 Fix Code scanning issue Set number 4](../issues/60) |  | 8 | yes
-| [#61 Fix Code scanning issue Set number 5](../issues/61) |  | 8 | yes
+|  |  |  | no
+|  |  |  | no
+|  |  |  | yes
+|  |  |  | yes
+|  |  |  | yes
+|  |  |  | yes
+|  |  |  | yes
 
 ## Documentation
 
@@ -113,8 +112,8 @@ Specific issues with `documentation` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [ACE #3 Add environment uses to the CLI tool doc](../../anms-ace/issues/3) |  | 1 | no
-| [CAMP #4 Add environment uses to the CLI tool doc](../../anms-camp/issues/4) |  | 1 | no
+|  |  |  | no
+|  |  |  | no
 
 ## Other
 
