@@ -56,7 +56,7 @@ NOTE: Delete this section?
 
 Hours allocated: ? sum
 
-Hours available: ? total staff
+Hours available: 370 total staff
 
 Margin: ? hours, ?%
 
@@ -72,10 +72,15 @@ Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
+| [#3 Time-Based Rule: Edit String](../issues/3) |  |  | no
+| [#25 Navigation: ARI Submission](../issues/25) |  |  | no
+| [#32 Time-Based Rule: Cancel option](../issues/32) |  |  | no
+| [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no
+| [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no
+| [#115 State-Based Rule: Cancel option](../issues/115) |  |  | no
 | [#134 Podman compatibility with ANMS](../issues/134) |  |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
+| [#141 Support for standardized building of containers](../issues/141) |  |  | no
+| [#142 Network ports in docker compose file](../issues/142) |  |  | no
 
 ## Defect Repairs
 
@@ -83,14 +88,17 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
+| [#18 User Profile: User Profile tabs](../issues/18) |  |  | no
+| [#19 User Profile: User Profile lacks cancel option](../issues/19) |  |  | no
+| [#27 Navigation: Page refresh](../issues/27) |  |  | no
+| [#39 EDDs: EDDs with REF](../issues/39) |  |  | no
+| [#97 Time-Based Rule](../issues/97) |  |  | no
+| [#98 Generate Reports: ADM table](../issues/98) |  |  | no
+| [#110 Generate Reports: Setup](../issues/110) |  |  | no
+| [#112 Generate Reports: BP full report](../issues/112) |  |  | no
+| [#114 Report Templates](../issues/114) |  |  | no
 | [#121 no table generation](../issues/121) | |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
-|  |  |  | no
+| [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no
 
 ## Sustaining Activities
 
