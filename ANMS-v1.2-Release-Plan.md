@@ -81,6 +81,9 @@ Specific issues with `enhancement` label:
 | [#134 Podman compatibility with ANMS](../issues/134) |  |  | no
 | [#141 Support for standardized building of containers](../issues/141) |  |  | no
 | [#142 Network ports in docker compose file](../issues/142) |  |  | no
+| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no
+| [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no
+| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no
 
 ## Defect Repairs
 
