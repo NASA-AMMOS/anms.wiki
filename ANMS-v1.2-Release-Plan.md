@@ -4,7 +4,7 @@ This document conforms to the MGSS Dynamic Release Planning Definition and Proce
 
 The associated repository milestones are [ANMS v1.2](../milestone/3) 
 and [ACE v2.0.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/1)
-and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note the 01 January 2025 due date for the ACE and CAMP milestones. 
+and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note that the ACE and CAMP repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
 # Identification of Products
 
@@ -109,13 +109,17 @@ Specific issues with `sustainment` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-|  |  |  | no
-|  |  |  | no
-|  |  |  | yes
-|  |  |  | yes
-|  |  |  | yes
-|  |  |  | yes
-|  |  |  | yes
+| [#65 SLIM integration: Infusion of Lab-approved documentation and templating standards](../issues/65)|  |  | no
+| [#103 Clean up SQL scripts under amp-sql](../issues/103)|  |  | no
+| [#125 Fix docker image build warnings](../issues/125)|  |  | no
+| [#126 Allow release building without starting containers](../issues/126)|  |  | no
+| [#132 Resolve anms-ui dependency deprecations](../issues/132)|  |  | no
+| [#133 Ongoing resolution of Dependabot security issues](../issues/133)|  |  | yes
+| [#136 Fix all Dependabot issues marked "Critical"](../issues/136)|  |  | yes
+| [#137 Fix all Dependabot issues marked "High"](../issues/137)|  |  | yes
+| [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  |  | yes
+| [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  |  | yes
+| [#147 Update third-party libraries](../issues/147)|  |  | no
 
 ## Documentation
 
