@@ -52,7 +52,6 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 | Delivery and Deployment Review | 29 August 2025
 
 # Work Resources and Margin
-NOTE: Delete this section?
 
 Hours allocated: ? sum
 
@@ -127,8 +126,12 @@ Specific issues with `documentation` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-|  |  |  | no
-|  |  |  | no
+| [#25 Navigation: ARI Submission](../issues/25)|  |  | no
+| [#28 System Status: Stopping services](../issues/28)|  |  | no
+| [#96 Manage Agents](../issues/96)|  |  | no
+| [#105 Time-Based Rule: Displays](../issues/105)|  |  | no
+| [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no
+| [#118 ADM Listing: ANMS ADMs differ from earlier |  |  | no
 
 ## Other
 
