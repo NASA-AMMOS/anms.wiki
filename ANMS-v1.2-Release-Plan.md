@@ -53,11 +53,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: ?/628 sum (ANMS vs external)
+Hours allocated: 628 sum
 
-Hours available: 370 total staff
+Hours available: 175 total staff
 
-Margin: ? hours, ?%
+Margin: x hours, y%
 
 # Current Release Line Items
 
