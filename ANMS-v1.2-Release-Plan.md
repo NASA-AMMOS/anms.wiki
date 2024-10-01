@@ -1,5 +1,3 @@
-NOTE: This is the *draft* of the release plan which will be finished by the first week of October 2024
-
 This document conforms to the MGSS Dynamic Release Planning Definition and Process.
 
 The associated repository milestones are [ANMS v1.2](../milestone/3) 
@@ -57,7 +55,7 @@ Hours allocated: 628 sum
 
 Hours available: 175 total staff
 
-Margin: x hours, y%
+Margin: -453 hours
 
 # Current Release Line Items
 
@@ -83,7 +81,6 @@ Specific issues with `enhancement` label:
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  | 24 | no
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  | 4 | no
 
-260
 ## Defect Repairs
 
 Specific issues with `bug` label:
@@ -98,7 +95,6 @@ Specific issues with `bug` label:
 | [#121 no table generation](../issues/121) | | 48 | no
 | [#140 Investigate purpose of Docker socket API](../issues/140)|  | 4 | no
 
-408
 ## Sustaining Activities
 
 Specific issues with `sustainment` label:
@@ -118,7 +114,6 @@ Specific issues with `sustainment` label:
 | [#148 Migrate CAMP repo](../issues/148) |  | 4 | no
 | [#149 Migrate ACE repo](../issues/149) |  | 4 | no
 
-556
 ## Documentation
 
 Specific issues with `documentation` label:
@@ -132,7 +127,6 @@ Specific issues with `documentation` label:
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  | 8 | no
 | [#144 Use volume mounts for docker/podman](../issues/144) |  | 24 | no
 
-620
 ## Other
 
 No specific issues.
