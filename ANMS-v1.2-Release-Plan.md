@@ -115,8 +115,8 @@ Specific issues with `sustainment` label:
 | [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  | 24 | yes
 | [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  | 24 | yes
 | [#147 Update third-party libraries](../issues/147)|  | 32 | no
-| [Migrating CAMP placeholder] |  | 4 | no
-| [Migrating ACE placeholder] |  | 4 | no
+| [#148 Migrate CAMP repo](../issues/148) |  | 4 | no
+| [#149 Migrate ACE repo](../issues/149) |  | 4 | no
 
 556
 ## Documentation
