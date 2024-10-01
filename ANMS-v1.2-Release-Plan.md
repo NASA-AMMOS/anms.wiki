@@ -89,17 +89,13 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#18 User Profile: User Profile tabs](../issues/18) |  |  | no
-| [#19 User Profile: User Profile lacks cancel option](../issues/19) |  |  | no
-| [#27 Navigation: Page refresh](../issues/27) |  |  | no
-| [#39 EDDs: EDDs with REF](../issues/39) |  |  | no
-| [#97 Time-Based Rule](../issues/97) |  |  | no
-| [#98 Generate Reports: ADM table](../issues/98) |  |  | no
-| [#110 Generate Reports: Setup](../issues/110) |  |  | no
-| [#112 Generate Reports: BP full report](../issues/112) |  |  | no
-| [#114 Report Templates](../issues/114) |  |  | no
-| [#121 no table generation](../issues/121) | |  | no
-| [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no
+| [#18 User Profile: User Profile tabs](../issues/18) |  | 24 | no
+| [#19 User Profile: User Profile lacks cancel option](../issues/19) |  | 24 | no
+| [#27 Navigation: Page refresh](../issues/27) |  | 16 | no
+| [#39 EDDs: EDDs with REF](../issues/39) |  | 16 | no
+| [#112 Generate Reports: BP full report](../issues/112) |  | 16 | no
+| [#121 no table generation](../issues/121) | | 48 | no
+| [#140 Investigate purpose of Docker socket API](../issues/140)|  | 4 | no
 
 ## Sustaining Activities
 
