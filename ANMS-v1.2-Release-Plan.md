@@ -53,7 +53,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: ?/620 sum (ANMS vs external)
+Hours allocated: ?/628 sum (ANMS vs external)
 
 Hours available: 370 total staff
 
@@ -115,8 +115,10 @@ Specific issues with `sustainment` label:
 | [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  | 24 | yes
 | [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  | 24 | yes
 | [#147 Update third-party libraries](../issues/147)|  | 32 | no
+| [Migrating CAMP placeholder] |  | 4 | no
+| [Migrating ACE placeholder] |  | 4 | no
 
-548
+556
 ## Documentation
 
 Specific issues with `documentation` label:
