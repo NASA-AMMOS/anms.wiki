@@ -53,7 +53,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: ?/? sum (ANMS vs external)
+Hours allocated: ?/620 sum (ANMS vs external)
 
 Hours available: 370 total staff
 
@@ -83,6 +83,7 @@ Specific issues with `enhancement` label:
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  | 24 | no
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  | 4 | no
 
+260
 ## Defect Repairs
 
 Specific issues with `bug` label:
@@ -97,6 +98,7 @@ Specific issues with `bug` label:
 | [#121 no table generation](../issues/121) | | 48 | no
 | [#140 Investigate purpose of Docker socket API](../issues/140)|  | 4 | no
 
+408
 ## Sustaining Activities
 
 Specific issues with `sustainment` label:
@@ -114,6 +116,7 @@ Specific issues with `sustainment` label:
 | [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  | 24 | yes
 | [#147 Update third-party libraries](../issues/147)|  | 32 | no
 
+548
 ## Documentation
 
 Specific issues with `documentation` label:
@@ -127,6 +130,7 @@ Specific issues with `documentation` label:
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  | 8 | no
 | [#144 Use volume mounts for docker/podman](../issues/144) |  | 24 | no
 
+620
 ## Other
 
 No specific issues.
