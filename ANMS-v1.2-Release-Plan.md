@@ -131,7 +131,7 @@ Specific issues with `documentation` label:
 | [#96 Manage Agents](../issues/96)|  |  | no
 | [#105 Time-Based Rule: Displays](../issues/105)|  |  | no
 | [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no
-| [#118 ADM Listing: ANMS ADMs differ from earlier |  |  | no
+| [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no
 
 ## Other
 
