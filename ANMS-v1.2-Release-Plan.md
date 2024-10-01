@@ -53,7 +53,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: ? sum
+Hours allocated: ?/? sum (ANMS vs external)
 
 Hours available: 370 total staff
 
@@ -71,18 +71,17 @@ Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
-| [#3 Time-Based Rule: Edit String](../issues/3) |  |  | no
+| [#3 Time-Based Rule: Edit String](../issues/3) |  | 24 | no
 | [#25 Navigation: ARI Submission](../issues/25) |  |  | no
-| [#32 Time-Based Rule: Cancel option](../issues/32) |  |  | no
+| [#32 Time-Based Rule: Cancel option](../issues/32) |  | 24 | no
 | [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no
-| [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no
-| [#115 State-Based Rule: Cancel option](../issues/115) |  |  | no
-| [#134 Podman compatibility with ANMS](../issues/134) |  |  | no
-| [#141 Support for standardized building of containers](../issues/141) |  |  | no
-| [#142 Network ports in docker compose file](../issues/142) |  |  | no
-| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no
-| [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no
-| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no
+| [#106 Time-Based Rule: Control creation](../issues/106) |  | 24 | no
+| [#115 State-Based Rule: Cancel option](../issues/115) |  | 24 | no
+| [#134 Podman compatibility with ANMS](../issues/134) |  | 48 | no
+| [#141 Support for standardized building of containers](../issues/141) |  | 32 | no
+| [#142 Network ports in docker compose file](../issues/142) |  | 16 | no
+| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  | 24 | no
+| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  | 4 | no
 
 ## Defect Repairs
 
@@ -132,6 +131,7 @@ Specific issues with `documentation` label:
 | [#105 Time-Based Rule: Displays](../issues/105)|  |  | no
 | [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no
+| [#144 Use volume mounts for docker/podman](../issues/144) |  | 24 | no
 
 ## Other
 
