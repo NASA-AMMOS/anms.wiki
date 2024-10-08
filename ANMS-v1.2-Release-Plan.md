@@ -51,11 +51,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: 628 sum
+Hours allocated: 684 sum
 
 Hours available: 175 total staff
 
-Margin: -453 hours
+Margin: -509 hours
 
 # Current Release Line Items
 
@@ -80,6 +80,8 @@ Specific issues with `enhancement` label:
 | [#142 Network ports in docker compose file](../issues/142) |  | 16 | no
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  | 24 | no
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  | 4 | no
+| [#152 Make ANMS functions accessible through backend API](../issues/152) |  | 24 | no
+| [#153 Generalize Postgres SQL accessor API](../issues/153) |  | 24 | no
 
 ## Defect Repairs
 
@@ -126,6 +128,7 @@ Specific issues with `documentation` label:
 | [#107 Time-Based Rule: parameter definition](../issues/107)|  | 8 | no
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  | 8 | no
 | [#144 Use volume mounts for docker/podman](../issues/144) |  | 24 | no
+| [#151 Update documentation of ANMS backend API](../issues/151) |  | 8 | no
 
 ## Other
 
