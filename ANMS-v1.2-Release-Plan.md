@@ -51,11 +51,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: 684 sum
+Hours allocated: 700 sum
 
 Hours available: 175 total staff
 
-Margin: -509 hours
+Margin: -525 hours
 
 # Current Release Line Items
 
@@ -73,6 +73,7 @@ Specific issues with `enhancement` label:
 | [#25 Navigation: ARI Submission](../issues/25) |  | 16 | no
 | [#32 Time-Based Rule: Cancel option](../issues/32) |  | 24 | no
 | [#38 EDDs: ARI selection on Build tab](../issues/38) |  | 24 | no
+| [#77 Upload New, Valid ADM](../issues/77) |  | 16 | no
 | [#106 Time-Based Rule: Control creation](../issues/106) |  | 24 | no
 | [#115 State-Based Rule: Cancel option](../issues/115) |  | 24 | no
 | [#134 Podman compatibility with ANMS](../issues/134) |  | 48 | no
