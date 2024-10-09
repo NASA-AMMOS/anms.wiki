@@ -51,11 +51,11 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: 700 sum + 8 + 24 + 24 + 12
+Hours allocated: 764 sum
 
 Hours available: 175 total staff
 
-Margin: -525 hours
+Margin: X hours
 
 # Current Release Line Items
 
