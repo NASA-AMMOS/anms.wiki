@@ -51,7 +51,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Work Resources and Margin
 
-Hours allocated: 700 sum
+Hours allocated: 700 sum + 8 + 24 + 24 + 12
 
 Hours available: 175 total staff
 
@@ -77,12 +77,12 @@ Specific issues with `enhancement` label:
 | [#106 Time-Based Rule: Control creation](../issues/106) |  | 24 | no
 | [#115 State-Based Rule: Cancel option](../issues/115) |  | 24 | no
 | [#134 Podman compatibility with ANMS](../issues/134) |  | 48 | no
-| [#141 Support for standardized building of containers](../issues/141) |  | 32 | no
+| [#141 Support for standardized building of containers](../issues/141) |  | 24 | no
 | [#142 Network ports in docker compose file](../issues/142) |  | 16 | no
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  | 24 | no
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  | 4 | no
-| [#152 Make ANMS functions accessible through backend API](../issues/152) |  | 24 | no
-| [#153 Generalize Postgres SQL accessor API](../issues/153) |  | 24 | no
+| [#152 Make ANMS functions accessible through backend API](../issues/152) |  | 48 | no
+| [#153 Generalize Postgres SQL accessor API](../issues/153) |  | 48 | no
 
 ## Defect Repairs
 
@@ -96,7 +96,7 @@ Specific issues with `bug` label:
 | [#39 EDDs: EDDs with REF](../issues/39) |  | 16 | no
 | [#112 Generate Reports: BP full report](../issues/112) |  | 16 | no
 | [#121 no table generation](../issues/121) | | 48 | no
-| [#140 Investigate purpose of Docker socket API](../issues/140)|  | 4 | no
+| [#140 Investigate purpose of Docker socket API](../issues/140)|  | 16 | no
 
 ## Sustaining Activities
 
@@ -113,7 +113,7 @@ Specific issues with `sustainment` label:
 | [#137 Fix all Dependabot issues marked "High"](../issues/137)|  | 16 | yes
 | [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  | 24 | yes
 | [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  | 24 | yes
-| [#147 Update third-party libraries](../issues/147)|  | 32 | no
+| [#147 Update third-party libraries](../issues/147)|  | 36 | no
 | [#148 Migrate CAMP repo](../issues/148) |  | 4 | no
 | [#149 Migrate ACE repo](../issues/149) |  | 4 | no
 
@@ -129,7 +129,7 @@ Specific issues with `documentation` label:
 | [#107 Time-Based Rule: parameter definition](../issues/107)|  | 8 | no
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  | 8 | no
 | [#144 Use volume mounts for docker/podman](../issues/144) |  | 24 | no
-| [#151 Update documentation of ANMS backend API](../issues/151) |  | 8 | no
+| [#151 Update documentation of ANMS backend API](../issues/151) |  | 16 | no
 
 ## Other
 
