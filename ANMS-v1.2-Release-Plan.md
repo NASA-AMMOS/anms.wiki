@@ -53,9 +53,9 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 Hours allocated: 764 sum
 
-Hours available: 175 total staff
+Hours available: 175 total staff (subject to change)
 
-Margin: X hours
+Margin: -589 hours (subject to change)
 
 # Current Release Line Items
 
