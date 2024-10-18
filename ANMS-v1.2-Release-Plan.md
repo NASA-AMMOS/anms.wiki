@@ -55,7 +55,7 @@ Hours allocated: 764 sum
 
 Hours available: 819 total staff (subject to change)
 
-Margin: 55 hours, 7%
+Margin: 55 hours, 7% (subject to change)
 
 # Current Release Line Items
 
