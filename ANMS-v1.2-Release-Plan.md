@@ -53,7 +53,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 Hours allocated: 764 sum
 
-Hours available: 819 total staff 
+Hours available: 819 total staff (subject to change)
 
 Margin: 55 hours, 7%
 
