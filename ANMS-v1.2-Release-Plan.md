@@ -14,15 +14,15 @@ and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note 
 
 This release includes the following categories of changes:
 
-* Transition development of ACE and CAMP from AMMOS to JHUAPL (specifically the DTNMA Github organization)
+* Transition development of ACE and CAMP from AMMOS to JHUAPL (specifically the JHUAPL-DTNMA Github organization)
 * CRIT-3 bug fixes from issues identified in ANMSv1.1 testing
 * Cleaning up SQL scripts
-* Graphical User Interface (GUI) Improvements
-* Security updates to third-party packages, specifically in the UI component
+* Graphical User Interface (GUI) improvements
+* Security updates to third-party packages, specifically the UI component
 
 # Release Customers
 
-This will affect users from the DSN exercising the ANMS for their DTN roll-out.
+This will affect users from the DSN exercising ANMS for their DTN roll-out.
 
 # Controlling Documents
 
@@ -36,7 +36,7 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 
 # Process Deviations
 
-No deviations are planned.
+While the finalized PDF version of this release plan will contain the Work Resources and Margin section as well as Estimates in hours for Release Line Items, we plan to eventually remove this section and these values in the Github wiki page to not have this information be publicly accessible. 
 
 # Delivery Risks
 
