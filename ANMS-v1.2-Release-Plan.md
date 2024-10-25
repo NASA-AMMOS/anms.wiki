@@ -34,7 +34,7 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 
 # Process Deviations
 
-While the finalized PDF version of this release plan will contain the Work Resources and Margin section as well as Estimates in hours for Release Line Items, we plan to eventually remove this section and these values in the Github wiki page to not have this information be publicly accessible. 
+While the finalized PDF version of this release plan will contain the Work Resources and Margin section as well as Estimates in hours for Release Line Items, we have removed this section and these values in the Github wiki page to not have this information be publicly accessible. 
 
 # Delivery Risks
 
