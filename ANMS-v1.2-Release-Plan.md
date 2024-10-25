@@ -1,6 +1,4 @@
-This document conforms to the MGSS Dynamic Release Planning Definition and Process.
-
-The associated repository milestones are [ANMS v1.2](../milestone/3) 
+TThe associated repository milestones are [ANMS v1.2](../milestone/3) 
 and [ACE v2.0.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/1)
 and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note that the ACE and CAMP repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
@@ -32,7 +30,7 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 |--|--
 | Management Plan | DOC-000175 rev A
 | Task Implementation Plan | DOC-002847
-| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G
+| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev I
 
 # Process Deviations
 
@@ -47,7 +45,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 | Milestone | Scheduled Date
 |--|--
 | Test Readiness Review | 22 May 2025
-| Delivery and Deployment Review | 29 August 2025
+| Delivery and Deployment Review | 14 August 2025
 
 # Work Resources and Margin
 
