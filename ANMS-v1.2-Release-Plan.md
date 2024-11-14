@@ -31,6 +31,7 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 | Management Plan | DOC-000175 rev A
 | Task Implementation Plan | DOC-002847
 | MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev I
+| MGSS Controlling and Reference Document | version 1.2
 
 # Process Deviations
 
@@ -49,7 +50,7 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 # Current Release Line Items
 
-## Commitments
+## Requirements
 
 No specific issues.
 
