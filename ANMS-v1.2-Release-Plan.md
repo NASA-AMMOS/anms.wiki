@@ -122,6 +122,13 @@ Specific issues with `documentation` label:
 | [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no
 | [#151 Update documentation of ANMS backend API](../issues/151) |  |  | no
 
+Other documents:
+* Test Plan & Procedures
+* Test Report
+* RDD
+* TRR Presentation & DDR Presentation
+
+
 ## Other
 
 No specific issues.
