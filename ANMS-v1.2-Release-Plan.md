@@ -127,6 +127,8 @@ Other documents:
 * Test Report
 * RDD
 * TRR Presentation & DDR Presentation
+* User Guide
+* Product Guide
 
 
 ## Other
