@@ -1,4 +1,4 @@
-TThe associated repository milestones are [ANMS v1.2](../milestone/3) 
+TThe associated repository milestones are [ANMS v2.0](../milestone/3) 
 and [ACE v2.0.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/1)
 and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note that the ACE and CAMP repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
@@ -6,7 +6,7 @@ and [CAMP v3.0.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/1). Note 
 
 | AMMOS Configuration ID | Program Set Name | Program Set Version Number
 |--|--|--
-| 631.17 | Asynchronous Network Management System (ANMS) | 1.2
+| 631.17 | Asynchronous Network Management System (ANMS) | 2.0
 
 # Release Overview
 
