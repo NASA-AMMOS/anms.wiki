@@ -139,6 +139,6 @@ No specific issues.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 14 | 7 | 12 | 7 | 0 |
+| First Approval (MGSSAITS-1665) | 0 | 14 | 7 | 12 | 7 | 0
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
