@@ -47,8 +47,8 @@ Some of the UI changes are based on initial user feedback and need prototyping t
 
 | Milestone | Scheduled Date
 |--|--
-| Test Readiness Review | 22 May 2025
-| Delivery and Deployment Review | 14 August 2025
+| Test Readiness Review | 14 August 2025
+| Delivery and Deployment Review | 23 October 2025
 
 # Current Release Line Items
 
