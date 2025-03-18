@@ -76,6 +76,7 @@ Specific issues with `enhancement` label:
 | [#168 Consolidate core route to translate and send command](../issues/168) | | | no
 | [#169 Provide a "light" deployment](../issues/169) | | | no
 | [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no
+| [#176 Eliminate nginx container](../issues/176)|  |  | no
 
 
 ## Defect Repairs
