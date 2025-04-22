@@ -72,7 +72,7 @@ No specific issues.
 Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--
+|--|--|--|--|--
 | [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no | unchanged from v1.2
 | [#77 Upload New, Valid ADM](../issues/77) |  |  | no | unchanged from v1.2
 | [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no | unchanged from v1.2
@@ -95,7 +95,7 @@ Specific issues with `enhancement` label:
 Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--
+|--|--|--|--|--
 | [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2
 | [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
 | [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
@@ -106,7 +106,7 @@ Specific issues with `bug` label:
 Specific issues with `sustainment` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--
+|--|--|--|--|--
 | [#103 Clean up SQL scripts under amp-sql](../issues/103)|  |  | no | unchanged from v1.2
 | [#125 Fix docker image build warnings](../issues/125)|  |  | no | unchanged from v1.2
 | [#126 Allow release building without starting containers](../issues/126)|  |  | no | unchanged from v1.2
@@ -123,7 +123,7 @@ Specific issues with `sustainment` label:
 Specific issues with `documentation` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--
+|--|--|--|--|--
 | [#28 System Status: Stopping services](../issues/28)|  |  | no  | unchanged from v1.2
 | [#96 Manage Agents](../issues/96)|  |  | no  | unchanged from v1.2
 | [#105 Time-Based Rule: Displays](../issues/105)|  |  | no  | unchanged from v1.2
