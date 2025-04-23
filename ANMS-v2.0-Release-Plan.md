@@ -35,9 +35,9 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 
 # Process Deviations
 
-The finalized PDF version of the release plan for ANMS v1.2 contained the Work Resources and Margin section as well as Estimates in hours for Release Line Items, but we have removed this section and these values in the Github wiki page for ANMS v2.0 to not have this information be publicly accessible. 
+Note that in this release plan, we have deviated from v1.2 and revised the version to v2.0.
 
-Additionally, note that in this release plan, we have deviating from v1.2 and revised the version to v2.0.
+Moreover, the finalized PDF version of the release plan for ANMS v1.2 contained the Work Resources and Margin section as well as Estimates in hours for Release Line Items, but we have removed this section and these values in the Github wiki page for ANMS v2.0 to not have this information be publicly accessible. 
 
 # Delivery Risks
 
@@ -52,7 +52,12 @@ Certain RLIs are dependent on third party software:
 * #148 - Migrate CAMP repo
 * #149 - Migrate ACE repo
 
-These all refer to the integration that must be done with our ACE and CAMP repositories. In other words, certain updates have to be performed on ACE and CAMP in order to be integrated with ANMS. 
+These all refer to the integration that must be done with our ACE and CAMP repositories. In other words, certain updates have to be performed on ACE and CAMP in order to be integrated with ANMS. Additionally, the following RLIs were generated due to updates of third-party libraries leading to potential security concerns:
+
+* #136 Fix all Dependabot issues marked "Critical"
+* #137 Fix all Dependabot issues marked "High"
+* #138 Fix all Dependabot issues marked "Moderate" Set 1
+* #139 Fix all Dependabot issues marked "Moderate" Set 2
 
 # Release Activities
 
@@ -147,7 +152,7 @@ N/A
 
 ## Deviations
 
-Descoped issues from v1.2
+The following RLIs are descoped issues from v1.2
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
