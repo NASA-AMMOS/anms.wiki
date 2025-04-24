@@ -87,7 +87,6 @@ Specific issues with `enhancement` label:
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no | unchanged from v1.2
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no | unchanged from v1.2
 | [#152 Make ANMS functions accessible through backend API](../issues/152) |  |  | no | unchanged from v1.2
-| [#153 Generalize Postgres SQL accessor API](../issues/153) |  |  | no | unchanged from v1.2
 | [#167 Remove ION dependency](../issues/167) | | | no | new
 | [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new
 | [#169 Provide a "light" deployment](../issues/169) | | | no | new
@@ -136,6 +135,7 @@ Specific issues with `documentation` label:
 | [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no  | unchanged from v1.2
 | [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no  | unchanged from v1.2
 | [#151 Update documentation of ANMS backend API](../issues/151) |  |  | no | unchanged from v1.2
+| [#153 Generalize Postgres SQL accessor API](../issues/153) |  |  | no | unchanged from v1.2
 
 Other documents:
 * Test Plan & Procedures
