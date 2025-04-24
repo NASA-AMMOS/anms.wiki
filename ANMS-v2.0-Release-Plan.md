@@ -35,7 +35,7 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 
 # Process Deviations
 
-Note that in this release plan, we have deviated from v1.2 and revised the version to v2.0.
+Note that in this release plan, we have deviated from v1.2 and revised the version to v2.0. This decision was made due to major compatibility issues between ANMS v1.1 and the new release with regards to updates in our third-party repos (CAMP and ACE) related to ARIs, ADMs, and database compatibility. 
 
 Moreover, the finalized PDF version of the release plan for ANMS v1.2 contained the Work Resources and Margin section as well as Estimates in hours for Release Line Items, but we have removed this section and these values in the Github wiki page for ANMS v2.0 to not have this information be publicly accessible. 
 
