@@ -1,0 +1,17 @@
+This set of examples exercises the internal-to-host unsecured REST API to send commands to specific managed Agents and then uses the PGSQL interface to query into the contents of reported data from those Agents.
+
+== Send Command to Create Reporting Rule
+
+This page maintains a user-side utility `amp_command.py` to sequence access to the REST API in order to encode a specific execution of a control to create a time-based rule (TBR) which itself has an action to produce a report for desired telemetry.
+
+The utility can be run from the factory-default ANMS test environment with the following command.
+This will create a TBR that starts immediately, executes its action every 60 seconds, and stops after 100 cycles. The action generates a single report based on the `bp_agent` ADM `full_report` report template (RPTT).
+The utility will also wait for a single report to be received from the Agent with the `--wait-report` option but that is not necessary for the successful creation of the TBR.
+
+```
+python3 amp_command.py --log-level=debug --mgrapi http://localhost:5555/ --agent 'ipn:2.6' --wait-report=1 'ari:/IANA:amp_agent/CTRL.add_tbr(ari:/tbr.rpt-bp-agent,TV.0,TV.60,UVAST.100,[ari:/IANA:amp_agent/CTRL.gen_rpts([ari:/IANA:bp_agent/RPTT.full_report],["ipn:1.7"])],"rpt-bp-agent")'
+```
+
+== Observe Time-series Reported Telemetry 
+
+TBD
