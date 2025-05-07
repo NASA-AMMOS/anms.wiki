@@ -2,7 +2,7 @@ This set of examples exercises the internal-to-host unsecured REST API to send c
 
 == Send Command to Create Reporting Rule
 
-This page maintains a user-side utility `amp_command.py` to sequence access to the REST API in order to encode a specific execution of a control to create a time-based rule (TBR) which itself has an action to produce a report for desired telemetry.
+This page maintains a user-side utility link:../amp_command.py[`amp_command.py`] to sequence access to the REST API in order to encode a specific execution of a control to create a time-based rule (TBR) which itself has an action to produce a report for desired telemetry.
 
 The utility can be run from the factory-default ANMS test environment with the following command.
 This will create a TBR that starts immediately, executes its action every 60 seconds, and stops after 100 cycles. The action generates a single report based on the `bp_agent` ADM `full_report` report template (RPTT).
