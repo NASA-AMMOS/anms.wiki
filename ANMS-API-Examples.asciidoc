@@ -63,3 +63,4 @@ The output of this query looks like the following (depending on specific report 
  1732628536 |    252084 | 1000000400000,0,0,0,0,0,0,0,0,0,0,0,0,22,0,0,4020,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,4275
 ...
 ```
+The items of the report correspond with the report template documented in the link:https://github.com/JHUAPL-DTNMA/dtnma-adms/blob/24ee3bcc889dabfacb8a0dadf7102424e6d1dd7e/bp_agent.json#L213[bp_agent.json] ADM file.
