@@ -8,10 +8,50 @@ The utility can be run from the factory-default ANMS test environment with the f
 This will create a TBR that starts immediately, executes its action every 60 seconds, and stops after 100 cycles. The action generates a single report based on the `bp_agent` ADM `full_report` report template (RPTT).
 The utility will also wait for a single report to be received from the Agent with the `--wait-report` option but that is not necessary for the successful creation of the TBR.
 
-```
+```sh
 python3 amp_command.py --log-level=debug --mgrapi http://localhost:5555/ --agent 'ipn:2.6' --wait-report=1 'ari:/IANA:amp_agent/CTRL.add_tbr(ari:/tbr.rpt-bp-agent,TV.0,TV.60,UVAST.100,[ari:/IANA:amp_agent/CTRL.gen_rpts([ari:/IANA:bp_agent/RPTT.full_report],["ipn:1.7"])],"rpt-bp-agent")'
 ```
 
 == Observe Time-series Reported Telemetry 
 
-TBD
+The telemetry data warehouse is kept within a PostgreSQL database and can be accessed using the SQL schema (including read-only views) defined by the AMP Manager within the ANMS.
+
+A client connection needs to be first made into the ANMS database using a shell command similar to the following, using factory default account name.
+```sh
+psql -h localhost -U root amp_core
+```
+
+Within the SQL client session a "show all" query can be made for reports from that above-commanded agent "ipn:2.6" as the following.
+
+```sql
+SELECT
+  time,
+  "ADM",
+  "Report Name",
+  "Report ID",
+  "String Values",
+  "UINT Values",
+  "INT Values",
+  "UVAST Values",
+  "VAST Values"
+FROM
+  vw_rpt_entries
+WHERE
+  "Agent ID" = 'ipn:2.6'
+;
+```
+
+A more narrow query based on exactly the report template from the earlier commanding and reading only the UVAST counter values is the following.
+```sql
+SELECT
+  time,
+  "Report ID",
+  "UVAST Values"
+FROM
+  vw_rpt_entries
+WHERE
+  "Agent ID" = 'ipn:2.6'
+  AND "ADM" = 'bp_agent',
+  AND "Report Name" = 'full_report',
+;
+```
