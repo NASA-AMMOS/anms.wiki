@@ -51,7 +51,15 @@ FROM
   vw_rpt_entries
 WHERE
   "Agent ID" = 'ipn:2.6'
-  AND "ADM" = 'bp_agent',
-  AND "Report Name" = 'full_report',
+  AND "ADM" = 'bp_agent'
+  AND "Report Name" = 'full_report'
 ;
+```
+The output of this query looks like the following (depending on specific report contents), where the view used here joins together all of the UVAST counters from each report using comma separators.
+```
+    time    | Report ID |                                         UVAST Values                                          
+------------+-----------+-----------------------------------------------------------------------------------------------
+ 1732628535 |    252081 | 1000000400000,0,0,0,0,0,0,0,0,0,0,0,0,21,0,0,3828,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,4083
+ 1732628536 |    252084 | 1000000400000,0,0,0,0,0,0,0,0,0,0,0,0,22,0,0,4020,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,4275
+...
 ```
