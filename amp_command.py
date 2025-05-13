@@ -11,6 +11,22 @@ import urllib
 LOGGER = logging.getLogger(__name__)
 
 
+def xcode_valid(resp) -> bool:
+    ''' Determine if a transcoder state is valid. '''
+    if resp.status_code != 200:
+        LOGGER.debug('bad status %s', resp.status_code)
+        return False
+    ctype = resp.headers['content-type']
+    if ctype != 'application/json':
+        LOGGER.debug('bad content-type %s', ctype)
+        return False
+    body = resp.json()
+    if body['parsed_as'] == 'pending':
+        LOGGER.debug('item is still pending')
+        return False
+    return True
+
+
 def main():
     ''' CLI entrypoint '''
     parser = argparse.ArgumentParser(
@@ -85,11 +101,18 @@ def main():
             continue
         xcode_id = resp.json()['id']
         LOGGER.info('Waiting on transcoder ID %s', xcode_id)
+        xcode_uri = resolved(f'transcoder/db/id/{xcode_id}')
 
         while True:
-            resp = sess.get(resolved(f'transcoder/db/id/{xcode_id}'))
-            if resp.status_code == 200:
+            resp = sess.get(
+                xcode_uri,
+                headers={
+                    'accept': 'application/json',
+                },
+            )
+            if xcode_valid(resp):
                 break
+
             LOGGER.info('Waiting for another %s seconds', args.wait_time)
             time.sleep(args.wait_time)
 
@@ -145,7 +168,7 @@ def main():
             else:
                 body = resp.json()
                 # require non-empty list to overwrite
-                if body['reports']:
+                if 'reports' in body and body['reports']:
                     reports = body['reports']
 
             LOGGER.info('Waiting for another %s seconds', args.wait_time)
