@@ -1,0 +1,302 @@
+# 1. Agenda
+
+* Review Board
+* Software Overview
+* Work Product Status (Documents)
+* Requirements
+* Improvements
+* Defect Corrections
+* Sustaining Activities
+* Other
+* Test Objectives 
+* Test Environment
+* Key Test Cases
+* Test Personnel
+* Test Effort Rationale
+* Test Constraint And Risks
+* Action Item Status 
+* Deviations
+
+# 2. Review Board
+|  |  | 
+|--|--
+| Review Board Chair | Scott Markham
+| MGSS Chief Engineer | Costin Radulescu
+| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
+| AEM Task Manager | Josh Choi
+| MGSS System Test Lead | Dipak Achhnani
+| MGSS Assurance Engineer | Eva Bokor
+| MGSS Security Systems Engineer | Mike Pajevski
+| Task Cognizant Engineer | Madeline Farina
+| Task Lead | Brian Sipos
+
+|  |  | 
+|--|--
+| Customers | JPL DSN 
+
+# 3. Software Overview 
+
+The Asynchronous Network Management System (ANMS) is a toolset to integrate a DTN Management Architecture (DTNMA) Manager with a Bundle Protocol (BP) Agent and provide user-facing tools to construct controls to remote Agents, as well as process and aggregate reports from Agents. Version 2 of ANMS is a refinement of capability and a synchronization with the latest IETF and CCSDS drafts. This release removes JPL ION as a direct deployment dependency. Because of this, the ANMS does not configure or depend upon BP security or any particular convergence layers. This removes the need to configure ION or any other BPA for the developer. The v2.0 update includes defect fixes, usability enhancements, and sustainment updates.
+
+Release information for the software can be found in the ANMS User or Product guides found [here](https://nasa-ammos.github.io/anms-docs/user-guide/manual.pdf) and [here](https://nasa-ammos.github.io/anms-docs/product-guide/manual.pdf) respectively. 
+
+In terms of deviations, there are a number of open tickets in the ANMS repository that are not included in the v2.0 release plan, due to how certain tasks were out of scope for this release. Also note that CAMP and ACE are now managed under a different Github organization and therefore considered third-party libraries, so CAMP and ACE tickets were not included in the release plan or TRR. 
+
+# 4. Work Product Status
+
+In addition to the JPL-managed [MGSS Controlling and Reference Documents](https://wiki.jpl.nasa.gov/display/MGSS/MGSS+Controlling+and+Reference+Documents), the following documents are being used for this release:
+
+Document Title | DMS Doc and Revision ID | DMS Document Status
+-- | -- | --
+| ANMS TIP | DOC-002847 | Released 
+| ANMS Release Plan | N/A | N/A
+| ANMS Concept of Operations for V0.1 | DOC-005437 | Released (V0.1)
+| ANMS Requirements (SRD) | DOC-005083 | In-review
+| ANMS Architecture Design Document (ADD) | DOC-005089 | Released
+| ANMS Interface Specification (SIS) | DOC-005446 | Released (V1.0)
+| ANMS Test Plan | DOC-005538 | note: there’s just a blank row for this Doc number
+| ANMS Test Procedures/Specification | DOC-005439 rev - | note: this is for ANMS V1.0 (will need to be updated once New Test Procedures are submitted)
+| ANMS Release Description (RDD) | DOC-005447 rev A | Released
+| ANMS Product Guide | DOC-005444 rev B | In progress 
+| ANMS User Guide | DOC-005443 rev B | In progress 
+| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G I Released
+
+
+# 5. Requirements
+
+We removed the following untestable requirements, once listed (and now removed) from the Software Requirements Document:
+
+	•	4.2.1.2
+	•	4.2.4.1
+	•	4.3.2.1
+	•	4.3.2.3
+	•	4.4.2.4
+	•	4.5.1.2
+	•	4.5.2.2
+	•	4.5.3
+	•	4.6.3.5
+
+Total: 9
+
+# 6. Improvements
+
+Specific issues with `enhancement` label:
+
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
+|--|--|--|--|--
+| [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no | unchanged from v1.2
+| [#77 Upload New, Valid ADM](../issues/77) |  |  | no | unchanged from v1.2
+| [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no | unchanged from v1.2
+| [#134 Podman compatibility with ANMS](../issues/134) |  |  | no | unchanged from v1.2
+| [#141 Support for standardized building of containers](../issues/141) |  |  | no | unchanged from v1.2
+| [#142 Network ports in docker compose file](../issues/142) |  |  | no | unchanged from v1.2
+| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no | unchanged from v1.2
+| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no | unchanged from v1.2
+| [#152 Make ANMS functions accessible through backend API](../issues/152) |  |  | no | unchanged from v1.2
+| [#167 Remove ION dependency](../issues/167) | | | no | new
+| [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new
+| [#169 Provide a "light" deployment](../issues/169) | | | no | new
+| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new
+| [#176 Eliminate nginx container](../issues/176)|  |  | no | new
+
+Total number of new improvements: 14
+
+# 7. Defect Corrections
+
+Specific issues with `bug` label:
+
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
+|--|--|--|--|--
+| [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2
+| [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
+| [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
+| [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2
+
+| Defect Criticality | Correct Defect Count
+|--|--
+| CRIT-1 | 0
+| CRIT-2 | 0
+| CRIT-3 | 2 
+| CRIT-4 | 2 
+
+# 8. Sustaining Activities
+
+Specific issues with `sustainment` label:
+
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
+|--|--|--|--|--
+| [#103 Clean up SQL scripts under amp-sql](../issues/103)|  |  | no | unchanged from v1.2
+| [#125 Fix docker image build warnings](../issues/125)|  |  | no | unchanged from v1.2
+| [#126 Allow release building without starting containers](../issues/126)|  |  | no | unchanged from v1.2
+| [#136 Fix all Dependabot issues marked "Critical"](../issues/136)|  |  | yes | unchanged from v1.2
+| [#137 Fix all Dependabot issues marked "High"](../issues/137)|  |  | yes | unchanged from v1.2
+| [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  |  | yes | unchanged from v1.2
+| [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  |  | yes | unchanged from v1.2
+| [#147 Update third-party libraries](../issues/147)|  |  | no | unchanged from v1.2
+| [#148 Migrate CAMP repo](../issues/148) |  |  | no | unchanged from v1.2
+| [#149 Migrate ACE repo](../issues/149) |  |  | no | unchanged from v1.2
+
+Total number of sustaining activities: 10
+
+We are verifying the sustaining activities via regression testing (e.g. CI jobs to verify any branch or commit, and then actual regression testing done by our tester) and inspection (verified by our tester).
+
+# 9. Other
+
+Specific issues with `documentation` label:
+
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
+|--|--|--|--|--
+| [#28 System Status: Stopping services](../issues/28)|  |  | no  | unchanged from v1.2
+| [#96 Manage Agents](../issues/96)|  |  | no  | unchanged from v1.2
+| [#105 Time-Based Rule: Displays](../issues/105)|  |  | no  | unchanged from v1.2
+| [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no  | unchanged from v1.2
+| [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no  | unchanged from v1.2
+| [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no  | unchanged from v1.2
+| [#151 Update documentation of ANMS backend API](../issues/151) |  |  | no | unchanged from v1.2
+| [#153 Generalize Postgres SQL accessor API](../issues/153) |  |  | no | unchanged from v1.2
+
+Total number of documentation issues: 8
+
+Deviations from Release Plan v1.2:
+
+|Ticket|Customer|Estimate (hrs)|Security-related
+|--|--|--|--
+| [#3 Time-Based Rule: Edit String](../issues/3) |  |  | no
+| [#25 Navigation: ARI Submission](../issues/25) |  |  | no
+| [#32 Time-Based Rule: Cancel option](../issues/32) |  |  | no
+| [#115 State-Based Rule: Cancel option](../issues/115) |  |  | no
+| [#18 User Profile: User Profile tabs](../issues/18) |  |  | no
+| [#19 User Profile: User Profile lacks cancel option](../issues/19) |  |  | no
+| [#27 Navigation: Page refresh](../issues/27) |  |  | no
+| [#65 SLIM integration: Infusion of Lab-approved documentation and templating standards](../issues/65)|  |  | no
+| [#132 Resolve anms-ui dependency deprecations](../issues/132)|  |  | no
+
+Tickets not included in either v1.2 or v2.0 Release Plan:
+
+|Ticket|Customer|Estimate (hrs)|Security-related
+|--|--|--|--
+| [#1 Investigate potential scalability bottlenecks](../issues/1) |  |  | no
+| [#9 Time-Based Rule: Edit String](../issues/9) |  |  | no
+| [#10 Received Reports: Header Row](../issues/10) |  |  | no
+| [#12 Valid Message Conversion: Transcoder log display](../issues/12) |  |  | no
+| [#13 Valid Message Conversion: Pending](../issues/13) |  |  | no
+| [#14 Message Groups: Information option](../issues/14) |  |  | no
+| [#16 Manage Agents: Invalid TBR entries](../issues/16) |  |  | no
+| [#17 Received Reports: Report Title](../issues/17) |  |  | no
+| [#20 Add support to anms-core for multiple dynamic configuration and service connection strategies](../issues/20) |  |  | no
+| [#21 Transcoder registers supported codecs and configurations centrally](../issues/21) |  |  | no
+| [#31 ADM Listing: Missing controls](../issues/31) |  |  | no
+| [#42 Alerts: Alert IDs](../issues/42) |  |  | no
+| [#43 Alerts: Alert display](../issues/43) |  |  | no
+| [#44 Alerts: Alert selection](../issues/44) |  |  | no
+| [#45 Alerts: Alert redisplay](../issues/45) |  |  | no
+| [#46 Generate Reports: Source report input](../issues/46) |  |  | no
+| [#47 Upload New, Valid ADM: Missing Operation](../issues/47) |  |  | no
+| [#86 Valid Modifications to Existing ADM - Summary](../issues/86) |  |  | no
+| [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) |  |  | no
+| [#91 Received Reports - Report displays](../issues/91) |  |  | no
+| [#100 Manage Agents](../issues/100) |  |  | no
+| [#104 Agent Information - Agent address](../issues/104) |  |  | no
+| [#115 State-Based Rule - Cancel option](../issues/115) |  |  | no
+| [#145 Proxy Certificate handling cleanup for public distribution](../issues/145) |  |  | no
+| [#154 Capturing device data related to ARIs](../issues/154) |  |  | no
+| [#156 Migrate anms-ui build tools from vue-client to Vite](../issues/156) |  |  | no
+| [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) |  |  | no
+| [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) |  |  | no
+| [#175 update granfana to use new database](../issues/175) |  |  | no
+| [#177 Consider Publishing CI-build Docker/Podman Containers to ghcr.io](../issues/177) |  |  | no
+| [#185 anms-core failure](../issues/185) |  |  | no
+| [#186 Bump ION version](../issues/186) |  |  | no
+| [#187 Improve initial default ADM load process](../issues/187) |  |  | no
+| [#190 Validate WS Proxy functionality in CAM-Gateway](../issues/190) |  |  | no
+| [#199 adding columns to data_model table](../issues/199) |  |  | no
+
+Most of these tickets were not included in either release plan because they are low-criticality bugs, low priority sustainment activities, or enhancements to the UI which were deemed unnecessary for either release. Several other tickets were created after the approval of the release plan and were deemed to be more appropriate for the next ANMS release. 
+
+# 10. Test Objectives 
+
+The objective of this test is to verify the fixes, enhancements, and sustainment updates identified in the release plan, as well as finding usability issues. Overall capability has changed since version 1.1. 
+
+
+# 11. Test Environment 
+
+The ANMS proper runs on an RHEL 9 host within Podman (v5.2) containers. Each container is based on the RedHat UBI 9 image. All external authentication, authorization, and auditing (AAA) is provided by a CAM Gateway on the same host.  The local test environment uses an emulated CAM Gateway for isolation from external resources. When installed with a CAM Gateway, the ANMS relies on the related CAM and user directory to operate properly. Surrogate Agents and the Manager transport proxy for testing are provided by containers on the same host – the transport proxy and agents operate on an isolated test IP network. The ADMs chosen for test are pre-existing and network-oriented. A mission specific set of ADMs would be exercised as part of a more focused mission-integration test case.
+
+
+# 12. Key Test Cases 
+
+Each of the major functional areas is described with a representative test case as follows: 
+
+### Test Case 1: ANMS_FUN_ADM_001
+Description: ADM Listing
+Requirements/Improvements verified:
+* SRD-1977 (4.4.3) - The DAC shall allow for the query of data and the return of that data via interfaces
+* SRD-2017 (4.6.2.3) - The ACT shall allow users to remove AMA mutable definitions from AMA Agents to and through the ANMS
+* NOTE: The ACT will warn users if they are removing AMA Agent definitions from the local ANMS which are still known to be located on AMA Agents managed over an Agent Network
+
+### Test Case 2: ANMS_FUN_AGT_002
+Description: Manage Agents
+Requirements/Improvements verified:
+* SRD-1963 (4.3.5) - The CPC shall validate all data and control flows that it orchestrates through the ANMS
+* SRD-1967 (4.3.5.4) -The CPC shall perform basic validation of commands from Agent Communications interfaces intended for delivery to AMA Agents
+* SRD-1988 (4.5.2) -The AAC shall provide gateway interfaces for user applications on a UserNetwork to command AMA Agents
+* SRD-2014 (4.6.2) The ANMS shall provide an AMA Agent Console (ACT) used for constructing and sending AMA controls to AMA Agents via the ANMS
+* SRD-2016 (4.6.2.2) - The ACT shall allow users to send AMA mutable object definitions to AMA Agents to and through the ANMS
+
+### Test Case 3: ANMS_FUN_BLD_002
+Description: Generate Reports
+Requirements/Improvements verified:
+* SRD-1945 (4.3.1.2) - The CPC shall persistently store all AMA messages using Data Access interfaces
+* SRD-1946 (4.3.1.3) - The CPC shall pass AMA messages to the TCC using AMA Packaging Interfaces
+* SRD-2019 (4.6.2.5) - The ACT shall display available objects to the user to assist in the creation of AMA mutable objects and control execution
+
+### Test Case 4: ANMS_FUN_DAP_002
+Description: Received Reports
+Requirements/Improvements verified:
+* SRD-1956 (4.3.3.2) - The CPC shall track data processed to the extent necessary to determine the status of loaded automation controls
+* SRD-1969 (4.4.1) - The DAC shall transcode and otherwise alter the representation of data to aid in the efficiency of data storage and retrieval
+* SRD-1971 (4.4.2) -The DAC shall persist data for long-term storage in a way that can be retrieved by the on-line system
+* SRD-1972 (4.4.2.1) - The DAC shall maintain records of all historical messages and events within the ANMS system
+* SRD-2000 (4.6.1.3) -The DVA shall display network health statistics
+
+### Test Case 5: ANMS_EXP_SYS_001
+Description: User Profile
+Requirements/Improvements verified:
+* SRD-2006 (4.6.3.2) - The ADC shall provide mechanisms to create, update, and remove users from the ANMS. 
+* SRD-2007 (4.6.3.3) - The ADC shall provide mechanisms to create, update, and remove user roles and groups from the ANMS. 
+* SRD-2008 (4.6.3.4) - The ADC shall maintain the mapping of users to user roles and groups. 
+
+
+### Test Case 6: ANMS_FUN_TCC_001
+Description: Valid Message Conversion
+Requirements/Improvements verified:
+* SRD-1930 (4.2.1) - The TCC shall convert AMA objects from one supported AMA format to another through the use of codecs
+* SRD-1931 (4.2.1.1) - The TCC shall provide functions and codecs for the translation to/from defined AMA object formats
+* SRD-1940 (4.2.4) - The TCC shall store information needed to properly transcode and verify AMA objects
+
+
+# 13. Test Personnel 
+
+| Person | Role | Assignment(s) | Availability (hours)
+|--|--|--|--
+| Karen Goldee | Test User | Execute test procedures | 80
+| David Linko | Support | Supports SW components | 20
+| Brian Sipos | Support | Supports SW deployment | 20
+
+Total hours: 120
+
+# 14. Test Effort Rationale 
+
+When used with a CAM Emulator and local surrogate Agents, there are no external dependencies associated with testing. The test effort schedule for formal testing is 8/15/2025 through 10/14/2024, and the total test execution time is summed from the individual test case estimates in the ANMS Test Plan. Test personnel are shared among a few other active projects. 
+
+# 15. Test Constraint And Risks
+
+If testing with a CAM Server is desired then more coordination with the test environment is needed because the CAM Gateway must run with an associated CAM Server. Likewise, if testing with external Agents is desired then coordination with hosts/owners of those Agents is needed because the Agent—Manager association requires some manual configuration.
+
+# 16. Action Item Status 
+
+None to report.
+
+# 17. Deviations 
+
+None to report 
