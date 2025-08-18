@@ -59,7 +59,7 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS Release Description (RDD) | DOC-005447 rev A | Released
 | ANMS Product Guide | DOC-005444 rev B | In progress 
 | ANMS User Guide | DOC-005443 rev B | In progress 
-| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G I Released
+| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G I | Released
 
 
 # 5. Requirements
