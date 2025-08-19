@@ -29,9 +29,6 @@
 | MGSS Security Systems Engineer | Mike Pajevski
 | Task Cognizant Engineer | Madeline Farina
 | Task Lead | Brian Sipos
-
-|  |  | 
-|--|--
 | Customers | JPL DSN 
 
 # 3. Software Overview 
