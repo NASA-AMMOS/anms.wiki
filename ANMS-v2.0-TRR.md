@@ -50,16 +50,16 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 -- | -- | --
 | ANMS TIP | DOC-002847 | Released 
 | ANMS Release Plan | N/A | N/A
-| ANMS Concept of Operations for V0.1 | DOC-005437 | Released (V0.1)
+| ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
 | ANMS Requirements (SRD) | DOC-005083 | In-review
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
-| ANMS Interface Specification (SIS) | DOC-005446 | Released (V1.0)
+| ANMS Interface Specification (SIS) | DOC-005446 | Released 
 | ANMS Test Plan | DOC-005749 rev B | In-review
 | ANMS Test Specification | DOC-005750 rev C | In-review
 | ANMS Release Description (RDD) | DOC-005447 rev A | Released
 | ANMS Product Guide | DOC-005444 rev B | In progress 
 | ANMS User Guide | DOC-005443 rev B | In progress 
-| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G I | Released
+| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G | Released
 
 
 # 5. Requirements
