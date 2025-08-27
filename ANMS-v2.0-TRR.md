@@ -20,16 +20,15 @@
 # 2. Review Board
 |  |  | 
 |--|--
-| Review Board Chair | Scott Markham
-| MGSS Chief Engineer | Costin Radulescu
-| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
-| AEM Task Manager | Josh Choi
-| MGSS System Test Lead | Dipak Achhnani
-| MGSS Assurance Engineer | Eva Bokor
-| MGSS Security Systems Engineer | Mike Pajevski
-| Task Cognizant Engineer | Madeline Farina
-| Task Lead | Brian Sipos
-| Customers | JPL DSN 
+| Review Board Chair | Jamie Shin
+| MGSS Chief Engineer | Michele Vogt
+| ANMS Task Lead | Madeline Farina
+| MGSS Software Quality Assurance Engineer | Eva Bokor
+| MGSS MCS AEM | Erik Monson
+| MGSS System Test Lead | Madonna Ryan
+| MGSS Cybersecurity Engineer | Mike Pajevski
+| MGSS Customer Support Lead | Scott Markham
+| Customer | Kathy Rockwell
 
 # 3. Software Overview 
 
@@ -48,9 +47,9 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS TIP | DOC-002847 | Released 
 | ANMS Release Plan | N/A | N/A
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
-| ANMS Requirements (SRD) | DOC-005083 | In-review
+| ANMS Requirements (SRD) | DOC-005083 rev B | Released
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
-| ANMS Interface Specification (SIS) | DOC-005446 | Released 
+| ANMS Interface Specification (SIS) | DOC-005446 | In-review 
 | ANMS Test Plan | DOC-005749 rev B | In-review
 | ANMS Test Specification | DOC-005750 rev C | In-review
 | ANMS Release Description (RDD) | DOC-005447 rev A | Released
@@ -61,7 +60,7 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 
 # 5. Requirements
 
-We removed the following untestable requirements, once listed (and now removed) from the Software Requirements Document:
+We removed the following untestable requirements, once listed (and now removed) from the Software Requirements Document rev B:
 
 	•	4.2.1.2
 	•	4.2.4.1
@@ -284,7 +283,7 @@ Total hours: 120
 
 # 14. Test Effort Rationale 
 
-When used with a CAM Emulator and local surrogate Agents, there are no external dependencies associated with testing. The test effort schedule for formal testing is 8/15/2025 through 10/14/2024, and the total test execution time is summed from the individual test case estimates in the ANMS Test Plan. Test personnel are shared among a few other active projects. 
+When used with a CAM Emulator and local surrogate Agents, there are no external dependencies associated with testing. The test effort schedule for formal testing is 9/4/2025 through 10/14/2025, and the total test execution time is summed from the individual test case estimates in the ANMS Test Plan. Test personnel are shared among a few other active projects. 
 
 # 15. Test Constraint And Risks
 
