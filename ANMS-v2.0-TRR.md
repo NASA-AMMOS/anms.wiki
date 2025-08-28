@@ -47,7 +47,7 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS TIP | DOC-002847 | Released 
 | ANMS Release Plan | N/A | N/A
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
-| ANMS Requirements (SRD) | DOC-005083 rev A | Released
+| ANMS Requirements (SRD) | DOC-005083 rev B | In signature
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
 | ANMS Interface Specification (SIS) | DOC-005446 | In-review 
 | ANMS Test Plan | DOC-005749 rev B | In-review
@@ -79,35 +79,37 @@ Total: 9
 
 Specific issues with `enhancement` label:
 
-|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--|--
-| [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no | unchanged from v1.2
-| [#77 Upload New, Valid ADM](../issues/77) |  |  | no | unchanged from v1.2
-| [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no | unchanged from v1.2
-| [#134 Podman compatibility with ANMS](../issues/134) |  |  | no | unchanged from v1.2
-| [#141 Support for standardized building of containers](../issues/141) |  |  | no | unchanged from v1.2
-| [#142 Network ports in docker compose file](../issues/142) |  |  | no | unchanged from v1.2
-| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no | unchanged from v1.2
-| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no | unchanged from v1.2
-| [#152 Make ANMS functions accessible through backend API](../issues/152) |  |  | no | unchanged from v1.2
-| [#167 Remove ION dependency](../issues/167) | | | no | new
-| [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new
-| [#169 Provide a "light" deployment](../issues/169) | | | no | new
-| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new
-| [#176 Eliminate nginx container](../issues/176)|  |  | no | new
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation|Procedure Test(s)
+|--|--|--|--|--|--
+| [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no | unchanged from v1.2 | ANMS_FUN_BLD_007 (TYPEDEF)
+| [#77 Upload New, Valid ADM](../issues/77) |  |  | no | unchanged from v1.2 | ANMS_FUN_ADM_002 (Upload New, Valid ADM)
+| [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule)
+| [#134 Podman compatibility with ANMS](../issues/134) |  |  | no | unchanged from v1.2 | ANMS_EXP_DAP_001 (Default Displays)
+| [#141 Support for standardized building of containers](../issues/141) |  |  | no | unchanged from v1.2 | ANMS_EXP_AGT_002 (Manage Agents)
+| [#142 Network ports in docker compose file](../issues/142) |  |  | no | unchanged from v1.2 | ANMS_EXP_SYS_002 (Login)
+| [#143 Remove usage of docker.sock in anms-core image](../issues/143) |  |  | no | unchanged from v1.2 | ANMS_EXP_ADM_001 (Display)
+| [#146 Podman: review usage of privileged and cap_add flags](../issues/146) |  |  | no | unchanged from v1.2 | ANMS_FUN_AGT_002 (Manage Agents)
+| [#152 Make ANMS functions accessible through backend API](../issues/152) |  |  | no | unchanged from v1.2 | ANMS_FUN_BLD_004 (Generate Tables)
+| [#167 Remove ION dependency](../issues/167) | | | no | new | ANMS_FUN_BLD_010 (State-Based Rule)
+| [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new | ANMS_FUN_BLD_009 (Multiple Controls)
+| [#169 Provide a "light" deployment](../issues/169) | | | no | new | ANMS_EXP_SYS_002 (Login)
+| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new | N/A
+| [#176 Eliminate nginx container](../issues/176)|  |  | no | new | ANMS_EXP_SYS_002 (Login)
 
 Total number of new improvements: 14
+
+Note that for #171, the associate procedure test was determined to be not applicable to the testing done by our tester and was therefore removed from table 6.4 in the Test Plan. 
 
 # 7. Defect Corrections
 
 Specific issues with `bug` label:
 
-|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--|--
-| [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2
-| [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
-| [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
-| [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation|Procedure Test(s)
+|--|--|--|--|--|--
+| [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2 | ANMS_FUN_BLD_007 (TYPEDEF)
+| [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2 | ANMS_FUN_BLD_002 (Generate Reports)
+| [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2 | ANMS_FUN_BLD_002 (Generate Reports), ANMS_FUN_BLD_004 (Generate Tables)
+| [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2 | ANMS_FUN_SYS_001 (System Status)
 
 | Defect Criticality | Correct Defect Count
 |--|--
@@ -120,18 +122,18 @@ Specific issues with `bug` label:
 
 Specific issues with `sustainment` label:
 
-|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--|--
-| [#103 Clean up SQL scripts under amp-sql](../issues/103)|  |  | no | unchanged from v1.2
-| [#125 Fix docker image build warnings](../issues/125)|  |  | no | unchanged from v1.2
-| [#126 Allow release building without starting containers](../issues/126)|  |  | no | unchanged from v1.2
-| [#136 Fix all Dependabot issues marked "Critical"](../issues/136)|  |  | yes | unchanged from v1.2
-| [#137 Fix all Dependabot issues marked "High"](../issues/137)|  |  | yes | unchanged from v1.2
-| [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  |  | yes | unchanged from v1.2
-| [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  |  | yes | unchanged from v1.2
-| [#147 Update third-party libraries](../issues/147)|  |  | no | unchanged from v1.2
-| [#148 Migrate CAMP repo](../issues/148) |  |  | no | unchanged from v1.2
-| [#149 Migrate ACE repo](../issues/149) |  |  | no | unchanged from v1.2
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation|Procedure Test(s)
+|--|--|--|--|--|--
+| [#103 Clean up SQL scripts under amp-sql](../issues/103)|  |  | no | unchanged from v1.2 | ANMS_FUN_DAP_001 (ARI Display), ANMS_FUN_DAP_002 (Received Reports), ANMS_FUN_AGT_001 (Agent Information), ANMS_FUN_BLD_002 (Generate Reports)
+| [#125 Fix docker image build warnings](../issues/125)|  |  | no | unchanged from v1.2 | ANMS_EXP_DAP_001 (Default Displays)
+| [#126 Allow release building without starting containers](../issues/126)|  |  | no | unchanged from v1.2 | ANMS_EXP_DAP_001 (Default Displays)
+| [#136 Fix all Dependabot issues marked "Critical"](../issues/136)|  |  | yes | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
+| [#137 Fix all Dependabot issues marked "High"](../issues/137)|  |  | yes | unchanged from v1.2 | ANMS_FUN_BLD_002 (Generate Reports)
+| [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138)|  |  | yes | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
+| [#139 Fix all Dependabot issues marked "Moderate" Set 2](../issues/139)|  |  | yes | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
+| [#147 Update third-party libraries](../issues/147)|  |  | no | unchanged from v1.2 | ANMS_FUN_AGT_002 (Manage Agents)
+| [#148 Migrate CAMP repo](../issues/148) |  |  | no | unchanged from v1.2 | ANMS_FUN_AGT_002 (Manage Agents)
+| [#149 Migrate ACE repo](../issues/149) |  |  | no | unchanged from v1.2 | ANMS_FUN_AGT_002 (Manage Agents)
 
 Total number of sustaining activities: 10
 
@@ -141,20 +143,20 @@ We are verifying the sustaining activities via regression testing (e.g. CI jobs 
 
 Specific issues with `documentation` label:
 
-|Ticket|Customer|Estimate (hrs)|Security-related|Deviation
-|--|--|--|--|--
-| [#28 System Status: Stopping services](../issues/28)|  |  | no  | unchanged from v1.2
-| [#96 Manage Agents](../issues/96)|  |  | no  | unchanged from v1.2
-| [#105 Time-Based Rule: Displays](../issues/105)|  |  | no  | unchanged from v1.2
-| [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no  | unchanged from v1.2
-| [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no  | unchanged from v1.2
-| [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no  | unchanged from v1.2
-| [#151 Update documentation of ANMS backend API](../issues/151) |  |  | no | unchanged from v1.2
-| [#153 Generalize Postgres SQL accessor API](../issues/153) |  |  | no | unchanged from v1.2
+|Ticket|Customer|Estimate (hrs)|Security-related|Deviation|Procedure Test(s)
+|--|--|--|--|--|--
+| [#28 System Status: Stopping services](../issues/28)|  |  | no  | unchanged from v1.2 | ANMS_FUN_SYS_001 (System Status)
+| [#96 Manage Agents](../issues/96)|  |  | no  | unchanged from v1.2 | ANMS_FUN_AGT_002 (Manage Agents)
+| [#105 Time-Based Rule: Displays](../issues/105)|  |  | no  | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule)
+| [#107 Time-Based Rule: parameter definition](../issues/107)|  |  | no  | unchanged from v1.2 | ANMS_FUN_BLD_001 (Time-Based Rule)
+| [#118 ADM Listing: ANMS ADMs differ from earlier](../issues/118) |  |  | no  | unchanged from v1.2 | ANMS_FUN_ADM_001 (ADM Listing)
+| [#144 Use volume mounts for docker/podman](../issues/144) |  |  | no  | unchanged from v1.2 | ANMS_EXP_DAP_001 (Default Displays)
+| [#151 Update documentation of ANMS backend API](../issues/151) |  |  | no | unchanged from v1.2 | ANMS_FUN_BLD_004 (Generate Tables)
+| [#153 Generalize Postgres SQL accessor API](../issues/153) |  |  | no | unchanged from v1.2 | ANMS_FUN_BLD_004 (Generate Tables)
 
 Total number of documentation issues: 8
 
-Deviations from Release Plan v1.2:
+Deviations from Release Plan v1.2 (i.e. these tickets were removed from RP v1.2 for RP v2.0):
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
