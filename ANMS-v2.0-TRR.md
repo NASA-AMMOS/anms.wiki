@@ -40,22 +40,23 @@ In terms of deviations, there are a number of open tickets in the ANMS repositor
 
 # 4. Work Product Status
 
-In addition to the JPL-managed [MGSS Controlling and Reference Documents](https://wiki.jpl.nasa.gov/display/MGSS/MGSS+Controlling+and+Reference+Documents), the following documents are being used for this release:
+In addition to the JPL-managed [MGSS Controlling and Reference Documents](https://wiki.jpl.nasa.gov/display/MGSS/MGSS+Controlling+and+Reference+Documents) (specifically v1.2, for SDR rev10 compliance), the following documents are being used for this release:
 
 Document Title | DMS Doc and Revision ID | DMS Document Status
 -- | -- | --
 | ANMS TIP | DOC-002847 | Released 
 | ANMS Release Plan | N/A | N/A
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
-| ANMS Requirements (SRD) | DOC-005083 rev B | Released
+| ANMS Requirements (SRD) | DOC-005083 rev A | Released
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
 | ANMS Interface Specification (SIS) | DOC-005446 | In-review 
 | ANMS Test Plan | DOC-005749 rev B | In-review
 | ANMS Test Specification | DOC-005750 rev C | In-review
-| ANMS Release Description (RDD) | DOC-005447 rev A | Released
+| ANMS Test Report | (pending) | In progress
+| ANMS Release Description (RDD) | DOC-005447 rev A | In progress
 | ANMS Product Guide | DOC-005444 rev B | In progress 
 | ANMS User Guide | DOC-005443 rev B | In progress 
-| MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev G | Released
+| ANMS Software Design Document (SDD) | DOC-005445 | Released
 
 
 # 5. Requirements
@@ -216,7 +217,7 @@ The objective of this test is to verify the fixes, enhancements, and sustainment
 
 # 11. Test Environment 
 
-The ANMS proper runs on an RHEL 9 host within Podman (v5.2) containers. Each container is based on the RedHat UBI 9 image. All external authentication, authorization, and auditing (AAA) is provided by a CAM Gateway on the same host.  The local test environment uses an emulated CAM Gateway for isolation from external resources. When installed with a CAM Gateway, the ANMS relies on the related CAM and user directory to operate properly. Surrogate Agents and the Manager transport proxy for testing are provided by containers on the same host – the transport proxy and agents operate on an isolated test IP network. The ADMs chosen for test are pre-existing and network-oriented. A mission specific set of ADMs would be exercised as part of a more focused mission-integration test case.
+The ANMS proper runs on an RHEL 9 host within Podman (v5.2) containers. Each container is based on the RedHat UBI 9 image. All external authentication, authorization, and auditing (AAA) is provided by a CAM Gateway on the same host.  The local test environment uses an emulated CAM Gateway for isolation from external resources. When installed with a CAM Gateway, the ANMS relies on the related CAM and user directory to operate properly. Surrogate Agents and the Manager transport proxy for testing are provided by containers on the same host – the transport proxy and agents operate on an isolated test IP network. The ADMs chosen for test are pre-existing and network-oriented. A mission specific set of ADMs would be exercised as part of a more focused mission-integration test case. Third-party libraries like CAMP and ACE are used by ANMS as well. 
 
 
 # 12. Key Test Cases 
@@ -275,11 +276,11 @@ Requirements/Improvements verified:
 
 | Person | Role | Assignment(s) | Availability (hours)
 |--|--|--|--
-| Karen Goldee | Test User | Execute test procedures | 80
+| Karen Goldee | Test User | Execute test procedures | 100
 | David Linko | Support | Supports SW components | 20
 | Brian Sipos | Support | Supports SW deployment | 20
 
-Total hours: 120
+Total hours: 140
 
 # 14. Test Effort Rationale 
 
@@ -291,7 +292,7 @@ If testing with a CAM Server is desired then more coordination with the test env
 
 # 16. Action Item Status 
 
-None to report.
+* Action Item MGSSAITS-1826 : opened at the v1.1 DDR (now closed)
 
 # 17. Deviations 
 
