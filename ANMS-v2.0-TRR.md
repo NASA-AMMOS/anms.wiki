@@ -170,47 +170,8 @@ Deviations from Release Plan v1.2 (i.e. these tickets were removed from RP v1.2 
 | [#65 SLIM integration: Infusion of Lab-approved documentation and templating standards](../issues/65)|  |  | no | sustainment
 | [#132 Resolve anms-ui dependency deprecations](../issues/132)|  |  | no | sustainment
 
-Tickets not included in either v1.2 or v2.0 Release Plan:
 
-|Ticket|Customer|Estimate (hrs)|Security-related|Label
-|--|--|--|--|--
-| [#1 Investigate potential scalability bottlenecks](../issues/1) |  |  | no | bug (CRIT-4)
-| [#9 Time-Based Rule: Edit String](../issues/9) |  |  | no | bug (CRIT-4)
-| [#10 Received Reports: Header Row](../issues/10) |  |  | no | enhancement
-| [#12 Valid Message Conversion: Transcoder log display](../issues/12) |  |  | no | bug (CRIT-4)
-| [#13 Valid Message Conversion: Pending](../issues/13) |  |  | no | bug (CRIT-4)
-| [#14 Message Groups: Information option](../issues/14) |  |  | no | enhancement
-| [#16 Manage Agents: Invalid TBR entries](../issues/16) |  |  | no | bug (CRIT-4)
-| [#17 Received Reports: Report Title](../issues/17) |  |  | no | bug (CRIT-4)
-| [#20 Add support to anms-core for multiple dynamic configuration and service connection strategies](../issues/20) |  |  | no | bug (CRIT-4)
-| [#21 Transcoder registers supported codecs and configurations centrally](../issues/21) |  |  | no | bug (CRIT-4)
-| [#31 ADM Listing: Missing controls](../issues/31) |  |  | no | bug (CRIT-4)
-| [#42 Alerts: Alert IDs](../issues/42) |  |  | no | bug (CRIT-4)
-| [#43 Alerts: Alert display](../issues/43) |  |  | no | bug (CRIT-4)
-| [#44 Alerts: Alert selection](../issues/44) |  |  | no | enhancement
-| [#45 Alerts: Alert redisplay](../issues/45) |  |  | no | bug (CRIT-4)
-| [#46 Generate Reports: Source report input](../issues/46) |  |  | no | bug (CRIT-4)
-| [#47 Upload New, Valid ADM: Missing Operation](../issues/47) |  |  | no | bug (CRIT-4)
-| [#86 Valid Modifications to Existing ADM - Summary](../issues/86) |  |  | no | enhancement
-| [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) |  |  | no | bug (CRIT-4)
-| [#91 Received Reports - Report displays](../issues/91) |  |  | no | bug (CRIT-4)
-| [#100 Manage Agents](../issues/100) |  |  | no | enhancement
-| [#104 Agent Information - Agent address](../issues/104) |  |  | no | bug (CRIT-4)
-| [#115 State-Based Rule - Cancel option](../issues/115) |  |  | no | enhancement
-| [#145 Proxy Certificate handling cleanup for public distribution](../issues/145) |  |  | no | enhancement
-| [#154 Capturing device data related to ARIs](../issues/154) |  |  | no | enhancement
-| [#156 Migrate anms-ui build tools from vue-client to Vite](../issues/156) |  |  | no | enhancement
-| [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) |  |  | no | sustainment
-| [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) |  |  | no | bug (CRIT-4)
-| [#175 update granfana to use new database](../issues/175) |  |  | no | sustainment
-| [#177 Consider Publishing CI-build Docker/Podman Containers to ghcr.io](../issues/177) |  |  | no | enhancement
-| [#185 anms-core failure](../issues/185) |  |  | no | bug (CRIT-4)
-| [#186 Bump ION version](../issues/186) |  |  | no | enhancement
-| [#187 Improve initial default ADM load process](../issues/187) |  |  | no | enhancement
-| [#190 Validate WS Proxy functionality in CAM-Gateway](../issues/190) |  |  | no | sustainment
-| [#199 adding columns to data_model table](../issues/199) |  |  | no | sustainment
-
-Most of these tickets were not included in either release plan because they are low-criticality bugs, low priority sustainment activities, or enhancements to the UI which were deemed unnecessary for either release. Several other tickets were created after the approval of the release plan and were deemed to be more appropriate for the next ANMS release. 
+These tickets were not included in the v2.0 release plan because they are low-criticality bugs, low priority sustainment activities, or enhancements to the UI which were deemed unnecessary for the release. Several other tickets were created after the approval of the release plan and were deemed to be more appropriate for the next ANMS release. 
 
 # 10. Test Objectives 
 
