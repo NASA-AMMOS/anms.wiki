@@ -22,7 +22,8 @@
 |--|--
 | Review Board Chair | Jamie Shin
 | MGSS Chief Engineer | Michele Vogt
-| ANMS Task Lead | Madeline Farina
+| ANMS Task Lead | Brian Sipos
+| ANMS CogE | Madeline Farina
 | MGSS Software Quality Assurance Engineer | Eva Bokor
 | MGSS MCS AEM | Erik Monson
 | MGSS System Test Lead | Madonna Ryan
