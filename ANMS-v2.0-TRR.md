@@ -94,7 +94,7 @@ Specific issues with `enhancement` label:
 | [#167 Remove ION dependency](../issues/167) | | | no | new | ANMS_FUN_BLD_010 (State-Based Rule)
 | [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new | ANMS_FUN_BLD_009 (Multiple Controls)
 | [#169 Provide a "light" deployment](../issues/169) | | | no | new | ANMS_EXP_SYS_002 (Login)
-| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new | N/A
+| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new | Verified by inspection
 | [#176 Eliminate nginx container](../issues/176)|  |  | no | new | ANMS_EXP_SYS_002 (Login)
 
 Total number of new improvements: 14
@@ -176,7 +176,7 @@ These tickets were not included in the v2.0 release plan because they are low-cr
 
 # 10. Test Objectives 
 
-The objective of this test is to verify the fixes, enhancements, and sustainment updates identified in the release plan, as well as finding usability issues. Overall capability has changed since version 1.1. 
+The objective of these tests is to verify the fixes, enhancements, and sustainment updates identified in the release plan, as well as finding usability issues. Overall capability has changed since version 1.1. 
 
 
 # 11. Test Environment 
@@ -260,7 +260,7 @@ When used with a CAM Emulator and local surrogate Agents, there are no external 
 
 # 15. Test Constraint And Risks
 
-If testing with a CAM Server is desired then more coordination with the test environment is needed because the CAM Gateway must run with an associated CAM Server. Likewise, if testing with external Agents is desired then coordination with hosts/owners of those Agents is needed because the Agent—Manager association requires some manual configuration.
+If testing with a CAM Server is desired, then more coordination with the test environment is needed because the CAM Gateway must run with an associated CAM Server. Likewise, if testing with external Agents is desired then coordination with hosts/owners of those Agents is needed because the Agent—Manager association requires some manual configuration.
 
 # 16. Action Item Status 
 
