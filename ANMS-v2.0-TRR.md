@@ -181,7 +181,15 @@ The objective of this test is to verify the fixes, enhancements, and sustainment
 
 # 11. Test Environment 
 
-The ANMS proper runs on an RHEL 9 host within Podman (v5.2) containers. Each container is based on the RedHat UBI 9 image. All external authentication, authorization, and auditing (AAA) is provided by a CAM Gateway on the same host.  The local test environment uses an emulated CAM Gateway for isolation from external resources. When installed with a CAM Gateway, the ANMS relies on the related CAM and user directory to operate properly. Surrogate Agents and the Manager transport proxy for testing are provided by containers on the same host – the transport proxy and agents operate on an isolated test IP network. The ADMs chosen for test are pre-existing and network-oriented. A mission specific set of ADMs would be exercised as part of a more focused mission-integration test case. Third-party libraries like CAMP and ACE are used by ANMS as well. 
+* The ANMS proper runs on an RHEL 9 host within Podman (v5.2) containers
+* Each container is based on the RedHat UBI 9 image
+* All external authentication, authorization, and auditing (AAA) is provided by a CAM Gateway on the same host
+* The local test environment uses an emulated CAM Gateway for isolation from external resources
+* When installed with a CAM Gateway, the ANMS relies on the related CAM and user directory to operate properly
+* Surrogate Agents and the Manager transport proxy for testing are provided by containers on the same host – the transport proxy and agents operate on an isolated test IP network
+* The ADMs chosen for test are pre-existing and network-oriented
+* A mission specific set of ADMs would be exercised as part of a more focused mission-integration test case
+* Third-party libraries like CAMP and ACE are used by ANMS as well 
 
 
 # 12. Key Test Cases 
