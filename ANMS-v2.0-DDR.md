@@ -231,15 +231,22 @@ Total number of sustaining activities: 23
 ### Test Case 1: ANMS_FUN_DAP_002 
 * Description: Received Reports
 * Result: Passed with Comments
-* Reason: Test case executed as specified in the test specification. It would be useful to be able to see the entire 'report-list' column in the Received Reports panel.  It is awkward to scroll through the field to review its contents.  Adding an option to hover over the entire field  or to export the selection would help.
-* Issues: 
+* Reason: Test case executed as specified in the test specification. It would be useful to be able to see the entire 'report-list' column in the Received Reports panel.  It is awkward to scroll through the field to review its contents.  Adding an option to hover over the entire field  or to export the selection would help. 
 
 ### Test Case 2: ANMS_EXP_DAP_005 
 * Description: ARIs
 * Result: Passed with Known Issue
 * Reason: Test case executed as specified in the test specification,  with known issue for missing panel information icon, previously submitted.
-* Issues:
 
+### Test Case 3: ANMS_FUN_BLD_006 
+* Description: Variables
+* Result: Partial
+* Reason: Variables were successfully generated and used in reports, but results were not obtained when submitted to an agent.  It is the responsibility of the agent to evaluate the expression, making this issue out of the purview of ANMS.
+
+### Test Case 3: ANMS_FUN_BLD_009 
+* Description: Multiple Controls
+* Result: Partial
+* Reason: Expected resullts for TBRs with multiple controls sent to two agents did not consistently produce the expected results.
 
 # 9. Unverified Requirements
 
