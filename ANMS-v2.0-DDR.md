@@ -1,21 +1,22 @@
 # 1. Agenda
 
-* Review Board
-* Software Overview
-* Work Product Status
-* Requirements
-* List of Software Change 
-* Test Status Summary
-* Test Case Explanation(s)
-* Unverified Requirements
-* Unverified Improvements
-* Unverified Defect Corrections
-* Software Status
-* Open Defect Summary
-* Open CRIT 1 & 2 Defects
-* Action Item Status
-* Deviation Summary
-* Deviations
+1. Agenda
+1. Review Board
+1. Software Overview
+1. Work Product Status
+1. Requirements
+1. List of Software Change 
+1. Test Status Summary
+1. Test Case Explanation(s)
+1. Unverified Requirements
+1. Unverified Improvements
+1. Unverified Defect Corrections
+1. Software Status
+1. Open Defect Summary
+1. Open CRIT 1 & 2 Defects
+1. Action Item Status
+1. Deviation Summary
+1. Deviations
 
 # 2. Review Board
 |  |  | 
@@ -58,7 +59,7 @@ Terms:
 Version 2 of ANMS is a refinement of capability and a synchronization with the latest IETF and CCSDS drafts. This release removes JPL ION as a direct deployment dependency. Because of this, the ANMS does not configure or depend upon BP security or any particular convergence layers. This removes the need to configure ION or any other BPA for the developer. The v2.0 update includes defect fixes, usability enhancements, and sustainment updates.
 
 ## Parts
-* The logical diagram found in the ANMS Product guide found [here](https://nasa-ammos.github.io/anms-docs/product-guide/manual.pdf) includes 4 primary types of host
+* The logical diagram found in the ANMS Product guide found [here](https://nasa-ammos.github.io/anms-docs/product-guide/manual.pdf) includes 5 primary types of host 
 * The User Agent and Managed Device can have any number of instances (simultaneous use is resource-limited but in the thousands for modest resources)
 
  ![alt](https://nasa-ammos.github.io/anms-docs/product-guide/html/anms-components-protocol.svg)
@@ -217,47 +218,27 @@ Total number of sustaining activities: 23
 | Metric | Count
 |--|--
 | Total Number of Tests | 35
-| Passed | 21
-| Partial pass | 3
+| Passed | 23
+| Passed with Comments | 9
+| Passed with Known Issues | 1
+| Partial pass | 2
 | Deferred | 0
-| Not executed | 1
+| Not executed | 0
 | Failed | 0
 
 # 8. Test Case Explanation(s)
 
-### Test Case 1: ANMS_FUN_ADM_001
-Description: ADM Listing
-Result: 
-Reason: 
-Issues: 
+### Test Case 1: ANMS_FUN_DAP_002 
+* Description: Received Reports
+* Result: Passed with Comments
+* Reason: Test case executed as specified in the test specification. It would be useful to be able to see the entire 'report-list' column in the Received Reports panel.  It is awkward to scroll through the field to review its contents.  Adding an option to hover over the entire field  or to export the selection would help.
+* Issues: 
 
-### Test Case 2: ANMS_FUN_AGT_002
-Description: Manage Agents
-Result: 
-Reason: 
-Issues:
-
-### Test Case 3: ANMS_FUN_BLD_002
-Description: Generate Reports
-Result: 
-Reason: 
-Issues:
-
-### Test Case 4: ANMS_FUN_DAP_002
-Result: 
-Reason: 
-Issues:
-
-### Test Case 5: ANMS_EXP_SYS_001
-Result: 
-Reason: 
-Issues:
-
-
-### Test Case 6: ANMS_FUN_TCC_001
-Result: 
-Reason: 
-Issues:
+### Test Case 2: ANMS_EXP_DAP_005 
+* Description: ARIs
+* Result: Passed with Known Issue
+* Reason: Test case executed as specified in the test specification,  with known issue for missing panel information icon, previously submitted.
+* Issues:
 
 
 # 9. Unverified Requirements
@@ -279,11 +260,12 @@ There are none.
 
 # 12. Software Status
 
-SLOC refers to Source lines of code.
 
-| Component | Code Size | SLOC Added | SLOC Changed | Code Coverage
-|--|--|--|--|--
-| 
+| Component | Lines of Code | Lines added | Total Lines | Comment Lines | Code Coverage
+|--|--|--|--|--|--
+| ANMS | 10.3k | 1.6k | 47.5k | 2.9k | TBD
+
+Code Cover is TBD because we do not have an built-in mechanism to collect code coverage from ANMS as a deployed system.
 
 * CM Tool: Github, CM Repository: https://github.com/NASA-AMMOS/anms
 
