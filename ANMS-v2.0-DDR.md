@@ -276,7 +276,7 @@ Code Cover is TBD because we do not have an built-in mechanism to collect code c
 
 * CM Tool: Github, CM Repository: https://github.com/NASA-AMMOS/anms
 
-* Package: Binary Release and Source Release TBD for ICA ID 
+* Package: ICA for v2.0 release is ICA-48271: https://jira.jpl.nasa.gov/browse/ICA-48271
 
 # 13. Open Defect Summary
 
