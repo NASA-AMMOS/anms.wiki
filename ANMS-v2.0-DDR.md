@@ -25,7 +25,7 @@
 | MGSS Chief Engineer | Michele Vogt
 | ANMS Task Lead |David Linko (for Brian Sipos)
 | ANMS CogE | Madeline Farina
-| MGSS Software Quality Assurance Engineer | Eva Bokor
+| MGSS Software Quality Assurance Engineer | N/A
 | MGSS MCS AEM | Erik Monson
 | MGSS System Test Lead | Madonna Ryan
 | MGSS Cybersecurity Engineer | Mike Pajevski
@@ -105,6 +105,8 @@ Total: 9
 There are no new requirements.
 
 # 6. List of Software Changes 
+
+Data collected on 10/14/2025
 
 ## Improvements
 
