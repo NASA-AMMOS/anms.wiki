@@ -299,7 +299,7 @@ This release has no CRIT-1 or 2 defects.
 
 # 15. Action Item Status 
 
-* Action Item MGSSAITS-1826 : opened at the v1.1 DDR (now closed) 
+* Action Item MGSSAITS-1819 : opened at the v1.1 DDR (now closed) 
 
 # 16. Deviation Summary
 
