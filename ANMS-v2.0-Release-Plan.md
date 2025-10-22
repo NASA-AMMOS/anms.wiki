@@ -78,9 +78,14 @@ Specific issues with `enhancement` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
 |--|--|--|--|--
+| [#10 Received Reports: Header Row](../issues/10) | | no | new |
+| [#14 Message Groups: Information Option](../issues/14) | | no | new |
+| [#25: Navigation: ARI Submission](../issues/25) | | no | new |
 | [#38 EDDs: ARI selection on Build tab](../issues/38) |  |  | no | unchanged from v1.2
 | [#77 Upload New, Valid ADM](../issues/77) |  |  | no | unchanged from v1.2
+| [#100 Manage Agents](../issues/100) | | no | new |
 | [#106 Time-Based Rule: Control creation](../issues/106) |  |  | no | unchanged from v1.2
+| [#113 Generate Reports - Report displays](../issues/113) | | no | new |
 | [#134 Podman compatibility with ANMS](../issues/134) |  |  | no | unchanged from v1.2
 | [#141 Support for standardized building of containers](../issues/141) |  |  | no | unchanged from v1.2
 | [#142 Network ports in docker compose file](../issues/142) |  |  | no | unchanged from v1.2
@@ -100,10 +105,36 @@ Specific issues with `bug` label:
 
 |Ticket|Customer|Estimate (hrs)|Security-related|Deviation
 |--|--|--|--|--
+| [#12 Valid Message Conversion: Transcoder log display](../issues/12) | | no | new |
+| [#13 Valid Message Conversion: Pending](../issues/13) | | no | new |
+| [#16 Manage Agents: Invalid TBR entries](../issues/16) | | no | new |
+| [#17 Received Reports: Report Title](../issues/17) | | no | new |
+| [#27 Navigation: Page refresh](../issues/27) | | no | new |
+| [#31 ADM Listing: Missing controls](../issues/31) | | no | new |
 | [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2
+| [#46 Generate Reports: Source report input](../issues/46) | | no | new |
+| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | | no | new |
+| [#50 Known package issues](../issues/50) | | no | new |
+| [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | | no | new |
+| [#91 Received Reports – Report displays](../issues/91) | | no | new |
+| [#97 Time-Based Rule](../issues/97) | | no | new |
+| [#98 Generate Reports – ADM table](../issues/98) | | no | new |
+| [#104 Agent Information – Agent address](../issues/104) | | no | new |
+| [#110 Generate Reports – Setup](../issues/110) | | no | new |
 | [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
+| [#114 Report Templates](../issues/114) | | no | new |
 | [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
 | [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2
+| [#164 CI deploy issue](../issues/164) | | no | new |
+| [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | | no | new |
+| [#215 Transcoder log table navigation misbehaviour](../issues/215) | | no | new |
+| [#216 Same correlator nonce misbehaviour](../issues/216) | | no | new |
+| [#224 Build for Podman and Docker broken on main](../issues/224) | | no | new |
+| [#235 Uploading new YANG file is broken](../issues/235) | | no | new |
+| [#239 Invalid use of “ari:” text prefix for binary form of values](../issues/239) | | no | new |
+| [#250 Amp-manager socker errno 111](../issues/250) | | no | new |
+| [#252 Deleting an ADM](../issues/252) | | no | new |
+
 
 ## Sustaining Activities
 
@@ -121,6 +152,19 @@ Specific issues with `sustainment` label:
 | [#147 Update third-party libraries](../issues/147)|  |  | no | unchanged from v1.2
 | [#148 Migrate CAMP repo](../issues/148) |  |  | no | unchanged from v1.2
 | [#149 Migrate ACE repo](../issues/149) |  |  | no | unchanged from v1.2
+| [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) | | no | new |
+| [#175 update granfana to use new database](../issues/175) | | no | new |
+| [#207 SonarQube scan setup](../issues/207) | | yes | new |
+| [#213 Remove dead code to resolve SonarQube security issues](../issues/213) | | yes | new |
+| [#214 Remove code and use AMP Manager directly to resolve SonarQube security issues](../issues/214) | | yes | new |
+| [#219 Move healthcheck role back into ANMS source](../issues/219) | | no | new |
+| [#222 The amp-manager container does not need systemd](../issues/222) | | no | new |
+| [#225 Make sure no write permissions are assigned to the copied resource (SonarQube)](../issues/225) | | yes | new |
+| [#226 Resolve copying recursively issue (SonarQube)](../issues/226) | | yes | new |
+| [#227 Investigate enforcing HTTPS (SonarQube)](../issues/227) | | yes | new |
+| [#228 Add "--ignore-scripts" argument (SonarQube)](../issues/228) | | yes | new |
+| [#248 updating to latest dtnma-tools](../issues/248) | | no | new |
+
 
 ## Documentation
 
@@ -174,4 +218,4 @@ The following RLIs are descoped issues from v1.2
 | First Approval (MGSSAITS-1665) | 0 | 14 | 7 | 12 | 7 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
-| DDR |  |  |  |  |  |  |
+| DDR | 0 | 19 | 29 | 23 | 7 | 0 |
