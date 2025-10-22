@@ -95,7 +95,6 @@ Specific issues with `enhancement` label:
 | [#167 Remove ION dependency](../issues/167) | | | no | new
 | [#168 Consolidate core route to translate and send command](../issues/168) | | | no | new
 | [#169 Provide a "light" deployment](../issues/169) | | | no | new
-| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no | new
 | [#176 Eliminate nginx container](../issues/176)|  |  | no | new
 
 
@@ -117,12 +116,8 @@ Specific issues with `bug` label:
 | [#50 Known package issues](../issues/50) | | no | new |
 | [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | | no | new |
 | [#91 Received Reports – Report displays](../issues/91) | | no | new |
-| [#97 Time-Based Rule](../issues/97) | | no | new |
-| [#98 Generate Reports – ADM table](../issues/98) | | no | new |
 | [#104 Agent Information – Agent address](../issues/104) | | no | new |
-| [#110 Generate Reports – Setup](../issues/110) | | no | new |
 | [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
-| [#114 Report Templates](../issues/114) | | no | new |
 | [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
 | [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2
 | [#164 CI deploy issue](../issues/164) | | no | new |
@@ -218,4 +213,4 @@ The following RLIs are descoped issues from v1.2
 | First Approval (MGSSAITS-1665) | 0 | 14 | 7 | 12 | 7 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
-| DDR | 0 | 19 | 29 | 23 | 7 | 0 |
+| DDR | 0 | 18 | 26 | 23 | 7 | 0 |
