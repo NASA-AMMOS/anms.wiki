@@ -106,7 +106,9 @@ There are no new requirements.
 
 # 6. List of Software Changes 
 
-Data collected on 10/14/2025
+Data collected on 10/14/2025.
+
+The description of "new" in the Deviation column below for any of the tables implies that this RLI was either not listed in the original v2.0 release plan or not mentioned in TRR. 
 
 ## Improvements
 
@@ -114,24 +116,24 @@ Specific issues with `enhancement` label:
 
 | Ticket | Security-related | Deviation? |
 |--|--|--|
-| [#10 Received Reports: Header Row](../issues/10) | no | added to v2.0 RP |
-| [#14 Message Groups: Information Option](../issues/14) | no | added to v2.0 RP |
-| [#25: Navigation: ARI Submission](../issues/25) | no | added to v2.0 RP |
+| [#10 Received Reports: Header Row](../issues/10) | no | new |
+| [#14 Message Groups: Information Option](../issues/14) | no | new |
+| [#25: Navigation: ARI Submission](../issues/25) | no | new |
 | [#38 EDDs: ARI selection on Build tab](../issues/38) | no | unchanged from v1.2 RP |
 | [#77 Upload New, Valid ADM](../issues/77) | no | unchanged from v1.2 RP |
-| [#100 Manage Agents](../issues/100) | no | added to v2.0 RP |
-| [#106 Time-Based Rule: Control creation](../issues/106) | no | unchanged from v1.2 RP |
-| [#113 Generate Reports - Report displays](../issues/113) | no | added to v2.0 RP |
+| [#100 Manage Agents](../issues/100) | no | new |
+| [#106 Time-Based Rule: Control creation](../issues/106) | no | new |
+| [#113 Generate Reports - Report displays](../issues/113) | no | new |
 | [#134 Podman compatibility with ANMS](../issues/134) | no | unchanged from v1.2 RP |
 | [#141 Support for standardized building of containers](../issues/141) | no | unchanged from v1.2 RP |
 | [#142 Network ports in docker compose file](../issues/142) | no | unchanged from v1.2 RP |
 | [#143 Remove usage of docker.sock in anms-core image](../issues/143) | no | unchanged from v1.2 RP |
 | [#146 Podman: review usage of privileged and cap_add flags](../issues/146) | no | unchanged from v1.2 RP |
 | [#152 Make ANMS functions accessible through backend API](../issues/152) | no | unchanged from v1.2 RP |
-| [#167 Remove ION dependency](../issues/167) | no | added to v2.0 RP |
-| [#168 Consolidate core route to translate and send command](../issues/168) | no | added to v2.0 RP |
-| [#169 Provide a "light" deployment](../issues/169) | no | added to v2.0 RP |
-| [#176 Eliminate nginx container](../issues/176) | no | added to v2.0 RP | 
+| [#167 Remove ION dependency](../issues/167) | no | new |
+| [#168 Consolidate core route to translate and send command](../issues/168) | no | new |
+| [#169 Provide a "light" deployment](../issues/169) | no | new |
+| [#176 Eliminate nginx container](../issues/176) | no | new | 
 
 Total number of new improvements: 18
 
@@ -156,8 +158,6 @@ Specific issues with `bug` label:
 | [#104 Agent Information – Agent address](../issues/104) | CRIT-4 | new |
 | [#112 Generate Reports – BP full report](../issues/112) | CRIT-4 | unchanged from v1.2 RP 
 | [#140 Investigate purpose of Docker socket API](../issues/140) | CRIT-3 | unchanged from v1.2 RP |
-
-The description of "new" in the Deviation column above implies that this RLI was not mentioned in TRR. 
 
 Defects introduced and fixed during testing cycle:
 
@@ -191,7 +191,7 @@ Specific issues with `sustainment` label:
 | [#103 Clean up SQL scripts under amp-sql](../issues/103) | no | unchanged from v1.2 RP |
 | [#125 Fix docker image build warnings](../issues/125) | no | unchanged from v1.2 RP |
 | [#126 Allow release building without starting containers](../issues/126) | no | unchanged from v1.2 RP |
-| [#133 Ongoing resolution of Dependabot security issues](../issues/133) | no | yes |
+| [#133 Ongoing resolution of Dependabot security issues](../issues/133) | no | new |
 | [#136 Fix all Dependabot issues marked "Critical"](../issues/136) | yes | unchanged from v1.2 RP |
 | [#137 Fix all Dependabot issues marked "High"](../issues/137) | yes | unchanged from v1.2 RP |
 | [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138) | yes | unchanged from v1.2 RP |
@@ -199,18 +199,18 @@ Specific issues with `sustainment` label:
 | [#147 Update third-party libraries](../issues/147) | no | unchanged from v1.2 RP |
 | [#148 Migrate CAMP repo](../issues/148) | no | unchanged from v1.2 RP |
 | [#149 Migrate ACE repo](../issues/149) | no | unchanged from v1.2 RP |
-| [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) | no | yes |
-| [#175 update granfana to use new database](../issues/175) | no | yes |
-| [#207 SonarQube scan setup](../issues/207) | yes | yes |
-| [#213 Remove dead code to resolve SonarQube security issues](../issues/213) | yes | yes |
-| [#214 Remove code and use AMP Manager directly to resolve SonarQube security issues](../issues/214) | yes | yes |
-| [#219 Move healthcheck role back into ANMS source](../issues/219) | no | yes |
-| [#222 The amp-manager container does not need systemd](../issues/222) | no | yes |
-| [#225 Make sure no write permissions are assigned to the copied resource (SonarQube)](../issues/225) | yes | yes |
-| [#226 Resolve copying recursively issue (SonarQube)](../issues/226) | yes | yes |
-| [#227 Investigate enforcing HTTPS (SonarQube)](../issues/227) | yes | yes |
-| [#228 Add "--ignore-scripts" argument (SonarQube)](../issues/228) | yes | yes |
-| [#248 updating to latest dtnma-tools](../issues/248) | no | yes |
+| [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) | no | new |
+| [#175 update granfana to use new database](../issues/175) | no | new |
+| [#207 SonarQube scan setup](../issues/207) | yes | new |
+| [#213 Remove dead code to resolve SonarQube security issues](../issues/213) | yes | new |
+| [#214 Remove code and use AMP Manager directly to resolve SonarQube security issues](../issues/214) | yes | new |
+| [#219 Move healthcheck role back into ANMS source](../issues/219) | no | new |
+| [#222 The amp-manager container does not need systemd](../issues/222) | no | new |
+| [#225 Make sure no write permissions are assigned to the copied resource (SonarQube)](../issues/225) | yes | new |
+| [#226 Resolve copying recursively issue (SonarQube)](../issues/226) | yes | new |
+| [#227 Investigate enforcing HTTPS (SonarQube)](../issues/227) | yes | new |
+| [#228 Add "--ignore-scripts" argument (SonarQube)](../issues/228) | yes | new |
+| [#248 updating to latest dtnma-tools](../issues/248) | no | new |
 
 Total number of sustaining activities: 23
 
