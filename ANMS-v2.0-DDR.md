@@ -23,9 +23,9 @@
 |--|--
 | Review Board Chair | Jamie Shin
 | MGSS Chief Engineer | Michele Vogt
-| ANMS Task Lead |David Linko (for Brian Sipos)
+| ANMS Task Lead | David Linko (for Brian Sipos)
 | ANMS CogE | Madeline Farina
-| MGSS Software Quality Assurance Engineer | N/A
+| MGSS Software Quality Assurance Engineer | Lila Baez (for Korwin Anderson)
 | MGSS MCS AEM | Erik Monson
 | MGSS System Test Lead | Madonna Ryan
 | MGSS Cybersecurity Engineer | Mike Pajevski
@@ -72,14 +72,14 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 Document Title | DMS Doc and Revision ID | DMS Document Status
 -- | -- | --
 | ANMS TIP | DOC-002847 | Released 
-| ANMS Release Plan | N/A | N/A
+| ANMS Release Plan | DOC-005851 rev A | In Review
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
 | ANMS Requirements (SRD) | DOC-005083 rev B | In signature
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
 | ANMS Interface Specification (SIS) | DOC-005446 rev B | In-review 
 | ANMS Test Plan | DOC-005925 | In-review
 | ANMS Test Specification | DOC-005926 | In-review
-| ANMS Test Report for v1.1 | DOC-005442 | In progress
+| ANMS Test Report for v2.0 | DOC-005442 | In progress
 | ANMS Release Description (RDD) | DOC-005447 rev A | In progress
 | ANMS Product Guide | DOC-005444 rev B | In progress 
 | ANMS User Guide | DOC-005443 rev B | In progress 
@@ -114,14 +114,14 @@ Specific issues with `enhancement` label:
 
 | Ticket | Security-related | Deviation? |
 |--|--|--|
-| [#10 Received Reports: Header Row](../issues/10) | no | yes |
-| [#14 Message Groups: Information Option](../issues/14) | no | yes |
-| [#25: Navigation: ARI Submission](../issues/25) | no | yes |
+| [#10 Received Reports: Header Row](../issues/10) | no | added to v2.0 RP |
+| [#14 Message Groups: Information Option](../issues/14) | no | added to v2.0 RP |
+| [#25: Navigation: ARI Submission](../issues/25) | no | added to v2.0 RP |
 | [#38 EDDs: ARI selection on Build tab](../issues/38) | no | unchanged from v1.2 RP |
 | [#77 Upload New, Valid ADM](../issues/77) | no | unchanged from v1.2 RP |
-| [#100 Manage Agents](../issues/100) | no | yes |
+| [#100 Manage Agents](../issues/100) | no | added to v2.0 RP |
 | [#106 Time-Based Rule: Control creation](../issues/106) | no | unchanged from v1.2 RP |
-| [#113 Generate Reports - Report displays](../issues/113) | no | yes |
+| [#113 Generate Reports - Report displays](../issues/113) | no | added to v2.0 RP |
 | [#134 Podman compatibility with ANMS](../issues/134) | no | unchanged from v1.2 RP |
 | [#141 Support for standardized building of containers](../issues/141) | no | unchanged from v1.2 RP |
 | [#142 Network ports in docker compose file](../issues/142) | no | unchanged from v1.2 RP |
@@ -131,12 +131,9 @@ Specific issues with `enhancement` label:
 | [#167 Remove ION dependency](../issues/167) | no | added to v2.0 RP |
 | [#168 Consolidate core route to translate and send command](../issues/168) | no | added to v2.0 RP |
 | [#169 Provide a "light" deployment](../issues/169) | no | added to v2.0 RP |
-| [#171 Provide a direct-LDAP access control gateway](../issues/171) | no | added to v2.0 RP |
-| [#176 Eliminate nginx container](../issues/176) | no | added to v2.0 RP |
+| [#176 Eliminate nginx container](../issues/176) | no | added to v2.0 RP | 
 
-Note that "new" implies a RLI that was completed but not in either release plan (RP).
-
-Total number of new improvements: 19
+Total number of new improvements: 18
 
 ## Defect Repairs
 
@@ -144,43 +141,45 @@ Specific issues with `bug` label:
 
 | Ticket | Criticality | Deviation? |
 |--|--|--|
-| [#12 Valid Message Conversion: Transcoder log display](../issues/12) | CRIT-4 | yes |
-| [#13 Valid Message Conversion: Pending](../issues/13) | CRIT-4 | yes |
-| [#16 Manage Agents: Invalid TBR entries](../issues/16) | CRIT-4 | yes |
-| [#17 Received Reports: Report Title](../issues/17) | CRIT-4 | yes |
-| [#27 Navigation: Page refresh](../issues/27) | CRIT-4 | yes |
-| [#31 ADM Listing: Missing controls](../issues/31) | CRIT-4 | yes |
+| [#12 Valid Message Conversion: Transcoder log display](../issues/12) | CRIT-4 | new |
+| [#13 Valid Message Conversion: Pending](../issues/13) | CRIT-4 | new |
+| [#16 Manage Agents: Invalid TBR entries](../issues/16) | CRIT-4 | new |
+| [#17 Received Reports: Report Title](../issues/17) | CRIT-4 | new |
+| [#27 Navigation: Page refresh](../issues/27) | CRIT-4 | new |
+| [#31 ADM Listing: Missing controls](../issues/31) | CRIT-4 | new |
 | [#39 EDDs: EDDs with REF](../issues/39) | CRIT-4 | unchanged from v1.2 RP |
-| [#46 Generate Reports: Source report input](../issues/46) | CRIT-4 | yes |
-| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | CRIT-4 | yes |
-| [#50 Known package issues](../issues/50) | CRIT-4 | yes |
-| [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | CRIT-4 | yes |
-| [#91 Received Reports – Report displays](../issues/91) | CRIT-4 | yes |
-| [#97 Time-Based Rule](../issues/97) | CRIT-3 | yes |
-| [#98 Generate Reports – ADM table](../issues/98) | CRIT-4 | yes |
-| [#104 Agent Information – Agent address](../issues/104) | CRIT-4 | yes |
-| [#110 Generate Reports – Setup](../issues/110) | CRIT-3 | yes |
-| [#112 Generate Reports – BP full report](../issues/112) | CRIT-4 | unchanged from v1.2 RP |
-| [#114 Report Templates](../issues/114) | CRIT-3 | yes |
-| [#121 No table generation](../issues/121) | CRIT-3 | unchanged from v1.2 RP |
+| [#46 Generate Reports: Source report input](../issues/46) | CRIT-4 | new |
+| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | CRIT-4 | new |
+| [#50 Known package issues](../issues/50) | CRIT-4 | new |
+| [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | CRIT-4 | new |
+| [#91 Received Reports – Report displays](../issues/91) | CRIT-4 | new |
+| [#104 Agent Information – Agent address](../issues/104) | CRIT-4 | new |
+| [#112 Generate Reports – BP full report](../issues/112) | CRIT-4 | unchanged from v1.2 RP 
 | [#140 Investigate purpose of Docker socket API](../issues/140) | CRIT-3 | unchanged from v1.2 RP |
-| [#164 CI deploy issue](../issues/164) | CRIT-4 | yes |
-| [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | CRIT-4 | yes |
-| [#215 Transcoder log table navigation misbehaviour](../issues/215) | CRIT-3 | yes |
-| [#216 Same correlator nonce misbehaviour](../issues/216) | CRIT-3 | yes |
-| [#224 Build for Podman and Docker broken on main](../issues/224) | CRIT-3 | yes |
-| [#235 Uploading new YANG file is broken](../issues/235) | CRIT-4 | yes |
-| [#239 Invalid use of “ari:” text prefix for binary form of values](../issues/239) | CRIT-4 | yes |
-| [#250 Amp-manager socker errno 111](../issues/250) | CRIT-4 | yes |
-| [#252 Deleting an ADM](../issues/252) | CRIT-3 | yes |
 
-Total number of defect repairs: 29
+The description of "new" in the Deviation column above implies that this RLI was not mentioned in TRR. 
+
+Defects introduced and fixed during testing cycle:
+
+| Ticket | Criticality | 
+|--|--|
+| [#164 CI deploy issue](../issues/164) | CRIT-4 | 
+| [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | CRIT-4 | 
+| [#215 Transcoder log table navigation misbehaviour](../issues/215) | CRIT-3 | 
+| [#216 Same correlator nonce misbehaviour](../issues/216) | CRIT-3 | 
+| [#224 Build for Podman and Docker broken on main](../issues/224) | CRIT-3 | 
+| [#235 Uploading new YANG file is broken](../issues/235) | CRIT-4 | 
+| [#239 Invalid use of “ari:” text prefix for binary form of values](../issues/239) | CRIT-4 | 
+| [#250 Amp-manager socker errno 111](../issues/250) | CRIT-4 | 
+| [#252 Deleting an ADM](../issues/252) | CRIT-3 | 
+
+Total number of defect repairs: 25
 
 | Defect Criticality | Defect Count
 |--|--
 | CRIT-1 | 0
 | CRIT-2 | 0
-| CRIT-3 | 9 
+| CRIT-3 | 5
 | CRIT-4 | 20 
 
 ## Sustaining Activities 
@@ -315,7 +314,7 @@ This release has no CRIT-1 or 2 defects.
 
 # 17. Deviations 
 
-The only deviations to note are that the following RLIs were added after finalization and approval of the v2.0 Release Plan:
+The only deviations to note are that the following RLIs were added after finalization and approval of the *original* v2.0 Release Plan and had to be added to the revised Release Plan on 10/22/2025:
 
 | Ticket | Security Related | Category
 |--|--|--
@@ -335,11 +334,7 @@ The only deviations to note are that the following RLIs were added after finaliz
 | [#50 Known package issues](../issues/50) | no | Defect
 | [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | no | Defect
 | [#91 Received Reports – Report displays](../issues/91) | no | Defect
-| [#97 Time-Based Rule](../issues/97) | no | Defect
-| [#98 Generate Reports – ADM table](../issues/98) | no | Defect
 | [#104 Agent Information – Agent address](../issues/104) | no | Defect
-| [#110 Generate Reports – Setup](../issues/110) | no | Defect
-| [#114 Report Templates](../issues/114) | no | Defect
 | [#164 CI deploy issue](../issues/164) | no | Defect
 | [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | no | Defect
 | [#215 Transcoder log table navigation misbehaviour](../issues/215) | no | Defect
@@ -349,7 +344,6 @@ The only deviations to note are that the following RLIs were added after finaliz
 | [#239 Invalid use of “ari:” text prefix for binary form of values](../issues/239) | no | Defect
 | [#250 Amp-manager socker errno 111](../issues/250) | no | Defect
 | [#252 Deleting an ADM](../issues/252) | no | Defect
-| [#133 Ongoing resolution of Dependabot security issues](../issues/133) | no | Sustainment
 | [#173 Updating ANMS-CORE Models to use new SQL schema](../issues/173) | no | Sustainment
 | [#175 update granfana to use new database](../issues/175) | no | Sustainment
 | [#207 SonarQube scan setup](../issues/207) | yes | Sustainment
@@ -364,5 +358,5 @@ The only deviations to note are that the following RLIs were added after finaliz
 | [#248 updating to latest dtnma-tools](../issues/248) | no | Sustainment
 
 
-In other words, there are more tickets closed at DDR than what is in the v2.0 release plan. This is due to ongoing efforts to integrate ANMS v2.0 with internal software and/or projects (using internal funding). 
+In other words, there are more tickets closed at DDR than what was in the original v2.0 release plan. This is due to ongoing efforts to integrate ANMS v2.0 with internal software and/or projects (using internal funding). 
 
