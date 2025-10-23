@@ -269,9 +269,9 @@ There are none.
 # 12. Software Status
 
 
-| Component | Lines of Code | Lines added | Total Lines | Comment Lines | Code Coverage
-|--|--|--|--|--|--
-| ANMS | 10.3k | 1.6k | 47.5k | 2.9k | TBD
+| Component | Lines of Code | Lines added | Comment Lines | Code Coverage
+|--|--|--|--|--
+| ANMS | 10.3k | 1.6k  | 2.9k | TBD
 
 Code Coverage is TBD because we do not have an built-in mechanism to collect code coverage from ANMS as a deployed system.
 
