@@ -72,17 +72,17 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 Document Title | DMS Doc and Revision ID | DMS Document Status
 -- | -- | --
 | ANMS TIP | DOC-002847 | Released 
-| ANMS Release Plan | DOC-005851 rev A | In Review
+| ANMS Release Plan | DOC-005851 rev A | In review
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
 | ANMS Requirements (SRD) | DOC-005083 rev B | In signature
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
-| ANMS Interface Specification (SIS) | DOC-005446 rev B | In-review 
-| ANMS Test Plan | DOC-005925 | In-review
-| ANMS Test Specification | DOC-005926 | In-review
-| ANMS Test Report for v2.0 | DOC-005442 | In progress
-| ANMS Release Description (RDD) | DOC-005447 rev A | In progress
-| ANMS Product Guide | DOC-005444 rev B | In progress 
-| ANMS User Guide | DOC-005443 rev B | In progress 
+| ANMS Interface Specification (SIS) | DOC-005446 rev B | In review 
+| ANMS Test Plan | DOC-005925 | In review
+| ANMS Test Specification | DOC-005926 | In review
+| ANMS Test Report for v2.0 | DOC-005442 | In review
+| ANMS Release Description (RDD) | DOC-005447 rev A | In review
+| ANMS Product Guide | DOC-005444 rev B | In review 
+| ANMS User Guide | DOC-005443 rev B | In review 
 | ANMS Software Design Document (SDD) | DOC-005445 | Released
 
 
@@ -244,7 +244,7 @@ Total number of sustaining activities: 23
 * Result: Partial
 * Reason: Variables were successfully generated and used in reports, but results were not obtained when submitted to an agent.  It is the responsibility of the agent to evaluate the expression, making this issue out of the purview of ANMS.
 
-### Test Case 3: ANMS_FUN_BLD_009 
+### Test Case 4: ANMS_FUN_BLD_009 
 * Description: Multiple Controls
 * Result: Partial
 * Reason: Expected resullts for TBRs with multiple controls sent to two agents did not consistently produce the expected results.
@@ -273,7 +273,7 @@ There are none.
 |--|--|--|--|--|--
 | ANMS | 10.3k | 1.6k | 47.5k | 2.9k | TBD
 
-Code Cover is TBD because we do not have an built-in mechanism to collect code coverage from ANMS as a deployed system.
+Code Coverage is TBD because we do not have an built-in mechanism to collect code coverage from ANMS as a deployed system.
 
 * CM Tool: Github, CM Repository: https://github.com/NASA-AMMOS/anms
 
@@ -308,7 +308,7 @@ This release has no CRIT-1 or 2 defects.
 |--|--|--|--
 | Requirements | 0 | 0 | 0 |
 | Improvements | 14 | 19 | 5 |
-| Defect Repairs | 4 | 29 | 25 |
+| Defect Repairs | 4 | 25 | 21 |
 | Sustaining Activities | 10 | 23 | 13 |
 
 
