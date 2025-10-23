@@ -114,7 +114,7 @@ The description of "new" in the Deviation column below for any of the tables imp
 
 Specific issues with `enhancement` label:
 
-| Ticket | Security-related | Deviation? |
+| Ticket | Security-related | Deviation |
 |--|--|--|
 | [#10 Received Reports: Header Row](../issues/10) | no | new |
 | [#14 Message Groups: Information Option](../issues/14) | no | new |
@@ -141,7 +141,7 @@ Total number of new improvements: 18
 
 Specific issues with `bug` label:
 
-| Ticket | Criticality | Deviation? |
+| Ticket | Criticality | Deviation |
 |--|--|--|
 | [#12 Valid Message Conversion: Transcoder log display](../issues/12) | CRIT-4 | new |
 | [#13 Valid Message Conversion: Pending](../issues/13) | CRIT-4 | new |
@@ -186,7 +186,7 @@ Total number of defect repairs: 25
 
 Specific issues with `sustainment` label:
 
-| Ticket | Security-related | Deviation? |
+| Ticket | Security-related | Deviation |
 |--|--|--|
 | [#103 Clean up SQL scripts under amp-sql](../issues/103) | no | unchanged from v1.2 RP |
 | [#125 Fix docker image build warnings](../issues/125) | no | unchanged from v1.2 RP |
