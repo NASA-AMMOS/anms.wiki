@@ -76,7 +76,7 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
 | ANMS Requirements (SRD) | DOC-005083 rev B | In signature
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
-| ANMS Interface Specification (SIS) | DOC-005446 rev B | In review 
+| ANMS Interface Specification (SIS) | DOC-005446 rev A | In review 
 | ANMS Test Plan | DOC-005925 | In review
 | ANMS Test Specification | DOC-005926 | In review
 | ANMS Test Report for v2.0 | DOC-005442 | In review
