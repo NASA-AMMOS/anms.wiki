@@ -122,12 +122,13 @@ Specific issues with `bug` label:
 | [#279 Broken network manager report URLs](../issues/279) |  | no | CRIT-4 |
 | [#281 User friendly decommutation of received reports](../issues/281) |  | no | CRIT-2 |
 | [#305 Improve anms-core REST API Erorr Handling/Reporting](../issues/305) |  | no | CRIT-3 |
+| [#314 ADM Related errors in anms-core startup logs](../issues/314) |  | no | CRIT-4 |
 
 
-Total: 19
+Total: 20
 * Total CRIT-2: 3
 * Total CRIT-3: 11
-* Total CRIT-4: 5
+* Total CRIT-4: 6
 
 ## Sustaining Activities
 
@@ -182,7 +183,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 20 | 19 | 10 | 2 | 0
+| First Approval (MGSSAITS-1665) | 0 | 20 | 20 | 10 | 2 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
