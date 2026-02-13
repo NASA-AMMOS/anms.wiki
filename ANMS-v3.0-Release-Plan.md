@@ -74,6 +74,7 @@ Specific issues with `enhancement` label:
 | Ticket | Customer | Security-related |
 |--|--|--|
 | [#145 Proxy Certificate handling cleanup for public distribution](../issues/145) |  | no |
+| [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](../issues/177) |  | no |
 | [#202 Add ADM Check to automated build tests](../issues/202) |  | no |
 | [#240 ADM Upload Page should allow for multiple files](../issues/240) |  | no |
 | [#247 Container Build Size Optimization](../issues/247) |  | no |
@@ -94,7 +95,7 @@ Specific issues with `enhancement` label:
 | [#303 Builder improvement: Upgrading input fields generation for ARI parameters](../issues/303) |  | no |
 
 
-Total: 19
+Total: 20
 
 ## Defect Repairs
 
@@ -181,7 +182,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 19 | 19 | 10 | 2 | 0
+| First Approval (MGSSAITS-1665) | 0 | 20 | 19 | 10 | 2 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
