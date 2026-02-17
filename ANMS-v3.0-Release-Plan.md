@@ -87,7 +87,6 @@ Specific issues with `enhancement` label:
 | [#283  Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](../issues/283) |  | no |
 | [#288 SQL database migration tool](../issues/288) |  | no |
 | [#292 Core routes cleanup](../issues/292) |  | no |
-| [#294 Integrate CORA binaries with REST API](../issues/294) |  | no |
 | [#295 new configuration of transcoder](../issues/295) |  | no |
 | [#299 Improve automated build test](../issues/299) |  | no |
 | [#301 Builder improvement: error checking](../issues/301) |  | no |
@@ -95,7 +94,7 @@ Specific issues with `enhancement` label:
 | [#303 Builder improvement: Upgrading input fields generation for ARI parameters](../issues/303) |  | no |
 
 
-Total: 20
+Total: 19
 
 ## Defect Repairs
 
@@ -183,7 +182,7 @@ None.
 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
-| First Approval (MGSSAITS-1665) | 0 | 20 | 20 | 10 | 2 | 0
+| First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
