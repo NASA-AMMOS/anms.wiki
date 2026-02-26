@@ -44,13 +44,13 @@ None.
 
 # Dependencies 
 
-Certain RLIs are dependent on third party software:
+Certain RLIs are dependent on third party software, those RLIs are as follows (and the associated dependency is listed in parentheses next to the RLI):
 
-* [#246 JS dependencies (Node, Vue, etc.)](../issues/246)
-* [#186 Bump ION version](../issues/186)
-* [#307 Update third-party libraries: CAMP](../issues/307)
-* [#308 Update third-party libraries: ACE](../issues/308)
-* [#309 Update third-party libraries: Reftools](../issues/309)
+* [#246 JS dependencies (Node, Vue, etc.)](../issues/246) (Node.js v25.7.0 or v24.14.0 -- estimated, Vue 3)
+* [#186 Bump ION version](../issues/186) (ION v4.1.3)
+* [#307 Update third-party libraries: CAMP](../issues/307) (CAMP v3.2.0)
+* [#308 Update third-party libraries: ACE](../issues/308) (ACE v2.2.0)
+* [#309 Update third-party libraries: Reftools](../issues/309) (Reftools v2.2.0)
 
 Additionally, the following RLIs were generated due to updates of third-party libraries leading to potential security concerns:
 
