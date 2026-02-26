@@ -63,7 +63,7 @@ Additionally, the following RLIs were generated due to updates of third-party li
 | Milestone | Scheduled Date
 |--|--
 | Development Period of Performance | 27 February 2026 - 14 August 2026
-| TRR Documentation Freeze | 08 August 2026
+| TRR Documentation Freeze | 28 August 2026
 | Test Readiness Review | 03 September 2026
 | DDR Documentation Freeze date | 09 October 2026
 | Delivery and Deployment Review | 15 October 2026
