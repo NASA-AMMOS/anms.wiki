@@ -15,6 +15,8 @@ This release includes the following categories of changes:
 * Updates to third-party libraries (security and otherwise)
 * UI and backend enhancements to improve usability 
 
+Note that this release will include funding from outside sources and, depending on that funding, may expand or scale down in scope via a release plan revision in May 2026. 
+
 # Release Customers
 
 This will affect users from the DSN exercising ANMS for their DTN roll-out.
@@ -28,11 +30,13 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 | Management Plan | DOC-000175 rev A
 | Task Implementation Plan | DOC-002847
 | MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev I
-| MGSS Controlling and Reference Document | version 1.2
+| MGSS Controlling and Reference Document | version 1.3
 
 # Process Deviations
 
-None.
+Given that the development of ANMS is subcontracted to the Applied Physics Lab (APL), labor rates are proprietary. Individual line-item work estimates will not be provided as such estimates could potentially be used to "back out" labor rates for this task. In addition, this task is tracked in a Github wiki, and this information should not be publicly accessible. APL and AEM will monitor costs and immediately notify the Business Office if any concerns arise.
+
+Moreover, if higher priority RLIs take more resources than originally estimated, lower priority items will be de-scoped to stay within budget via an approved release plan deviation.  Any issues will be relayed to the Business Office as soon as possible.
 
 # Delivery Risks
 
@@ -58,7 +62,10 @@ Additionally, the following RLIs were generated due to updates of third-party li
 
 | Milestone | Scheduled Date
 |--|--
+| Development Period of Performance | 27 February 2026 - 14 August 2026
+| TRR Documentation Freeze | 08 August 2026
 | Test Readiness Review | 03 September 2026
+| DDR Documentation Freeze date | 09 October 2026
 | Delivery and Deployment Review | 15 October 2026
 
 # Current Release Line Items
