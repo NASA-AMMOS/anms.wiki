@@ -1,12 +1,12 @@
-# Local development environment configuration
-   
-# Build instructions
+# Local development environment configuration & Build Instructions
+
+The Quickstart section of the README contains primary local dev/build instructions. Instructions for how to customize ANMS when integrating with a local network (i.e, adding custom ADMs) are in the works.
 
 # Testing workflows
 
 # Contribution guidelines
 
-Please refer to the [Ticket Workflow](https://github.com/NASA-AMMOS/anms/wiki/Ticket-Workflow) wiki page for additional contribution guidelines. 
+Any Github user should be able to create a ticket in the ANMS repo; however, once must have write permissions (i.e., be added to the NASA AMMOS Github organization) to be able to add additional ticket information like labels, milestone, project, assignee, etc. If you do not have write access, contact Madeline Farina about being added. If you do have write access, please refer to the [Ticket Workflow](https://github.com/NASA-AMMOS/anms/wiki/Ticket-Workflow) wiki page for additional contribution guidelines. 
 
 # Troubleshooting guidance
 
