@@ -106,19 +106,12 @@ Specific issues with `bug` label:
 |--|--|--|--|--
 | [#12 Valid Message Conversion: Transcoder log display](../issues/12) | | | no | new |
 | [#13 Valid Message Conversion: Pending](../issues/13) | | | no | new |
-| [#16 Manage Agents: Invalid TBR entries](../issues/16) | | | no | new |
 | [#17 Received Reports: Report Title](../issues/17) | | | no | new |
 | [#27 Navigation: Page refresh](../issues/27) | | | no | new |
-| [#31 ADM Listing: Missing controls](../issues/31) | | | no | new |
 | [#39 EDDs: EDDs with REF](../issues/39) |  |  | no  | unchanged from v1.2
 | [#46 Generate Reports: Source report input](../issues/46) | | | no | new |
-| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | | | no | new |
-| [#50 Known package issues](../issues/50) | | | no | new |
 | [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | | | no | new |
-| [#91 Received Reports – Report displays](../issues/91) | | | no | new |
-| [#104 Agent Information – Agent address](../issues/104) | | | no | new |
 | [#112 Generate Reports: BP full report](../issues/112) |  |  | no  | unchanged from v1.2
-| [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
 | [#140 Investigate purpose of Docker socket API](../issues/140)|  |  | no  | unchanged from v1.2
 | [#164 CI deploy issue](../issues/164) | | | no | new |
 | [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | | | no | new |
@@ -191,7 +184,7 @@ N/A
 
 ## Deviations
 
-The following RLIs are descoped issues from v1.2
+The following RLIs are descoped issues:
 
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
@@ -203,7 +196,9 @@ The following RLIs are descoped issues from v1.2
 | [#19 User Profile: User Profile lacks cancel option](../issues/19) |  |  | no
 | [#27 Navigation: Page refresh](../issues/27) |  |  | no
 | [#65 SLIM integration: Infusion of Lab-approved documentation and templating standards](../issues/65)|  |  | no
+| [#121 no table generation](../issues/121) | |  | no  | unchanged from v1.2
 | [#132 Resolve anms-ui dependency deprecations](../issues/132)|  |  | no
+| [#171 Provide a direct-LDAP access control gateway](../issues/171)|  |  | no
 
 
 # Release Plan Revision
@@ -214,3 +209,4 @@ The following RLIs are descoped issues from v1.2
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR | 0 | 18 | 26 | 23 | 7 | 0 |
+| Post-DDR | 0 | 18 | 19 | 23 | 7 | 0 |
