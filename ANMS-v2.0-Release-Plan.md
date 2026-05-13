@@ -208,4 +208,4 @@ The following RLIs are descoped issues:
 | Second Approval |  |  |  |  |  |  |
 | TRR |  |  |  |  |  |  |
 | DDR | 0 | 18 | 26 | 23 | 7 | 0 |
-| Post-DDR | 0 | 18 | 19 | 23 | 7 | 0 |
+| Post-DDR | 0 | 18 | 18 | 23 | 7 | 0 |
