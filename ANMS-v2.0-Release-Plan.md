@@ -189,7 +189,6 @@ The following RLIs are descoped issues:
 |Ticket|Customer|Estimate (hrs)|Security-related
 |--|--|--|--
 | [#3 Time-Based Rule: Edit String](../issues/3) |  |  | no 
-| [#25 Navigation: ARI Submission](../issues/25) |  |  | no
 | [#32 Time-Based Rule: Cancel option](../issues/32) |  |  | no
 | [#115 State-Based Rule: Cancel option](../issues/115) |  |  | no
 | [#18 User Profile: User Profile tabs](../issues/18) |  |  | no
