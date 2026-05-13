@@ -118,7 +118,7 @@ Specific issues with `enhancement` label:
 |--|--|--|
 | [#10 Received Reports: Header Row](../issues/10) | no | new |
 | [#14 Message Groups: Information Option](../issues/14) | no | new |
-| [#25: Navigation: ARI Submission](../issues/25) | no | new |
+| [#25 Navigation: ARI Submission](../issues/25) | no | new |
 | [#38 EDDs: ARI selection on Build tab](../issues/38) | no | unchanged from v1.2 RP |
 | [#77 Upload New, Valid ADM](../issues/77) | no | unchanged from v1.2 RP |
 | [#100 Manage Agents](../issues/100) | no | new |
@@ -145,17 +145,11 @@ Specific issues with `bug` label:
 |--|--|--|
 | [#12 Valid Message Conversion: Transcoder log display](../issues/12) | CRIT-4 | new |
 | [#13 Valid Message Conversion: Pending](../issues/13) | CRIT-4 | new |
-| [#16 Manage Agents: Invalid TBR entries](../issues/16) | CRIT-4 | new |
 | [#17 Received Reports: Report Title](../issues/17) | CRIT-4 | new |
 | [#27 Navigation: Page refresh](../issues/27) | CRIT-4 | new |
-| [#31 ADM Listing: Missing controls](../issues/31) | CRIT-4 | new |
 | [#39 EDDs: EDDs with REF](../issues/39) | CRIT-4 | unchanged from v1.2 RP |
 | [#46 Generate Reports: Source report input](../issues/46) | CRIT-4 | new |
-| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | CRIT-4 | new |
-| [#50 Known package issues](../issues/50) | CRIT-4 | new |
 | [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | CRIT-4 | new |
-| [#91 Received Reports – Report displays](../issues/91) | CRIT-4 | new |
-| [#104 Agent Information – Agent address](../issues/104) | CRIT-4 | new |
 | [#112 Generate Reports – BP full report](../issues/112) | CRIT-4 | unchanged from v1.2 RP 
 | [#140 Investigate purpose of Docker socket API](../issues/140) | CRIT-3 | unchanged from v1.2 RP |
 
@@ -173,14 +167,14 @@ Defects introduced and fixed during testing cycle:
 | [#250 Amp-manager socker errno 111](../issues/250) | CRIT-4 | 
 | [#252 Deleting an ADM](../issues/252) | CRIT-3 | 
 
-Total number of defect repairs: 25
+Total number of defect repairs: 18
 
 | Defect Criticality | Defect Count
 |--|--
 | CRIT-1 | 0
 | CRIT-2 | 0
 | CRIT-3 | 5
-| CRIT-4 | 20 
+| CRIT-4 | 13 
 
 ## Sustaining Activities 
 
@@ -191,7 +185,6 @@ Specific issues with `sustainment` label:
 | [#103 Clean up SQL scripts under amp-sql](../issues/103) | no | unchanged from v1.2 RP |
 | [#125 Fix docker image build warnings](../issues/125) | no | unchanged from v1.2 RP |
 | [#126 Allow release building without starting containers](../issues/126) | no | unchanged from v1.2 RP |
-| [#133 Ongoing resolution of Dependabot security issues](../issues/133) | no | new |
 | [#136 Fix all Dependabot issues marked "Critical"](../issues/136) | yes | unchanged from v1.2 RP |
 | [#137 Fix all Dependabot issues marked "High"](../issues/137) | yes | unchanged from v1.2 RP |
 | [#138 Fix all Dependabot issues marked "Moderate" Set 1](../issues/138) | yes | unchanged from v1.2 RP |
@@ -212,7 +205,7 @@ Specific issues with `sustainment` label:
 | [#228 Add "--ignore-scripts" argument (SonarQube)](../issues/228) | yes | new |
 | [#248 updating to latest dtnma-tools](../issues/248) | no | new |
 
-Total number of sustaining activities: 23
+Total number of sustaining activities: 22
 
 # 7. Test Status Summary
 
@@ -284,7 +277,7 @@ Code Coverage is TBD because we do not have an built-in mechanism to collect cod
 | Metric | Prior DDR (v1.1) | This DDR (v2.0)
 |--|--|--
 | Defects Opened in Cycle | 20 | 15
-| Defects Closed in Cycle | 12 | 25
+| Defects Closed in Cycle | 12 | 18
 | Open Criticality 1 Defects | 0 | 0
 | Open Criticality 2 Defects | 0 | 0 
 | Open Criticality 3 Defects | 1 | 2
@@ -308,8 +301,8 @@ This release has no CRIT-1 or 2 defects.
 |--|--|--|--
 | Requirements | 0 | 0 | 0 |
 | Improvements | 14 | 19 | 5 |
-| Defect Repairs | 4 | 25 | 21 |
-| Sustaining Activities | 10 | 23 | 13 |
+| Defect Repairs | 4 | 18 | 21 |
+| Sustaining Activities | 10 | 22 | 13 |
 
 
 # 17. Deviations 
@@ -325,16 +318,10 @@ The only deviations to note are that the following RLIs were added after finaliz
 | [#113 Generate Reports - Report displays](../issues/113) | no | Improvement
 | [#12 Valid Message Conversion: Transcoder log display](../issues/12) | no | Defect
 | [#13 Valid Message Conversion: Pending](../issues/13) | no | Defect
-| [#16 Manage Agents: Invalid TBR entries](../issues/16) | no | Defect
 | [#17 Received Reports: Report Title](../issues/17) | no | Defect
 | [#27 Navigation: Page refresh](../issues/27) | no | Defect
-| [#31 ADM Listing: Missing controls](../issues/31) | no | Defect
 | [#46 Generate Reports: Source report input](../issues/46) | no | Defect
-| [#47 Upload New, Valid ADM: Missing operation](../issues/47) | no | Defect
-| [#50 Known package issues](../issues/50) | no | Defect
 | [#87 Invalid Modifications to Existing ADM: Original ADM removed](../issues/87) | no | Defect
-| [#91 Received Reports – Report displays](../issues/91) | no | Defect
-| [#104 Agent Information – Agent address](../issues/104) | no | Defect
 | [#164 CI deploy issue](../issues/164) | no | Defect
 | [#174 Updating ANMS-CORE Routes to use new SQL schema](../issues/174) | no | Defect
 | [#215 Transcoder log table navigation misbehaviour](../issues/215) | no | Defect
