@@ -39,6 +39,15 @@ Note that in this release plan, we have deviated from v1.2 and revised the versi
 
 Moreover, the finalized PDF version of the release plan for ANMS v1.2 contained the Work Resources and Margin section as well as Estimates in hours for Release Line Items, but we have removed this section and these values in the Github wiki page for ANMS v2.0 to not have this information be publicly accessible. 
 
+(6/04/2026) Also note that the update to this release plan post-DDR includes items shown as delivered in the 10/23/2025 ANMS v2.0 DDR but not included in the release plan available at the time the DDR was held. Specifically, all items in the in-review ANMS v2.0 Release Plan from 10/24/2025 marked as “new” in the Deviation column were added to the release plan. In general, the changes are as follows: 
+
+* RLIs #16, #31, #47, #50, #91, and #104 were removed from this release plan
+* RLI #171 was added in the Deviations section
+* RLI #121 was moved from Defect Repairs to the Deviations section
+* The numbers in the Release Plan Revision table at the bottom were updated accordingly
+
+The v2.0 DDR wiki page was also updated to remove RLIs #16, #31, #47, #50, #91, and #104 from section 17 - Deviations.
+
 # Delivery Risks
 
 Previously, for ANMS v1.2, there were planned UI changes based on initial user feedback which would have needed prototyping to settle on a detailed design. However, to prioritize DSN infusion which focuses on the back end, we have removed UI enhancements and this delivery risk is no longer relevant. 
