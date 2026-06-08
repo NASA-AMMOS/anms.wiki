@@ -1,5 +1,4 @@
-The associated repository milestones are [ANMS v3.0.0](../milestone/3), [ACE v2.2.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/4),
-and [CAMP v3.2.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/4). Note that the ACE and CAMP repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
+The associated repository milestones are [ANMS v3.0.0](../milestone/3), [ACE v2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/5), [CAMP v3.3.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/5), and [Reftools 2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-tools/milestone/6). Note that the ACE, CAMP, and dtnma-tools (Reftools) repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
 # Identification of Products
 
@@ -13,9 +12,10 @@ This release includes the following categories of changes:
 
 * CRIT-2, CRIT-3, and CRIT-4 bug fixes from issues identified in ANMS v2.0 testing and from user input
 * Updates to third-party libraries (security and otherwise)
-* UI and backend enhancements to improve usability 
+* Numerous UI updates and porting Vue to Angular for improved user experience
+* Backend fixes and enhancements 
 
-Note that this release will include funding from outside sources and, depending on that funding, may expand or scale down in scope via a release plan revision in May 2026. 
+Note that this release will include funding from outside sources. Due to both funding fluctuations and changes in staff, this release's scope was modified via a release plan revision in June 2026. Any descoped or newly added RLIs will be explicitly marked in the TRR presentation in September 2026. 
 
 # Release Customers
 
@@ -48,9 +48,9 @@ Certain RLIs are dependent on third party software, those RLIs are as follows (a
 
 * [#246 JS dependencies (Node, Vue, etc.)](../issues/246) (Node.js v25.7.0 or v24.14.0 -- estimated, Vue 3)
 * [#186 Bump ION version](../issues/186) (ION v4.1.3)
-* [#307 Update third-party libraries: CAMP](../issues/307) (CAMP v3.2.0)
-* [#308 Update third-party libraries: ACE](../issues/308) (ACE v2.2.0)
-* [#309 Update third-party libraries: Reftools](../issues/309) (Reftools v2.2.0)
+* [#307 Update third-party libraries: CAMP](../issues/307) (CAMP v3.3.0)
+* [#308 Update third-party libraries: ACE](../issues/308) (ACE v2.3.0)
+* [#309 Update third-party libraries: Reftools](../issues/309) (Reftools v2.3.0)
 
 Additionally, the following RLIs were generated due to updates of third-party libraries leading to potential security concerns:
 
@@ -86,22 +86,20 @@ Specific issues with `enhancement` label:
 | [#240 ADM Upload Page should allow for multiple files](../issues/240) |  | no |
 | [#247 Container Build Size Optimization](../issues/247) |  | no |
 | [#254 User Friendly Upgrade Process](../issues/254) |  | no |
-| [#261 Log outgoing ADMs](../issues/261) |  | no |
-| [#264 UI: Make resending ARIs from Build Tab more intuitive](../issues/264) |  | no |
 | [#267 Improve Version reporting and tracking](../issues/267) |  | no |
 | [#268 UI: Help Center](../issues/268) |  | no |
 | [#280 Updating grafana to 12.0.0](../issues/280) |  | no |
-| [#283  Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](../issues/283) |  | no |
-| [#288 SQL database migration tool](../issues/288) |  | no |
+| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](../issues/282) |  | no |
+| [#283 Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](../issues/283) |  | no |
 | [#292 Core routes cleanup](../issues/292) |  | no |
 | [#295 new configuration of transcoder](../issues/295) |  | no |
 | [#299 Improve automated build test](../issues/299) |  | no |
-| [#301 Builder improvement: error checking](../issues/301) |  | no |
-| [#302 Builder improvement: adding tooltips and new user help](../issues/302) |  | no |
-| [#303 Builder improvement: Upgrading input fields generation for ARI parameters](../issues/303) |  | no |
+| [#317 (ANMS-UI) Port UI from VUE to Angular](../issues/317) |  | no |
+| [#358 (ANMS-UI) General UI usability improvements](../issues/358) |  | no |
 
+It is important to note that RLI #317 is a parent issue of twenty-one sub-tickets related to UI enhancements, which can be seen on the issue page for #317. These twenty-one tickets are a part of this release, but they were not included in this release plan, milestone, or any future documentation (like the ANMS monthly status sheet) because they are sub-tickets, and adding them all would be tedious and potentially cause confusion or complications.  
 
-Total: 19
+Total: 16
 
 ## Defect Repairs
 
@@ -167,7 +165,6 @@ Specific issues with `documentation` label (and `documentation` label only):
 
 Total: 2
 
-
 Other documents:
 * Test Plan & Procedures
 * Test Report
@@ -190,6 +187,6 @@ None.
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
-| Second Approval |  |  |  |  |  |  |
+| Second Approval | 0 | 16 | 20 | 10 | 2 | 0 |
 | TRR |  |  |  |  |  |  |
 | DDR |  |  |  |  |  |  |
