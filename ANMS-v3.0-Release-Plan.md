@@ -1,4 +1,4 @@
-The associated repository milestones are [ANMS v3.0.0](../milestone/3), [ACE v2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/5), [CAMP v3.3.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/5), and [Reftools 2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-tools/milestone/6). Note that the ACE, CAMP, and dtnma-tools (Reftools) repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
+The associated repository milestones are [ANMS v3.0.0](https://github.com/NASA-AMMOS/anms/milestone/5), [ACE v2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/5), [CAMP v3.3.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/5), and [Reftools 2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-tools/milestone/6). Note that the ACE, CAMP, and dtnma-tools (Reftools) repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
 # Identification of Products
 
@@ -15,7 +15,7 @@ This release includes the following categories of changes:
 * Numerous UI updates and porting Vue to Angular for improved user experience
 * Backend fixes and enhancements 
 
-Note that this release will include funding from outside sources. Due to both funding fluctuations and changes in staff, this release's scope was modified via a release plan revision in June 2026. Any descoped or newly added RLIs will be explicitly marked in the TRR presentation in September 2026. 
+Note that this release will include funding from outside sources. Due to both funding fluctuations and changes in staff, this release's scope was modified via a release plan revision in June 2026. Any de-scoped or newly added RLIs are explicitly marked throughout this document.
 
 # Release Customers
 
@@ -46,17 +46,17 @@ None.
 
 Certain RLIs are dependent on third party software, those RLIs are as follows (and the associated dependency is listed in parentheses next to the RLI):
 
-* [#246 JS dependencies (Node, Vue, etc.)](../issues/246) (Node.js v25.7.0 or v24.14.0 -- estimated, Vue 3)
-* [#186 Bump ION version](../issues/186) (ION v4.1.3)
-* [#307 Update third-party libraries: CAMP](../issues/307) (CAMP v3.3.0)
-* [#308 Update third-party libraries: ACE](../issues/308) (ACE v2.3.0)
-* [#309 Update third-party libraries: Reftools](../issues/309) (Reftools v2.3.0)
+* [#246 JS dependencies (Node, Vue, etc.)](https://github.com/NASA-AMMOS/anms/issues/246) (Node.js v25.7.0 or v24.14.0 -- estimated, Vue 3)
+* [#186 Bump ION version](https://github.com/NASA-AMMOS/anms/issues/186) (ION v4.1.3)
+* [#307 Update third-party libraries: CAMP](https://github.com/NASA-AMMOS/anms/issues/307) (CAMP v3.3.0)
+* [#308 Update third-party libraries: ACE](https://github.com/NASA-AMMOS/anms/issues/308) (ACE v2.3.0)
+* [#309 Update third-party libraries: Reftools](https://github.com/NASA-AMMOS/anms/issues/309) (Reftools v2.3.0)
 
 Additionally, the following RLIs were generated due to updates of third-party libraries leading to potential security concerns:
 
-* [#285 Monitor and Merge Dependabot PRs as needed](../issues/285)
-* [#310 Fix all Dependabot issues marked "Critical"](../issues/310)
-* [#311 Fix all Dependabot issues marked "High"](../issues/311)
+* [#285 Monitor and Merge Dependabot PRs as needed](https://github.com/NASA-AMMOS/anms/issues/285)
+* [#310 Fix all Dependabot issues marked "Critical"](https://github.com/NASA-AMMOS/anms/issues/310)
+* [#311 Fix all Dependabot issues marked "High"](https://github.com/NASA-AMMOS/anms/issues/311)
 
 # Release Activities
 
@@ -78,56 +78,59 @@ No specific issues.
 
 Specific issues with `enhancement` label:
 
-| Ticket | Customer | Security-related |
-|--|--|--|
-| [#145 Proxy Certificate handling cleanup for public distribution](../issues/145) |  | no |
-| [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](../issues/177) |  | no |
-| [#202 Add ADM Check to automated build tests](../issues/202) |  | no |
-| [#240 ADM Upload Page should allow for multiple files](../issues/240) |  | no |
-| [#247 Container Build Size Optimization](../issues/247) |  | no |
-| [#254 User Friendly Upgrade Process](../issues/254) |  | no |
-| [#267 Improve Version reporting and tracking](../issues/267) |  | no |
-| [#268 UI: Help Center](../issues/268) |  | no |
-| [#280 Updating grafana to 12.0.0](../issues/280) |  | no |
-| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](../issues/282) |  | no |
-| [#283 Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](../issues/283) |  | no |
-| [#292 Core routes cleanup](../issues/292) |  | no |
-| [#295 new configuration of transcoder](../issues/295) |  | no |
-| [#299 Improve automated build test](../issues/299) |  | no |
-| [#317 (ANMS-UI) Port UI from VUE to Angular](../issues/317) |  | no |
-| [#358 (ANMS-UI) General UI usability improvements](../issues/358) |  | no |
-
-It is important to note that RLI #317 is a parent issue of twenty-one sub-tickets related to UI enhancements, which can be seen on the issue page for #317. These twenty-one tickets are a part of this release, but they were not included in this release plan, milestone, or any future documentation (like the ANMS monthly status sheet) because they are sub-tickets, and adding them all would be tedious and potentially cause confusion or complications.  
+| Ticket | Customer | Security-related | Deviation
+|--|--|--|--|
+| [#145 Proxy Certificate handling cleanup for public distribution](https://github.com/NASA-AMMOS/anms/issues/145) |  | no | 
+| [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](https://github.com/NASA-AMMOS/anms/issues/177) |  | no | 
+| [#202 Add ADM Check to automated build tests](https://github.com/NASA-AMMOS/anms/issues/202) |  | no | 
+| [#240 ADM Upload Page should allow for multiple files](https://github.com/NASA-AMMOS/anms/issues/240) |  | no | 
+| [#247 Container Build Size Optimization](https://github.com/NASA-AMMOS/anms/issues/247) |  | no | 
+| [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) |  | no | 
+| [#267 Improve Version reporting and tracking](https://github.com/NASA-AMMOS/anms/issues/267) |  | no | 
+| [#268 UI: Help Center](https://github.com/NASA-AMMOS/anms/issues/268) |  | no | 
+| [#280 Updating grafana to 12.0.0](https://github.com/NASA-AMMOS/anms/issues/280) |  | no | 
+| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) |  | no | new
+| [#283 Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](https://github.com/NASA-AMMOS/anms/issues/283) |  | no |
+| [#292 Core routes cleanup](https://github.com/NASA-AMMOS/anms/issues/292) |  | no | 
+| [#295 new configuration of transcoder](https://github.com/NASA-AMMOS/anms/issues/295) |  | no | 
+| [#299 Improve automated build test](https://github.com/NASA-AMMOS/anms/issues/299) |  | no | 
+| [#317 (ANMS-UI) Port UI from VUE to Angular](https://github.com/NASA-AMMOS/anms/issues/317) |  | no | new
+| [#358 (ANMS-UI) General UI usability improvements](https://github.com/NASA-AMMOS/anms/issues/358) |  | no | new
 
 Total: 16
+
+The "Deviation" column indicates if that particular RLI was present in the original version of this release plan submitted in February 2026 (in which case, the Deviation column is left blank) or if it was added during the revision in June 2026 (in which case it is noted as "new). Note that any RLIs that were in the original version of this RP but then *removed* during the revision are noted in the table found in the Deviations section at the bottom of this document.
+
+It is also important to note that RLI #317 is a parent issue of twenty-one sub-tickets related to UI enhancements, which can be seen on the issue page for #317. These twenty-one tickets are a part of this release, but they were not included in this release plan, milestone, or any future documentation (like the ANMS monthly status sheet) because they are sub-tickets, and adding them all would be tedious and potentially cause confusion or complications.  
 
 ## Defect Repairs
 
 Specific issues with `bug` label:
 
-| Ticket | Customer | Security-related | Criticality |
-|--|--|--|--|
-| [#1 Investigate potential scalability bottlenecks](../issues/1) |  | no | CRIT-3 |
-| [#9 ANMS_EXP_AGT_001 (Agents): Date Filter](../issues/9) |  | no | CRIT-3 |
-| [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](../issues/18) |  | no | CRIT-3 |
-| [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](../issues/42) |  | no | CRIT-3 |
-| [#185 anms-core failure](../issues/185) |  | no | CRIT-3 |
-| [#187 Improve initial default ADM load process](../issues/187) |  | no | CRIT-2 |
-| [#206 update docs to include instruction on displaying version in UI](../issues/206) |  | no | CRIT-4 |
-| [#220 dtnma-tools agent and manager SchedulerRunner segfault](../issues/220) |  | no | CRIT-3 |
-| [#237 Status window for UI actions](../issues/237) |  | no | CRIT-3 |
-| [#245 Submit in build tab does not refresh table](../issues/245) |  | no | CRIT-4 |
-| [#246 JS dependencies (Node, Vue, etc.)](../issues/246) |  | no | CRIT-3 |
-| [#253 UI has uncaught exception on failure to retrieve Agents listing](../issues/253) |  | no | CRIT-4 |
-| [#255 ARI Transcoding Performance](../issues/255) |  | no | CRIT-2 |
-| [#266 UI: Builder should better filter ARI dropdowns](../issues/266) |  | no | CRIT-3 |
-| [#270 Caching sometimes causes build failures](../issues/270) |  | no | CRIT-4 |
-| [#271 opensearch containers](../issues/271) |  | yes | CRIT-3 |
-| [#279 Broken network manager report URLs](../issues/279) |  | no | CRIT-4 |
-| [#281 User friendly decommutation of received reports](../issues/281) |  | no | CRIT-2 |
-| [#305 Improve anms-core REST API Erorr Handling/Reporting](../issues/305) |  | no | CRIT-3 |
-| [#314 ADM Related errors in anms-core startup logs](../issues/314) |  | no | CRIT-4 |
+| Ticket | Customer | Security-related | Criticality | Deviation
+|--|--|--|--|--|
+| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) |  | no | CRIT-3 |
+| [#9 ANMS_EXP_AGT_001 (Agents): Date Filter](https://github.com/NASA-AMMOS/anms/issues/9) |  | no | CRIT-3 |
+| [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](https://github.com/NASA-AMMOS/anms/issues/18) |  | no | CRIT-3 |
+| [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](https://github.com/NASA-AMMOS/anms/issues/42) |  | no | CRIT-3 |
+| [#185 anms-core failure](https://github.com/NASA-AMMOS/anms/issues/185) |  | no | CRIT-3 |
+| [#187 Improve initial default ADM load process](https://github.com/NASA-AMMOS/anms/issues/187) |  | no | CRIT-2 |
+| [#206 update docs to include instruction on displaying version in UI](https://github.com/NASA-AMMOS/anms/issues/206) |  | no | CRIT-4 |
+| [#220 dtnma-tools agent and manager SchedulerRunner segfault](https://github.com/NASA-AMMOS/anms/issues/220) |  | no | CRIT-3 |
+| [#237 Status window for UI actions](https://github.com/NASA-AMMOS/anms/issues/237) |  | no | CRIT-3 |
+| [#245 Submit in build tab does not refresh table](https://github.com/NASA-AMMOS/anms/issues/245) |  | no | CRIT-4 |
+| [#246 JS dependencies (Node, Vue, etc.)](https://github.com/NASA-AMMOS/anms/issues/246) |  | no | CRIT-3 |
+| [#253 UI has uncaught exception on failure to retrieve Agents listing](https://github.com/NASA-AMMOS/anms/issues/253) |  | no | CRIT-4 |
+| [#255 ARI Transcoding Performance](https://github.com/NASA-AMMOS/anms/issues/255) |  | no | CRIT-2 |
+| [#266 UI: Builder should better filter ARI dropdowns](https://github.com/NASA-AMMOS/anms/issues/266) |  | no | CRIT-3 |
+| [#270 Caching sometimes causes build failures](https://github.com/NASA-AMMOS/anms/issues/270) |  | no | CRIT-4 |
+| [#271 opensearch containers](https://github.com/NASA-AMMOS/anms/issues/271) |  | yes | CRIT-3 |
+| [#279 Broken network manager report URLs](https://github.com/NASA-AMMOS/anms/issues/279) |  | no | CRIT-4 |
+| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | no | CRIT-2 |
+| [#305 Improve anms-core REST API Erorr Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | no | CRIT-3 |
+| [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | no | CRIT-4 |
 
+No new bug RLIs were added during the RP revision, hence why that column is left blank.
 
 Total: 20
 * Total CRIT-2: 3
@@ -138,19 +141,20 @@ Total: 20
 
 Specific issues with `sustainment` label:
 
-| Ticket | Customer | Security-related |
-|--|--|--|
-| [#132 Resolve anms-ui dependency deprecations](../issues/132) |  | no |
-| [#186 Bump ION version](../issues/186) |  | no |
-| [#285 Monitor and Merge Dependabot PRs as needed](../issues/285) |  | yes |
-| [#296 Postgres version upgrade](../issues/296) |  | no |
-| [#298 Upgrade CodeQL actions](../issues/298) |  | no |
-| [#307 Update third-party libraries: CAMP](../issues/307) |  | no |
-| [#308 Update third-party libraries: ACE](../issues/308) |  | no |
-| [#309 Update third-party libraries: Reftools](../issues/309) |  | no |
-| [#310 Fix all Dependabot issues marked "Critical"](../issues/310) |  | yes |
-| [#311 Fix all Dependabot issues marked "High"](../issues/311) |  | yes |
+| Ticket | Customer | Security-related | Deviation
+|--|--|--|--|
+| [#132 Resolve anms-ui dependency deprecations](https://github.com/NASA-AMMOS/anms/issues/132) |  | no |
+| [#186 Bump ION version](https://github.com/NASA-AMMOS/anms/issues/186) |  | no |
+| [#285 Monitor and Merge Dependabot PRs as needed](https://github.com/NASA-AMMOS/anms/issues/285) |  | yes |
+| [#296 Postgres version upgrade](https://github.com/NASA-AMMOS/anms/issues/296) |  | no |
+| [#298 Upgrade CodeQL actions](https://github.com/NASA-AMMOS/anms/issues/298) |  | no |
+| [#307 Update third-party libraries: CAMP](https://github.com/NASA-AMMOS/anms/issues/307) |  | no |
+| [#308 Update third-party libraries: ACE](https://github.com/NASA-AMMOS/anms/issues/308) |  | no |
+| [#309 Update third-party libraries: Reftools](https://github.com/NASA-AMMOS/anms/issues/309) |  | no |
+| [#310 Fix all Dependabot issues marked "Critical"](https://github.com/NASA-AMMOS/anms/issues/310) |  | yes |
+| [#311 Fix all Dependabot issues marked "High"](https://github.com/NASA-AMMOS/anms/issues/311) |  | yes |
 
+No new sustainment RLIs were added during the RP revision, hence why that column is left blank.
 
 Total: 10
 
@@ -158,10 +162,12 @@ Total: 10
 
 Specific issues with `documentation` label (and `documentation` label only):
 
-| Ticket | Customer | Security-related |
-|--|--|--|
+| Ticket | Customer | Security-related | Deviation
+|--|--|--|--|
 | [#286 Update CHANGELOG](../issues/286) |  | no |
 | [#306 Update Readme](../issues/306) |  | no |
+
+No new documentation RLIs were added during the RP revision, hence why that column is left blank.
 
 Total: 2
 
@@ -180,7 +186,25 @@ None.
 
 ## Deviations
 
-None. 
+This release plan was revised in June 2026 and its changes are constituted thusly:
+
+* Updated the milestone info at the top of the document
+* Minor updates to the Release Overview and Dependencies sections
+* RLIs #282, #317, and #358 were added to the table in the Improvements section, as well as follow-on explanations below the table
+* Also in the Improvement section, RLIs #261, #264, #288, #301, #302, and #303 were removed (see table below)
+* All these de-scoped RLIs were determined to be unnecessary for this release, aside from #264 which was closed as not planned/OBE. None of these de-scoped RLIs impact customer needs or requests
+* The second row of the Release Plan Revision table at the bottom was updated accordingly
+
+The following RLIs were de-scoped from the original release plan (from February 2026) as of June 2026:
+
+| Ticket | Customer | Security-related | Deviation
+|--|--|--|--|
+| [#261 Log outgoing ADMs](https://github.com/NASA-AMMOS/anms/issues/261) |  | no | DESCOPED
+| [#264 UI: Make resending ARIs from Build Tab more intuitive](https://github.com/NASA-AMMOS/anms/issues/264) |  | no | DESCOPED
+| [#288 SQL database migration tool](https://github.com/NASA-AMMOS/anms/issues/288) |  | no | DESCOPED
+| [#301 Builder improvement: error checking](https://github.com/NASA-AMMOS/anms/issues/301) |  | no | DESCOPED
+| [#302 Builder improvement: adding tooltips and new user help](https://github.com/NASA-AMMOS/anms/issues/302) |  | no | DESCOPED
+| [#303 Builder improvement: Upgrading input fields generation for ARI parameters](https://github.com/NASA-AMMOS/anms/issues/303) |  | no | DESCOPED
 
 # Release Plan Revision
 
