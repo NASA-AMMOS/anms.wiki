@@ -27,8 +27,8 @@ In addition to the JPL-managed [MGSS Controlling and Reference Documents](https:
 
 | Title | Document Number
 |--|--
-| Management Plan | DOC-000175 rev A
-| Task Implementation Plan | DOC-002847
+| MMCS Software Management Plan | DOC-000175 rev A
+| ANMS Task Implementation Plan | DOC-002847
 | MGSS Implementation and Maintenance Task Requirements | DOC-001455 rev I
 | MGSS Controlling and Reference Document | version 1.3
 
@@ -114,27 +114,26 @@ Specific issues with `bug` label:
 | [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](https://github.com/NASA-AMMOS/anms/issues/18) |  | no | CRIT-3 |
 | [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](https://github.com/NASA-AMMOS/anms/issues/42) |  | no | CRIT-3 |
 | [#185 anms-core failure](https://github.com/NASA-AMMOS/anms/issues/185) |  | no | CRIT-3 |
-| [#187 Improve initial default ADM load process](https://github.com/NASA-AMMOS/anms/issues/187) |  | no | CRIT-2 |
+| [#187 Improve initial default ADM load process](https://github.com/NASA-AMMOS/anms/issues/187) |  | no | CRIT-3 |
 | [#206 update docs to include instruction on displaying version in UI](https://github.com/NASA-AMMOS/anms/issues/206) |  | no | CRIT-4 |
 | [#220 dtnma-tools agent and manager SchedulerRunner segfault](https://github.com/NASA-AMMOS/anms/issues/220) |  | no | CRIT-3 |
 | [#237 Status window for UI actions](https://github.com/NASA-AMMOS/anms/issues/237) |  | no | CRIT-3 |
 | [#245 Submit in build tab does not refresh table](https://github.com/NASA-AMMOS/anms/issues/245) |  | no | CRIT-4 |
 | [#246 JS dependencies (Node, Vue, etc.)](https://github.com/NASA-AMMOS/anms/issues/246) |  | no | CRIT-3 |
 | [#253 UI has uncaught exception on failure to retrieve Agents listing](https://github.com/NASA-AMMOS/anms/issues/253) |  | no | CRIT-4 |
-| [#255 ARI Transcoding Performance](https://github.com/NASA-AMMOS/anms/issues/255) |  | no | CRIT-2 |
+| [#255 ARI Transcoding Performance](https://github.com/NASA-AMMOS/anms/issues/255) |  | no | CRIT-3 |
 | [#266 UI: Builder should better filter ARI dropdowns](https://github.com/NASA-AMMOS/anms/issues/266) |  | no | CRIT-3 |
 | [#270 Caching sometimes causes build failures](https://github.com/NASA-AMMOS/anms/issues/270) |  | no | CRIT-4 |
 | [#271 opensearch containers](https://github.com/NASA-AMMOS/anms/issues/271) |  | yes | CRIT-3 |
 | [#279 Broken network manager report URLs](https://github.com/NASA-AMMOS/anms/issues/279) |  | no | CRIT-4 |
-| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | no | CRIT-2 |
+| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | no | CRIT-3 |
 | [#305 Improve anms-core REST API Erorr Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | no | CRIT-3 |
 | [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | no | CRIT-4 |
 
 No new bug RLIs were added during the RP revision, hence why that column is left blank.
 
 Total: 20
-* Total CRIT-2: 3
-* Total CRIT-3: 11
+* Total CRIT-3: 14
 * Total CRIT-4: 6
 
 ## Sustaining Activities
