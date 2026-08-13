@@ -44,35 +44,6 @@ ANMS GitHub page: https://github.com/NASA-AMMOS/anms.
 
 ---
 
-## [3.0.0-pre-alpha-1] - 2025-12-19
-
-### Added
-- Internal ARI transcoder (`_ace_transcode`) with configurable profile, replacing external `aricodec` dependency (#295)
-- Grafana upgrade to v12 with PostgreSQL internal database, consolidated dashboard/widget definitions via text provisioning (#282, #283)
-- Infinity-datasource Grafana plugin with example panels
-- Prototype Help page and 404 Not Found page handler in UI
-- amp-manager status indicator on UI Status page
-- Automatic GHCR image creation on tag events, supplementing formal releases
-
-### Changed
-- Core `/services` REST API now returns JSON instead of plain text
-- Core REST API detects timeouts and resolves overloaded `status` variable conflicts
-- Updated `btable` id for report headers (#277)
-- Grafana authentication/demo websocket proxy configuration fixes
-- Grafana database password moved to environment variable
-- Default ADM initialization logic moved into transcoder service
-- REFDA startup added to allow IPN-scheme managers full access
-
-### Fixed
-- Default database warning in Grafana
-- Threading and database issues in internal transcoder
-- GHCR image naming when triggered by tag
-
-### Removed
-- Services related to transcoder from default startup configuration
-
----
-
 ## [2.0.0] - 2025-10-30
 
 ### Added
