@@ -50,6 +50,8 @@ The `init_on_load` hook runs `TRANSMORGIFIER.transcode()` 3+ times per row, bloc
 
 Note that the class name in `anms-core/anms/shared/transmogrifier.py` has a typo in it in the source code, it should be called `Transmogrifier` and `TRANSMOGRIFIER`.
 
+In addition, Grafana + image renderer also uses Postgres and compete for the same database pool. Grafana could be given its own separate database to help alleviate competition for pool resources.
+
 ---
 
 ## Test Data
@@ -93,6 +95,8 @@ All benchmarks hit the FastAPI endpoint directly on port 5555 with `DIRECT=1`, b
 | Concurrent errors           | 0       | 0      | -        |
 
 **Script:** `scripts/db_pool_optimizer.py`
+
+This naive fix could also be remedied by instead using something like [pgbouncer](https://www.pgbouncer.org/), which acts a middle layer to broker and multiplex DB connections.
 
 ---
 
@@ -512,6 +516,14 @@ The 9 unbenchmarked issues above span three categories:
 
 **Safety measures (not performance):** Container resource limits, query timeouts, read-only mode. These are defensive and don't improve throughput.
 
+Additionally, HTTP traffic was the main avenue for load testing. Another scaling axis is the number of connected DTN Agents, which was not load tested with this performance analysis. Load testing with the number of connected DTN agents could expose issues with the MQTT/AMP manager side of things.
+
+It would also be worth looking into the Redis server configuration, such as the number of databases, max memory limits, and eviction policy. Additionally, uses of `asyncio.create_task` should be investigated to ensure process lifecycle is managed properly, as this is used in things like `ResourceCache` instances. Additionally, `ResourceCache` instances should be investigated to see how many cache hits/misses occur, as well as have explicit error handling.
+
 ### Recommendation for Next Steps
 
 If the DB pool resize + TRANSMORGIFIER cache patches are applied (the two benchmarked fixes), the next highest-impact item to validate would be **async OpenSearch logging** - it's the only remaining issue that blocks the async event loop and affects all endpoints, not just `/report/page`.
+
+### Scaling Efforts (Kubernetes)
+
+Looking forward, working on Kubernetes enablement would likely be a big lift and won't address many of the issues here, as most of the issues are related to services that won't scale well if given more resources or instances. Kubernetes would really only improve scaling for the stateless web tier, which is the `anms-core`, `anms-ui`, and `authnz`. Scaling `authnz` is a bit trickier as that is technically not something we maintain, so if we just look at `anms-core` and `anms-ui`, auto-scaling, multi-node spread, self-healing, and service discovery would be nice additions but there are some coupled layers that would make this implementation difficult. Namely, the `sockdir` shared volume and use of `proxy.sock` between `ion-manager` and `amp-manager`. The Postgres issues would still be present as that is the main bottleneck, and `anms-core` and `anms-ui` already scale well enough with 100s of requests per second being handled in the test platform used. 
