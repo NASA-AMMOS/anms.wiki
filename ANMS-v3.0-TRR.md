@@ -7,7 +7,7 @@
 5. Requirements
 6. Improvements
 7. Defect Corrections
-8. Sustaining Activites
+8. Sustaining Activities
 9. Other
 10. Test Objectives
 11. Test Environment
@@ -25,14 +25,16 @@
 | Review Board Chair | Jamie Seung Shin
 | MGSS Chief Engineer | Michele Vogt
 | MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
-| MGSS Assurance Engineer | Lila Baez
+| MGSS SQA Engineer | Lila Baez
 | MGSS Cybersecurity Engineer | Mike Pajevski
 | ASEC/ASIS SE | Ken Gieselman
 | MGSS MCS AEM | Erik Monson
 | MGSS System Test Lead | Madonna Ryan
 | MGSS Customer Support Lead | Scott Markham
-| ANMS Cognizant Engineer | Madeline Farina
-| Customer | Kathy Rockwell
+| ANMS Task Lead | Brian Sipos 
+| ANMS CogE | Madeline Farina
+| ANMS Test Lead | David Linko 
+| Other Stakeholders | Kathy Rockwell (customer)
 
 
 # 3. Software Overview
@@ -73,23 +75,24 @@ Specific issues with the `enhancement` label completed this release cycle:
 
 | Ticket | Customer | Security-related | Deviation | Procedure Test(s) |
 |--|--|--|--|--|
-| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) |  | no | yes (changed from bug to enhancement) |  |
-| [#145 Proxy Certificate handling cleanup for public distribution](https://github.com/NASA-AMMOS/anms/issues/145) |  | no |  |  |
-| [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](https://github.com/NASA-AMMOS/anms/issues/177) |  | no |  |  |
-| [#202 Add ADM Check to automated build tests](https://github.com/NASA-AMMOS/anms/issues/202) |  | no |  |  |
-| [#240 ADM Upload Page should allow for multiple files](https://github.com/NASA-AMMOS/anms/issues/240) |  | no |  |  |
-| [#247 Container Build Size Optimization](https://github.com/NASA-AMMOS/anms/issues/247) |  | no |  |  |
-| [#264 UI: Make resending ARIs from Build Tab more intuitive](https://github.com/NASA-AMMOS/anms/issues/264) |   | no | yes (Not in RP, closed as Duplicate/OBE?) |
-| [#267 Improve Version reporting and tracking](https://github.com/NASA-AMMOS/anms/issues/267) |   | no |  |
-| [#268 UI: Help Center](https://github.com/NASA-AMMOS/anms/issues/268) |   | no |  |
-| [#280 Updating grafana to 12.0.0](https://github.com/NASA-AMMOS/anms/issues/280) |   | no |  |
-| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) |   | no |  |
-| [#283 Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](https://github.com/NASA-AMMOS/anms/issues/283) |   | no |  |
-| [#292 Core routes cleanup](https://github.com/NASA-AMMOS/anms/issues/292) |  | no |  |
-| [#295 new configuration of transcoder](https://github.com/NASA-AMMOS/anms/issues/295) |  | no |  |
-| [#299 Improve automated build test](https://github.com/NASA-AMMOS/anms/issues/299) |  | no |  |
-| [#317 [ANMS-UI] Port UI from VUE to Angular](https://github.com/NASA-AMMOS/anms/issues/317) |  | no |  |
-| [#358 [ANMS-UI] General UI usability improvements](https://github.com/NASA-AMMOS/anms/issues/358) |  | no |  |
+| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) |  | no | yes (changed from bug to enhancement) | ANMS_FUN_BLD_001 (Time-Based Rule) |
+| [#145 Proxy Certificate handling cleanup for public distribution](https://github.com/NASA-AMMOS/anms/issues/145) |  | no |  | ANMS_FUN_ADM_001 (ADM Listing) |
+| [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](https://github.com/NASA-AMMOS/anms/issues/177) |  | no |  | ANMS_FUN_BLD_001 (Time-Based Rule) |
+| [#202 Add ADM Check to automated build tests](https://github.com/NASA-AMMOS/anms/issues/202) |  | no |  | ANMS_FUN_BLD_001 (Time-Based Rule) |
+| [#240 ADM Upload Page should allow for multiple files](https://github.com/NASA-AMMOS/anms/issues/240) |  | no |  | ANMS_FUN_ADM_002 (Upload New, Valid ADM), ANMS_FUN_ADM_003 (Upload New, Invalid ADM)|
+| [#247 Container Build Size Optimization](https://github.com/NASA-AMMOS/anms/issues/247) |  | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_FUN_BLD_001 (Time-Based Rule) |
+| [#267 Improve Version reporting and tracking](https://github.com/NASA-AMMOS/anms/issues/267) |   | no |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#268 UI: Help Center](https://github.com/NASA-AMMOS/anms/issues/268) |   | no |  | ANMS_EXP_SYS_003 (Help Page) |
+| [#280 Updating grafana to 12.0.0](https://github.com/NASA-AMMOS/anms/issues/280) |   | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_EXP_DAP_003 (Reports per Minutes), ANMS_EXP_DAP_004 (Received Reports), ANMS_FUN_DAP_005 (User Created Views) |
+| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) |   | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_EXP_DAP_003 (Reports per Minutes), ANMS_EXP_DAP_004 (Received Reports)
+| [#283 Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files](https://github.com/NASA-AMMOS/anms/issues/283) |   | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_EXP_DAP_003 (Reports per Minutes), ANMS_EXP_DAP_004 (Received Reports) |
+| [#292 Core routes cleanup](https://github.com/NASA-AMMOS/anms/issues/292) |  | no |  | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_003 (Report Templates), ANMS_EXP_DAP_003 (Reports per Minutes)
+| [#295 new configuration of transcoder](https://github.com/NASA-AMMOS/anms/issues/295) |  | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_003 (Report Templates)
+| [#299 Improve automated build test](https://github.com/NASA-AMMOS/anms/issues/299) |  | no |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#317 [ANMS-UI] Port UI from VUE to Angular](https://github.com/NASA-AMMOS/anms/issues/317) |  | no |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#358 [ANMS-UI] General UI usability improvements](https://github.com/NASA-AMMOS/anms/issues/358) |  | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_EXP_DAP_001 (Default Displays), ANMS_EXP_AGT_001 (Agents)
+
+Total enhancements: 16
 
 # 7. Defect Corrections
 
@@ -97,34 +100,36 @@ Specific issues with `bug` label:
 
 | Ticket | Customer | Criticality | Security-related | Deviation | Procedure Test(s) |
 |--|--|--|--|--|--|
-| [#9 ANMS_EXP_AGT_001 (Agents): Date Filter](https://github.com/NASA-AMMOS/anms/issues/9) |  | CRIT-3 | no |  | ANMS_FUN_SYS_001 (System Status)
-| [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](https://github.com/NASA-AMMOS/anms/issues/18) |  | CRIT-3 | no |  |
-| [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](https://github.com/NASA-AMMOS/anms/issues/42) |  | CRIT-3 | no |  |
-| [#185 anms-core failure](https://github.com/NASA-AMMOS/anms/issues/185) |  | CRIT-3 | no |  |
-| [#187 Improve initial default ADM load process](https://github.com/NASA-AMMOS/anms/issues/187) |  | CRIT-3 | no |  |
-| [#206 update docs to include instruction on displaying version in ](https://github.com/NASA-AMMOS/anms/issues/206) |  | CRIT-4 | no |  |
-| [#220 dtnma-tools agent and manager SchedulerRunner segfault](https://github.com/NASA-AMMOS/anms/issues/220) |  | CRIT-3 | no |  |
-| [#237 Status window for UI actions](https://github.com/NASA-AMMOS/anms/issues/237) |  | CRIT-3 | no |  |
-| [#245 Submit in build tab does not refresh table](https://github.com/NASA-AMMOS/anms/issues/245) |  | CRIT-4 | no |  |
-| [#246 JS dependencies (Node, Vue, etc.)](https://github.com/NASA-AMMOS/anms/issues/246) |  | CRIT-3 | yes |  |
-| [#253 UI has uncaught exception on failure to retrieve Agents listing](https://github.com/NASA-AMMOS/anms/issues/253) |  | CRIT-4 | no |  |
-| [#255 ARI Transcoding Performance](https://github.com/NASA-AMMOS/anms/issues/255) |  | CRIT-3 | no |  |
-| [#266 UI: Builder should better filter ARI dropdowns](https://github.com/NASA-AMMOS/anms/issues/266) |  | CRIT-3 | no |  |
-| [#270 Caching sometimes causes build failures](https://github.com/NASA-AMMOS/anms/issues/270) |  | CRIT-4 | no |  |
-| [#271 opensearch containers](https://github.com/NASA-AMMOS/anms/issues/271) |  | CRIT-3 | no |  |
-| [#279 Broken network manager report URLs](https://github.com/NASA-AMMOS/anms/issues/279) |  | CRIT-4 | no |  |
-| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | CRIT-3 | no | yes (changed from enhancement to bug) |
-| [#305 Improve anms-core REST API Error Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | CRIT-3 | no |  |
-| [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | CRIT-4 | no |  |
+| [#9 ANMS_EXP_AGT_001 (Agents): Date Filter](https://github.com/NASA-AMMOS/anms/issues/9) |  | CRIT-3 | no |  | ANMS_FUN_AGT_001 (Agent Information)
+| [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](https://github.com/NASA-AMMOS/anms/issues/18) |  | CRIT-3 | no |  | ANMS_EXP_SYS_001 (User Profile)
+| [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](https://github.com/NASA-AMMOS/anms/issues/42) |  | CRIT-3 | no |  | ANMS_FUN_TCC_002 (Invalid Message Conversion), ANMS_FUN_SYS_001 (System Status) |
+| [#185 anms-core failure](https://github.com/NASA-AMMOS/anms/issues/185) |  | CRIT-3 | no |  | ANMS_FUN_ADM_004 (Valid Modifications to Existing ADM), ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM) |
+| [#187 Improve initial default ADM load process](https://github.com/NASA-AMMOS/anms/issues/187) |  | CRIT-3 | no |  | ANMS_FUN_ADM_001 (ADM Listing)
+| [#206 update docs to include instruction on displaying version in ](https://github.com/NASA-AMMOS/anms/issues/206) |  | CRIT-4 | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_EXP_SYS_003 (Help Page) |
+| [#220 dtnma-tools agent and manager SchedulerRunner segfault](https://github.com/NASA-AMMOS/anms/issues/220) |  | CRIT-3 | no |  | ANMS_FUN_BLD_002 (Generate Reports), ANMS_FUN_AGT_001 (Agent Information) |
+| [#237 Status window for UI actions](https://github.com/NASA-AMMOS/anms/issues/237) |  | CRIT-3 | no |  | ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM), ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_AGT_002 (Manage Agents)
+| [#245 Submit in build tab does not refresh table](https://github.com/NASA-AMMOS/anms/issues/245) |  | CRIT-4 | no |  | ANMS_EXP_BLD_001 (Navigation)
+| [#246 JS dependencies (Node, Vue, etc.)](https://github.com/NASA-AMMOS/anms/issues/246) |  | CRIT-3 | yes |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#253 UI has uncaught exception on failure to retrieve Agents listing](https://github.com/NASA-AMMOS/anms/issues/253) |  | CRIT-4 | no |  | ANMS_FUN_AGT_002 (Manage Agents)
+| [#255 ARI Transcoding Performance](https://github.com/NASA-AMMOS/anms/issues/255) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports) |
+| [#266 UI: Builder should better filter ARI dropdowns](https://github.com/NASA-AMMOS/anms/issues/266) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
+| [#270 Caching sometimes causes build failures](https://github.com/NASA-AMMOS/anms/issues/270) |  | CRIT-4 | no |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#271 opensearch containers](https://github.com/NASA-AMMOS/anms/issues/271) |  | CRIT-3 | no |  | ANMS_EXP_DAP_001 (Default Displays)
+| [#279 Broken network manager report URLs](https://github.com/NASA-AMMOS/anms/issues/279) |  | CRIT-4 | no |  | ANMS_FUN_AGT_002 (Manage Agents), ANMS_FUN_BLD_002 (Generate Reports) |
+| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | CRIT-3 | no | yes (changed from enhancement to bug) | ANMS_EXP_DAP_004 (Received Reports), ANMS_FUN_DAP_002 (Received Reports) |
+| [#305 Improve anms-core REST API Error Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | CRIT-3 | no |  | ANMS_FUN_TCC_001 (Valid Message Conversion), ANMS_FUN_TCC_002 (Invalid Message Conversion), ANMS_FUN_ADM_002 (Upload New, Valid ADM), ANMS_FUN_ADM_003 (Upload New, Invalid ADM), ANMS_FUN_ADM_004 (Valid Modifications to Existing ADM), ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM) |
+| [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | CRIT-4 | no |  | ANMS_FUN_ADM_001 (ADM Listing)
+| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
+| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | CRIT-4 | no |  | ANMS_EXP_SYS_003 (Help Page)
 
-Total defects: 19
+Total defects: 21
 
 | Defect Criticality | Correct Defect Count
 |--|--
 | CRIT-1 | 0
 | CRIT-2 | 0
-| CRIT-3 | 13 
-| CRIT-4 | 6 
+| CRIT-3 | 14 
+| CRIT-4 | 7 
 
 # 8. Sustaining Activities
 
@@ -132,19 +137,19 @@ Specific issues with `sustainment` label:
 
 | Ticket | Customer | Security-related | Deviation | Procedure Test(s) |
 |--|--|--|--|--|
-| [#132 Resolve anms-ui dependency deprecations](https://github.com/NASA-AMMOS/anms/issues/132) |   | no |  |
-| [#186 Bump ION version](https://github.com/NASA-AMMOS/anms/issues/186) |   | no |  |
-| [#285 Monitor and merge Dependabot PRs as needed](https://github.com/NASA-AMMOS/anms/issues/285) |   | yes |  | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
-| [#296 Postgres version upgrade](https://github.com/NASA-AMMOS/anms/issues/296) |   | no |  | ANMS_FUN_DAP_001 (ARI Display), ANMS_FUN_DAP_002 (Received Reports), ANMS_FUN_AGT_001 (Agent Information), ANMS_FUN_BLD_002 (Generate Reports)
-| [#298 Upgrade CodeQL actions](https://github.com/NASA-AMMOS/anms/issues/298) |   | no |  |
-| [#307 Update third-party libraries: CAMP](../issues/307)|  | no | | ANMS_FUN_AGT_002 (Manage Agents)
-| [#308 Update third-party libraries: ACE](../issues/308)|  | no | | ANMS_FUN_AGT_002 (Manage Agents)
-| [#309 Update third-party libraries: Reftools](../issues/309)|  | no | | ANMS_FUN_AGT_002 (Manage Agents)
-| [#310 Fix all Dependabot issues marked "Critical"](../issues/310)|  | yes | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
-| [#311 Fix all Dependabot issues marked "High"](../issues/311)|  | yes | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports)
-| [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) |  | no | yes (not in revised RP) | ANMS_EXP_DAP_001 (Default Displays)
+| [#132 Resolve anms-ui dependency deprecations](https://github.com/NASA-AMMOS/anms/issues/132) |   | no |  | ANMS_EXP_DAP_001 (Default Displays), ANMS_FUN_DPT_003 (Run Github CI/CD) |
+| [#186 Bump ION version](https://github.com/NASA-AMMOS/anms/issues/186) |   | no |  | ANMS_FUN_BLD_001 (Time-Based Rule)
+| [#285 Monitor and merge Dependabot PRs as needed](https://github.com/NASA-AMMOS/anms/issues/285) |   | yes |  | ANMS_FUN_DPT_003 (Run Github CI/CD)
+| [#296 Postgres version upgrade](https://github.com/NASA-AMMOS/anms/issues/296) |   | no |  | ANMS_EXP_DAP_005 (ARIs), ANMS_FUN_ADM_001 (ADM Listing)
+| [#298 Upgrade CodeQL actions](https://github.com/NASA-AMMOS/anms/issues/298) |   | no |  | ANMS_FUN_DPT_003 (Run Github CI/CD)
+| [#307 Update third-party libraries: CAMP](../issues/307)|  | no | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_010 (State-Based Rule)
+| [#308 Update third-party libraries: ACE](../issues/308)|  | no | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_010 (State-Based Rule)
+| [#309 Update third-party libraries: Reftools](../issues/309)|  | no | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_010 (State-Based Rule)
+| [#310 Fix all Dependabot issues marked "Critical"](../issues/310)|  | yes | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports), ANMS_FUN_DPT_003 (Run Github CI/CD) |
+| [#311 Fix all Dependabot issues marked "High"](../issues/311)|  | yes | | ANMS_FUN_BLD_001 (Time-Based Rule), ANMS_FUN_BLD_002 (Generate Reports), ANMS_FUN_DPT_003 (Run Github CI/CD)
+| [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) |  | no | yes (not in revised RP) | ANMS_FUN_DPT_001(deploy with Docker), ANMS_FUN_DPT_002(deploy with Podman) |
 
-Total number of sustaining activities: 11
+Total number of sustaining activities: 11 
 
 We are verifying the sustaining activities via regression testing (e.g. CI jobs to verify any branch or commit, and then actual regression testing done by our tester) and inspection (verified by our tester).
 
@@ -152,14 +157,13 @@ We are verifying the sustaining activities via regression testing (e.g. CI jobs 
 
 Specific issues with `documentation` label:
 
-| Ticket | Customer | Security-related | Deviation | Procedure Test(s) |
-|--|--|--|--|--|
-| [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) |  | no | yes (changed from enhancement to documentation) |
-| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) |  | no | yes (changed from enhancement to documentation) |  |
+| Ticket | Customer | Security-related | Deviation | 
+|--|--|--|--|
+| [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) |  | no | yes (changed from enhancement to documentation) | 
 | [#286 Update Changelog](https://github.com/NASA-AMMOS/anms/issues/286) |  | no |  |  
 | [#306 Update Readme](https://github.com/NASA-AMMOS/anms/issues/306) |  | no |  |  
 
-Total number of documentation issues: 4
+Total number of documentation issues: 3
 
 # 10. Test Objectives
 
@@ -240,7 +244,7 @@ Total hours: 140
 
 # 14. Test Effort Rationale
 
-When used with a CAM Emulator and local surrogate Agents, there are no external dependencies associated with testing. The test effort schedule for formal testing is 9/4/2025 through 10/14/2025, and the total test execution time is summed from the individual test case estimates in the ANMS Test Plan. Test personnel are shared among a few other active projects. 
+When used with a CAM Emulator and local surrogate Agents, there are no external dependencies associated with testing. The test effort schedule for formal testing is 9/4/2026 through 10/6/2026, and the total test execution time is summed from the individual test case estimates in the ANMS Test Plan. Test personnel are shared among a few other active projects. 
 
 # 15. Test Constraint And Risks
 
@@ -260,12 +264,13 @@ The following table lists any RLIs that are either mentioned in this presentatio
 |--|--|--|--|
 | [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) | enhancement | no | no | changed from bug to enhancement | 
 | [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) | documentation | no | changed from enhancement to documentation |
-| [#264 UI: Make resending ARIs from Build Tab more intuitive](https://github.com/NASA-AMMOS/anms/issues/264) | enhancement? | no | Not in RP, closed as Duplicate/OBE |
 | [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) | bug (CRIT-3) | no | changed from enhancement to bug |
 | [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) | documentation | no | changed from enhancement to documentation  |
 | [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) |  sustainment | no | not in revised RP | 
+| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
+| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | CRIT-4 | no |  | ANMS_EXP_SYS_003 (Help Page)
 
-Total: 6
+Total: 7
 
 All work outlined in the revised RP was completed this release cycle, meaning there are no RLI deviations of that nature.
 
