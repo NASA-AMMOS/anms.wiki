@@ -268,6 +268,6 @@ The following table lists any RLIs that are either mentioned in this presentatio
 | [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) | improvement | no | New - not in revised RP
 | [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) | improvement | no | New - not in revised RP
 
-Total: 7
+Total: 5
 
 All work outlined in the revised RP was completed this release cycle, meaning there are no RLI deviations of that nature.
