@@ -116,11 +116,11 @@ Specific issues with `bug` label:
 | [#270 Caching sometimes causes build failures](https://github.com/NASA-AMMOS/anms/issues/270) |  | CRIT-4 | no |  | ANMS_EXP_DAP_001 (Default Displays)
 | [#271 opensearch containers](https://github.com/NASA-AMMOS/anms/issues/271) |  | CRIT-3 | no |  | ANMS_EXP_DAP_001 (Default Displays)
 | [#279 Broken network manager report URLs](https://github.com/NASA-AMMOS/anms/issues/279) |  | CRIT-4 | no |  | ANMS_FUN_AGT_002 (Manage Agents), ANMS_FUN_BLD_002 (Generate Reports) |
-| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | CRIT-3 | no | yes (changed from enhancement to bug) | ANMS_EXP_DAP_004 (Received Reports), ANMS_FUN_DAP_002 (Received Reports) |
+| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | CRIT-3 | no |  | ANMS_EXP_DAP_004 (Received Reports), ANMS_FUN_DAP_002 (Received Reports) |
 | [#305 Improve anms-core REST API Error Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | CRIT-3 | no |  | ANMS_FUN_TCC_001 (Valid Message Conversion), ANMS_FUN_TCC_002 (Invalid Message Conversion), ANMS_FUN_ADM_002 (Upload New, Valid ADM), ANMS_FUN_ADM_003 (Upload New, Invalid ADM), ANMS_FUN_ADM_004 (Valid Modifications to Existing ADM), ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM) |
-| [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | CRIT-4 | no |  | ANMS_FUN_ADM_001 (ADM Listing)
-| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
-| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | CRIT-4 | no |  | ANMS_EXP_SYS_003 (Help Page)
+| [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | CRIT-4 | no | no | ANMS_FUN_ADM_001 (ADM Listing)
+| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | CRIT-3 | no | yes (not in revised RP) | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
+| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | CRIT-4 | no | yes (not in revised RP) | ANMS_EXP_SYS_003 (Help Page)
 
 Total defects: 21
 
@@ -262,15 +262,12 @@ The following table lists any RLIs that are either mentioned in this presentatio
 
 | Ticket | Type | Security-related | Notes
 |--|--|--|--|
-| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) | enhancement | no | no | changed from bug to enhancement | 
+| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) | enhancement | no | changed from bug to enhancement | 
 | [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) | documentation | no | changed from enhancement to documentation |
-| [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) | bug (CRIT-3) | no | changed from enhancement to bug |
-| [#282 Monitor Tab; Grafana UI Dashboard Enhancements](https://github.com/NASA-AMMOS/anms/issues/282) | documentation | no | changed from enhancement to documentation  |
-| [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) |  sustainment | no | not in revised RP | 
-| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | CRIT-3 | no |  | ANMS_EXP_BLD_001 (Navigation), ANMS_FUN_BLD_002 (Generate Reports)
-| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | CRIT-4 | no |  | ANMS_EXP_SYS_003 (Help Page)
+| [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) | sustainment | no | not in revised RP | 
+| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) | improvement | no | New - not in revised RP
+| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) | improvement | no | New - not in revised RP
 
 Total: 7
 
 All work outlined in the revised RP was completed this release cycle, meaning there are no RLI deviations of that nature.
-
