@@ -129,13 +129,19 @@ All tests passed, details on specific cases is given in the Test Plan document.
 
 The SLOC counts were made from a git clone using the commands:
 ```sh
-cloc . '--include-lang=Python'
-cloc --git --diff v1.1.0 main --match-d '/src/' '--include-lang=Python'
+for DIRNAME in anms-core anms-ui aricodec puppet; do \
+  echo -e "\n\nDir: ${DIRNAME}"; \
+  cloc ${DIRNAME} '--include-lang=Python,TypeScript,Puppet'; \
+  cloc --git --diff v2.0.0 main "--match-d=${DIRNAME}/" '--include-lang=Python,TypeScript,Puppet'; \
+done
 ```
 
 | Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
 | :-: | --: | --: | --: | --: |
-| ANMS | TBD | TBD | TBD | TBD |
+| `anms-core` | 4524 | 764 | 974 | 270 |
+| `anms-ui` | 3344 | 3344 | 0 (was not TypeScript) | 0 |
+| `aricodec` | 144 | 144 | 0 (was not combined) | 0 |
+| `puppet` | 1826 | 4 | 0 | 0 |
 
 Test coverage of the whole ANMS is not captured because it operates in a federated set of containers.
 
