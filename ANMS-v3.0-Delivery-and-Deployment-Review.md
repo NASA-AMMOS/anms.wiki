@@ -70,7 +70,21 @@ These improvements are issues identified by the label [`enhancement`](https://gi
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
-TBD
+1 | Investigate potential scalability bottlenecks | Regression | Pass
+145 | Proxy Certificate handling cleanup for public distribution | Regression | Pass
+177 | Consider Publishing CI-built Docker/Podman Containers to ghcr.io |  | 
+240 | ADM Upload Page should allow for multiple files |  | 
+247 | Container Build Size Optimization | Regression | Pass
+267 | Improve Version reporting and tracking | Regression | Pass
+268 | UI: Help Center | Regression | Pass
+280 | Updating grafana to 12.0.0 | Regression | Pass
+282 | Monitor Tab; Grafana UI Dashboard Enhancements | 
+283 | Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files | Regression | Pass
+292 | Core routes cleanup | Regression | Pass
+295 | new configuration of transcoder | Regression | Pass
+299 | Improve automated build test | Regression | Pass
+317 | [ANMS-UI] Port UI from VUE to Angular | Regression | Pass
+358 | [ANMS UI] General UI usability improvements | Regression | Pass
 
 
 # 6. Defect Corrections
