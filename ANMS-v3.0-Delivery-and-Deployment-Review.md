@@ -1,0 +1,180 @@
+# 1. Agenda
+1. [Agenda](#1-Agenda)
+2. [Review Board](#2-Review-Board)
+3. [Software Overview](#3-Software-Overview)
+4. [Requirements](#4-Requirements)
+5. [Improvements](#5-Improvements)
+6. [Defect Corrections](#6-Defect-Corrections)
+7. [Sustaining Activities](#7-Sustaining-Activities)
+8. [Other](#8-Other)
+9. [Additional Testing](#9-Additional-Testing)
+10. [Test Case Explanations](#10-Test-Case-Explanations)
+11. [Software Status](#11-Software-Status)
+12. [Code Scanning and Disposition Status](#12-Code-Scanning-and-Disposition-Status)
+13. [Open Defect Summary](#13-Open-Defect-Summary)
+14. [Action Item Status](#14-Action-Item-Status)
+15. [Deviations](#15-Deviations)
+
+# 2. Review Board
+| Role |  | 
+|--|--
+| Review Board Chair | Jamie Seung Shin
+| MGSS Chief Engineer | Michele Vogt
+| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
+| MGSS SQA Engineer | Lila Baez
+| MGSS Cybersecurity Engineer | Mike Pajevski
+| ASEC/ASIS SE | Ken Gieselman
+| MGSS MCS AEM | Erik Monson
+| MGSS System Test Lead	 | Madonna Ryan
+| MGSS Customer Support Lead | Scott Markham
+| Task Manager | Madeline Farina
+| Task Lead | Brian Sipos
+| Test Lead | David Linko
+| Other Stakeholders | Kathy Rockwell (NASA/DSN)
+
+# 3. Software Overview
+The Asynchronous Network Management System (ANMS) is a toolset to integrate a DTN Management Architecture (DTNMA) Manager with a Bundle Protocol (BP) Agent and provide user-facing tools to construct controls to remote Agents, as well as process and aggregate reports from Agents. Version 3 of ANMS is a refinement of capability and a synchronization with the latest IETF and CCSDS drafts. The v3.0 update includes an improved UI, defect fixes, usability enhancements, and sustainment updates.
+
+Release documentation for the software can be found in the [ANMS docs repository](https://github.com/NASA-AMMOS/anms-docs).
+
+In terms of deviations, there are a number of open tickets in the ANMS repository that are not included in the v3.0 release plan, due to how certain tasks were out of scope for this release.
+Also note that as of 2024, CAMP and ACE are managed under a different Github organization and considered third-party libraries, so CAMP and ACE tickets were not included in the release plan or TRR.
+
+In addition to the JPL-managed MGSS Controlling and Reference Documents (specifically v1.2, for SDR rev10 compliance), the following documents are being used for this release:
+
+Document Title | DMS Doc and Revision ID | DMS Document Status
+-- | -- | --
+| ANMS TIP | DOC-002847 | Released 
+| ANMS Release Plan | N/A | N/A
+| ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
+| ANMS Requirements (SRD) | DOC-005083 rev B | Released
+| ANMS Architecture Design Document (ADD) | DOC-005089 | Released
+| ANMS Software Design Document (SDD) | DOC-005445 | Released
+| ANMS Interface Specification (SIS) | DOC-005446 rev A | In review
+| ANMS Test Plan | DOC-005925 | In review
+| ANMS Test Specification | DOC-005926 | In review
+| ANMS Test Report | In review
+| ANMS Release Description (RDD) | DOC-005447 rev A | In review
+| ANMS Product Guide | DOC-005444 rev B | In review
+| ANMS User Guide | DOC-005443 rev B | In review
+
+# 4. Requirements
+
+This release contains no new or changed requirements.
+The Test Report contains a full requirements traceability matrix.
+
+
+# 5. Improvements
+
+These improvements are issues identified by the label [`enhancement`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22BSL%20v3.0.0%22%20label%3Aenhancement) in the source repository.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+TBD
+
+
+# 6. Defect Corrections
+
+These defect corrections are issues identified by the label [`bug`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Abug) in the source repository.
+Each defect correction was validated against the Regression suite, which includes specific associated verification procedure(s), if applicable.
+
+Issue ID|Description|Verification Procedure ID|Test Status
+--:|--|--|:-:
+TBD
+
+
+# 7. Sustaining Activities
+
+These sustaining activities are issues identified by the label [`sustainment`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Asustainment) in the source repository.
+
+Issue ID|Description|Status
+--:|--|:-:
+TBD
+
+
+# 8. Other
+
+These other items are issues identified by the label [`documentation`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22BSL%20v2.0.0%22%20label%3Adocumentation) in the source repository.
+
+Issue ID|Description|Status
+--:|--|:-:
+TBD
+
+
+# 9. Additional Testing
+
+Internal integration testing of the ANMS involves a "local-to-local" deployment containing an ION manager node (for AMP transport) and several ION agent nodes (for both AMP transport and as a managed device).
+
+
+# 10. Test Case Explanations
+
+All tests passed, details on specific cases is given in the Test Plan document.
+
+
+# 11. Software Status
+
+The SLOC counts were made from a git clone using the commands:
+```sh
+cloc . '--include-lang=Python'
+cloc --git --diff v1.1.0 main --match-d '/src/' '--include-lang=Python'
+```
+
+| Component | Code Size | SLOC Added | SLOC Deleted | SLOC Changed |
+| :-: | --: | --: | --: | --: |
+| ANMS | TBD | TBD | TBD | TBD |
+
+Test coverage of the whole ANMS is not captured because it operates in a federated set of containers.
+
+Some components of the ANMS (_e.g._ ACE, CAMP, reference DM) have their own test suites and coverage metrics.
+
+| CM Tool | CM Repository |
+| -- | -- |
+| Git | https://github.com/NASA-AMMOS/ANMS/ | 
+| Git | https://github.com/JHUAPL-DTNMA/dtnma-ace/ |
+| Git | https://github.com/JHUAPL-DTNMA/dtnma-camp/ |
+| Git | https://github.com/JHUAPL-DTNMA/dtnma-tools/ |
+
+
+# 12. Code Scanning and Disposition Status
+
+Static Analysis results:
+
+[CodeQL Analysis](https://github.com/NASA-AMMOS/ANMS/security/code-scanning): all issues closed
+
+[SonarCloud Analysis](https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_ANMS): all Security, Reliability, and Blocker-severity issues closed
+
+ANMS v3.0 - Last Scanned on 21 September 2026.
+
+| Category | Blocker | High | Medium | Low |
+| -- | --: | --: | --: | --: |
+| Security Issues - To Review | 0 | 0 | 0 | 0 |
+| Security Issues - Open & Confirmed | 0 | 0 | 0 | 0 |
+| Security Issues - Accepted | 0 | 0 | 0 | 0 |
+
+
+# 13. Open Defect Summary
+
+The [GitHub ticket list](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
+
+| Issue  ID | Description | Criticality
+| --- | --- | ---
+TBD
+
+| Criticality | Count
+| --- | :--
+| [CRIT-1](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-1) | 0
+| [CRIT-2](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | TBD
+| [CRIT-3](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | TBD
+| [CRIT-4](https://github.com/NASA-AMMOS/BSL/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | TBD
+
+
+# 14. Action Item Status
+
+| AI | Description | Status |
+| -- | -- | :-: |
+| _TBD_
+
+
+# 15. Deviations
+
+Deviations during this release have been documented in the [Release Plan](ANMS-v3.0-Release-Plan#deviations).
