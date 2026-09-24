@@ -161,22 +161,21 @@ Total: 11
 
 ## Documentation
 
-Specific issues with `documentation` label (and `documentation` label only):
+Specific issues with [`documentation`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22ANMS%20v3.0.0%22%20label%3Adocumentation) label (and `documentation` label only):
 
 | Ticket | Customer | Security-related | Deviation
 |--|--|--|--|
+| [#206 update docs to include instruction on displaying version in UI](../issues/206) |  | no | new
+| [#254 User Friendly Upgrade Process](../issues/254) |  | no | new
 | [#286 Update CHANGELOG](../issues/286) |  | no |
 | [#306 Update Readme](../issues/306) |  | no |
 
-No new documentation RLIs were added during the RP revision, hence why that column is left blank.
-
-Total: 2
+Total: 4
 
 Other documents:
 * Test Plan & Procedures
 * Test Report
 * RDD
-* TRR Presentation & DDR Presentation
 * User Guide
 * Product Guide
 
@@ -215,5 +214,5 @@ The following RLIs were de-scoped from the original release plan (from February 
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
 | Second Approval | 0 | 16 | 20 | 10 | 2 | 0
-| TRR | 0 | 16 | 21 | 11 | 6 | 0
-| DDR | 0 | 15 | 21 | 11 |  | 0
+| TRR | 0 | 16 | 21 | 11 | 4 | 0
+| DDR | 0 | 15 | 21 | 11 | 4 | 0
