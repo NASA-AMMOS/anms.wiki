@@ -94,7 +94,27 @@ Each defect correction was validated against the Regression suite, which include
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
-TBD
+9 | ANMS_EXP_AGT_001 (Agents): Date Filter |  | 
+18 | ANMS_EXP_SYS_001 (User Profile): User Profile tabs |  | 
+42 | ANMS_EXP_AGT_004 (Alerts): Alert IDs |  | 
+185 | anms-core failure |  | 
+187 | Improve initial default ADM load process |  | 
+206 | update docs to include instruction on displaying version in UI |  | 
+220 | dtnma-tools agent and manager SchedulerRunner segfault |  | 
+237 | Status window for UI actions |  | 
+245 | Submit in build tab does not refresh table |  | 
+246 | JS dependencies (Node, Vue, etc.) |  | 
+253 | UI has uncaught exception on failure to retrieve Agents listing |  | 
+255 | ARI Transcoding Performance |  | 
+266 | UI: Builder should better filter ARI dropdowns |  | 
+270 | Caching sometimes causes build failures |  | 
+271 | opensearch containers |  | 
+279 | Broken network manager report URLs |  | 
+281 | User friendly decommutation of received reports |  | 
+305 | Improve anms-core REST API Erorr Handling/Reporting |  | 
+314 | ADM Related errors in anms-core startup logs |  | 
+385 | UI: Input validation for ARI builder text and CBOR fields |  | 
+387 | [ANMS UI] Fix broken link to API docs page |  | 
 
 
 # 7. Sustaining Activities
@@ -103,7 +123,17 @@ These sustaining activities are issues identified by the label [`sustainment`](h
 
 Issue ID|Description|Status
 --:|--|:-:
-TBD
+132 | Resolve anms-ui dependency deprecations | Completed
+186 | Bump ION version | Completed
+285 | Monitor and Merge Dependabot PRs as needed | Completed
+296 | Postgres version upgrade | Completed
+298 | Upgrade CodeQL actions | Completed
+307 | Update third-party libraries: CAMP | Completed
+308 | Update third-party libraries: ACE | Completed
+309 | Update third-party libraries: Reftools | Completed
+310 | Fix all Dependabot issues marked "Critical" | Completed
+311 | Fix all Dependabot issues marked "High" | Completed
+377 | Docker build complaint about UID 9999 greater than SYS_UID_MAX | Completed
 
 
 # 8. Other
@@ -112,7 +142,10 @@ These other items are issues identified by the label [`documentation`](https://g
 
 Issue ID|Description|Status
 --:|--|:-:
-TBD
+206 | update docs to include instruction on displaying version in UI | Completed
+254 | User Friendly Upgrade Process | Completed
+286 | Update CHANGELOG | Completed
+306 | Update Readme | Completed
 
 
 # 9. Additional Testing
