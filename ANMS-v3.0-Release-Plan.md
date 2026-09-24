@@ -80,12 +80,11 @@ Specific issues with `enhancement` label:
 
 | Ticket | Customer | Security-related | Deviation
 |--|--|--|--|
+| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) |  | no | 
 | [#145 Proxy Certificate handling cleanup for public distribution](https://github.com/NASA-AMMOS/anms/issues/145) |  | no | 
 | [#177 Consider Publishing CI-built Docker/Podman Containers to ghcr.io](https://github.com/NASA-AMMOS/anms/issues/177) |  | no | 
-| [#202 Add ADM Check to automated build tests](https://github.com/NASA-AMMOS/anms/issues/202) |  | no | 
 | [#240 ADM Upload Page should allow for multiple files](https://github.com/NASA-AMMOS/anms/issues/240) |  | no | 
 | [#247 Container Build Size Optimization](https://github.com/NASA-AMMOS/anms/issues/247) |  | no | 
-| [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) |  | no | 
 | [#267 Improve Version reporting and tracking](https://github.com/NASA-AMMOS/anms/issues/267) |  | no | 
 | [#268 UI: Help Center](https://github.com/NASA-AMMOS/anms/issues/268) |  | no | 
 | [#280 Updating grafana to 12.0.0](https://github.com/NASA-AMMOS/anms/issues/280) |  | no | 
@@ -97,7 +96,7 @@ Specific issues with `enhancement` label:
 | [#317 (ANMS-UI) Port UI from VUE to Angular](https://github.com/NASA-AMMOS/anms/issues/317) |  | no | new
 | [#358 (ANMS-UI) General UI usability improvements](https://github.com/NASA-AMMOS/anms/issues/358) |  | no | new
 
-Total: 16
+Total: 15
 
 The "Deviation" column indicates if that particular RLI was present in the original version of this release plan submitted in February 2026 (in which case, the Deviation column is left blank) or if it was added during the revision in June 2026 (in which case it is noted as "new). Note that any RLIs that were in the original version of this RP but then *removed* during the revision are noted in the table found in the Deviations section at the bottom of this document.
 
@@ -198,6 +197,8 @@ The following RLIs were de-scoped from the original release plan (from February 
 
 | Ticket | Customer | Security-related | Deviation
 |--|--|--|--|
+| [#202 Add ADM Check to automated build tests](https://github.com/NASA-AMMOS/anms/issues/202) |  | no | DESCOPED
+| [#254 User Friendly Upgrade Process](https://github.com/NASA-AMMOS/anms/issues/254) |  | no | not needed
 | [#261 Log outgoing ADMs](https://github.com/NASA-AMMOS/anms/issues/261) |  | no | DESCOPED
 | [#264 UI: Make resending ARIs from Build Tab more intuitive](https://github.com/NASA-AMMOS/anms/issues/264) |  | no | DESCOPED
 | [#288 SQL database migration tool](https://github.com/NASA-AMMOS/anms/issues/288) |  | no | DESCOPED
@@ -210,6 +211,6 @@ The following RLIs were de-scoped from the original release plan (from February 
 |  | Commitments | Improvements | Defect Repairs | Sustaining Activities | Documentation | Other
 |--|--|--|--|--|--|--
 | First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
-| Second Approval | 0 | 16 | 20 | 10 | 2 | 0 |
-| TRR |  |  |  |  |  |  |
-| DDR |  |  |  |  |  |  |
+| Second Approval | 0 | 16 | 20 | 10 | 2 | 0
+| TRR | 0 | 16 | 21 | 11 | 6 | 0
+| DDR | 0 | 15 |  |  |  | 0
