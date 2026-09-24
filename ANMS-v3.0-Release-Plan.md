@@ -1,4 +1,4 @@
-The associated repository milestones are [ANMS v3.0.0](https://github.com/NASA-AMMOS/anms/milestone/5), [ACE v2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/5), [CAMP v3.3.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/5), and [Reftools 2.3.0](https://github.com/JHUAPL-DTNMA/dtnma-tools/milestone/6). Note that the ACE, CAMP, and dtnma-tools (Reftools) repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
+The associated repository milestones are [ANMS v3.0.0](https://github.com/NASA-AMMOS/anms/milestone/5), [ACE v2.4.0](https://github.com/JHUAPL-DTNMA/dtnma-ace/milestone/6), [CAMP v3.4.0](https://github.com/JHUAPL-DTNMA/dtnma-camp/milestone/5), and [Reftools 2.3.1](https://github.com/JHUAPL-DTNMA/dtnma-tools/milestone/7). Note that the ACE, CAMP, and dtnma-tools (Reftools) repositories have transitioned to be under the JHUAPL-DTNMA organization instead of NASA-AMMOS; therefore, their tickets fall outside of the scope of this release plan. 
 
 # Identification of Products
 
