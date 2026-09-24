@@ -128,8 +128,8 @@ Specific issues with [`bug`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Ais
 | [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | no | CRIT-3 |
 | [#305 Improve anms-core REST API Erorr Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | no | CRIT-3 |
 | [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | no | CRIT-4 |
-| [#385 UI: Input validation for ARI builder text and CBOR fields]() |  | no | CRIT-3 |
-| [#387 [ANMS UI] Fix broken link to API docs page]() |  | no | CRIT-4 |
+| [#385 UI: Input validation for ARI builder text and CBOR fields](https://github.com/NASA-AMMOS/anms/issues/385) |  | no | CRIT-3 |
+| [#387 [ANMS UI] Fix broken link to API docs page](https://github.com/NASA-AMMOS/anms/issues/387) |  | no | CRIT-4 |
 
 No new bug RLIs were added during the RP revision, hence why that column is left blank.
 
@@ -140,7 +140,7 @@ Total: 21
 
 ## Sustaining Activities
 
-Specific issues with `sustainment` label:
+Specific issues with [`sustainment`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22ANMS%20v3.0.0%22%20label%3Asustainment) label:
 
 | Ticket | Customer | Security-related | Deviation
 |--|--|--|--|
@@ -154,10 +154,10 @@ Specific issues with `sustainment` label:
 | [#309 Update third-party libraries: Reftools](https://github.com/NASA-AMMOS/anms/issues/309) |  | no |
 | [#310 Fix all Dependabot issues marked "Critical"](https://github.com/NASA-AMMOS/anms/issues/310) |  | yes |
 | [#311 Fix all Dependabot issues marked "High"](https://github.com/NASA-AMMOS/anms/issues/311) |  | yes |
+| [#377 Docker build complaint about UID 9999 greater than SYS_UID_MAX](https://github.com/NASA-AMMOS/anms/issues/377) |  | no | new
 
-No new sustainment RLIs were added during the RP revision, hence why that column is left blank.
+Total: 11
 
-Total: 10
 
 ## Documentation
 
@@ -216,4 +216,4 @@ The following RLIs were de-scoped from the original release plan (from February 
 | First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
 | Second Approval | 0 | 16 | 20 | 10 | 2 | 0
 | TRR | 0 | 16 | 21 | 11 | 6 | 0
-| DDR | 0 | 15 | 21 |  |  | 0
+| DDR | 0 | 15 | 21 | 11 |  | 0
