@@ -76,7 +76,7 @@ No specific issues.
 
 ## Improvements
 
-Specific issues with `enhancement` label:
+Specific issues with [`enhancement`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22ANMS%20v3.0.0%22%20label%3Aenhancement) label:
 
 | Ticket | Customer | Security-related | Deviation
 |--|--|--|--|
@@ -100,15 +100,15 @@ Total: 15
 
 The "Deviation" column indicates if that particular RLI was present in the original version of this release plan submitted in February 2026 (in which case, the Deviation column is left blank) or if it was added during the revision in June 2026 (in which case it is noted as "new). Note that any RLIs that were in the original version of this RP but then *removed* during the revision are noted in the table found in the Deviations section at the bottom of this document.
 
-It is also important to note that RLI #317 is a parent issue of twenty-one sub-tickets related to UI enhancements, which can be seen on the issue page for #317. These twenty-one tickets are a part of this release, but they were not included in this release plan, milestone, or any future documentation (like the ANMS monthly status sheet) because they are sub-tickets, and adding them all would be tedious and potentially cause confusion or complications.  
+It is also important to note that RLI #317 is a parent issue of twenty-one sub-tickets related to UI enhancements, which can be seen on the issue page for #317. These twenty-one tickets are a part of this release, but they were not included in this release plan, milestone, or any future documentation (like the ANMS monthly status sheet) because they are sub-tickets, and adding them all would be tedious and potentially cause confusion or complications.
+  
 
 ## Defect Repairs
 
-Specific issues with `bug` label:
+Specific issues with [`bug`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20milestone%3A%22ANMS%20v3.0.0%22%20label%3Abug) label:
 
 | Ticket | Customer | Security-related | Criticality | Deviation
 |--|--|--|--|--|
-| [#1 Investigate potential scalability bottlenecks](https://github.com/NASA-AMMOS/anms/issues/1) |  | no | CRIT-3 |
 | [#9 ANMS_EXP_AGT_001 (Agents): Date Filter](https://github.com/NASA-AMMOS/anms/issues/9) |  | no | CRIT-3 |
 | [#18 ANMS_EXP_SYS_001 (User Profile): User Profile tabs](https://github.com/NASA-AMMOS/anms/issues/18) |  | no | CRIT-3 |
 | [#42 ANMS_EXP_AGT_004 (Alerts): Alert IDs](https://github.com/NASA-AMMOS/anms/issues/42) |  | no | CRIT-3 |
@@ -128,12 +128,15 @@ Specific issues with `bug` label:
 | [#281 User friendly decommutation of received reports](https://github.com/NASA-AMMOS/anms/issues/281) |  | no | CRIT-3 |
 | [#305 Improve anms-core REST API Erorr Handling/Reporting](https://github.com/NASA-AMMOS/anms/issues/305) |  | no | CRIT-3 |
 | [#314 ADM Related errors in anms-core startup logs](https://github.com/NASA-AMMOS/anms/issues/314) |  | no | CRIT-4 |
+| [#385 UI: Input validation for ARI builder text and CBOR fields]() |  | no | CRIT-3 |
+| [#387 [ANMS UI] Fix broken link to API docs page]() |  | no | CRIT-4 |
 
 No new bug RLIs were added during the RP revision, hence why that column is left blank.
 
-Total: 20
+Total: 21
 * Total CRIT-3: 14
-* Total CRIT-4: 6
+* Total CRIT-4: 7
+
 
 ## Sustaining Activities
 
@@ -213,4 +216,4 @@ The following RLIs were de-scoped from the original release plan (from February 
 | First Approval (MGSSAITS-1665) | 0 | 19 | 20 | 10 | 2 | 0
 | Second Approval | 0 | 16 | 20 | 10 | 2 | 0
 | TRR | 0 | 16 | 21 | 11 | 6 | 0
-| DDR | 0 | 15 |  |  |  | 0
+| DDR | 0 | 15 | 21 |  |  | 0
