@@ -194,7 +194,9 @@ Static Analysis results:
 
 [CodeQL Analysis](https://github.com/NASA-AMMOS/ANMS/security/code-scanning): all issues closed
 
-[SonarCloud Analysis](https://sonarcloud.io/project/issues?issueStatuses=OPEN%2CCONFIRMED&id=NASA-AMMOS_ANMS): all Security, Reliability, and Blocker-severity issues closed
+[Dependabot Analysis](https://github.com/NASA-AMMOS/ANMS/security/dependabot): 8 high-severity, 5 moderate, 1 low-severity
+
+[SonarCloud Analysis](https://sonarcloud.io/project/issues?id=NASA-AMMOS_anms&impactSoftwareQualities=SECURITY&s=IMPACT_RANK&issueStatuses=OPEN%2CCONFIRMED): all Security and Blocker-severity issues closed
 
 ANMS v3.0 - Last Scanned on 21 September 2026.
 
@@ -203,6 +205,7 @@ ANMS v3.0 - Last Scanned on 21 September 2026.
 | Security Issues - To Review | 0 | 0 | 0 | 0 |
 | Security Issues - Open & Confirmed | 0 | 0 | 0 | 0 |
 | Security Issues - Accepted | 0 | 0 | 0 | 0 |
+| Dependabot Issues | 0 | 8 | 5 | 1 |
 
 
 # 13. Open Defect Summary
