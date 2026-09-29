@@ -53,10 +53,10 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS Interface Specification (SIS) | DOC-005446 rev A | In review
 | ANMS Test Plan | DOC-005925 | In review
 | ANMS Test Specification | DOC-005926 | In review
-| ANMS Test Report | In review
+| ANMS Test Report | DOC-TBD | In review
 | ANMS Release Description (RDD) | DOC-005447 rev A | In review
-| ANMS Product Guide | DOC-005444 rev B | In review
-| ANMS User Guide | DOC-005443 rev B | In review
+| ANMS Product Guide | DOC-005444 rev C | In review
+| ANMS User Guide | DOC-005443 rev C | In review
 
 # 4. Requirements
 
