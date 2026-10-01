@@ -213,22 +213,26 @@ ANMS v3.0 - Last Scanned on 21 September 2026.
 The [GitHub ticket list](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3Abug) shows bugs that are still open and not assigned a milestone.
 
 | Issue  ID | Description | Criticality
-| --- | --- | ---
-TBD
+| --: | --- | ---
+| 20 | Add support to anms-core for multiple dynamic configuration and service connection strategies | CRIT-4
+| 44 | ANMS_EXP_AGT_004 (Alerts): Alert selection | CRIT-4
+| 272 | ANMS_FUN_BLD_005 (Constants) – Obsolete Designation | CRIT-4
+| 293 | anms-core numpy error | CRIT-4
+| 399 | Warning when building images | CRIT-4
 
 | Criticality | Count
 | --- | :--
 | [CRIT-1](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-1) | 0
-| [CRIT-2](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | TBD
-| [CRIT-3](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | TBD
-| [CRIT-4](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | TBD
+| [CRIT-2](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-2) | 0
+| [CRIT-3](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-3) | 0
+| [CRIT-4](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Aissue%20state%3Aopen%20no%3Amilestone%20label%3ACRIT-4) | 5
 
 
 # 14. Action Item Status
 
 | AI | Description | Status |
 | -- | -- | :-: |
-| _TBD_
+| _N/A_
 
 
 # 15. Deviations
