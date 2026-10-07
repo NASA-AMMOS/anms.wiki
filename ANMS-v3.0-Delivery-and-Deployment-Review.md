@@ -16,16 +16,15 @@
 15. [Deviations](#15-Deviations)
 
 # 2. Review Board
-| Role |  | 
+| Role | Members | 
 |--|--
 | Review Board Chair | Jamie Seung Shin
 | MGSS Chief Engineer | Michele Vogt
-| MGSS Deputy Chief Engineer | Kyran Owen-Mankovich
 | MGSS SQA Engineer | Lila Baez
 | MGSS Cybersecurity Engineer | Mike Pajevski
 | ASEC/ASIS SE | Ken Gieselman
-| MGSS MCS AEM | Erik Monson
-| MGSS System Test Lead	 | Madonna Ryan
+| MGSS MCS Product Owner | Kyran Owen-Mankovich
+| MGSS System Test Lead	 | Miguel Arias
 | MGSS Customer Support Lead | Scott Markham
 | Task Manager | Madeline Farina
 | Task Lead | Brian Sipos
