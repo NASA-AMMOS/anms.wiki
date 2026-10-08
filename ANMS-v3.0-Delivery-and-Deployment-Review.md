@@ -49,10 +49,10 @@ Document Title | DMS Doc and Revision ID | DMS Document Status
 | ANMS Requirements (SRD) | DOC-005083 rev B | Released
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
 | ANMS Software Design Document (SDD) | DOC-005445 | Released
-| ANMS Interface Specification (SIS) | DOC-005446 rev A | In review
-| ANMS Test Plan | DOC-005925 | In review
-| ANMS Test Specification | DOC-005926 | In review
-| ANMS Test Report | DOC-TBD | In review
+| ANMS Interface Specification (SIS) | DOC-005446 rev B | In review
+| ANMS Test Plan | DOC-005925 rev A | In review
+| ANMS Test Specification rev A | DOC-005926 | In review
+| ANMS Test Report | DOC-005442 rev A | In review
 | ANMS Release Description (RDD) | DOC-005447 rev A | In review
 | ANMS Product Guide | DOC-005444 rev C | In review
 | ANMS User Guide | DOC-005443 rev C | In review
