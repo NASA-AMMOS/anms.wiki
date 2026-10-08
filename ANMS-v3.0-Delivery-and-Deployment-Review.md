@@ -93,27 +93,28 @@ Each defect correction was validated against the Regression suite, which include
 
 Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
-9 | ANMS_EXP_AGT_001 (Agents): Date Filter |  | 
-18 | ANMS_EXP_SYS_001 (User Profile): User Profile tabs |  | 
-42 | ANMS_EXP_AGT_004 (Alerts): Alert IDs |  | 
-185 | anms-core failure |  | 
-187 | Improve initial default ADM load process |  | 
-206 | update docs to include instruction on displaying version in UI |  | 
-220 | dtnma-tools agent and manager SchedulerRunner segfault |  | 
-237 | Status window for UI actions |  | 
-245 | Submit in build tab does not refresh table |  | 
-246 | JS dependencies (Node, Vue, etc.) |  | 
-253 | UI has uncaught exception on failure to retrieve Agents listing |  | 
-255 | ARI Transcoding Performance |  | 
-266 | UI: Builder should better filter ARI dropdowns |  | 
-270 | Caching sometimes causes build failures |  | 
-271 | opensearch containers |  | 
-279 | Broken network manager report URLs |  | 
-281 | User friendly decommutation of received reports |  | 
-305 | Improve anms-core REST API Erorr Handling/Reporting |  | 
-314 | ADM Related errors in anms-core startup logs |  | 
-385 | UI: Input validation for ARI builder text and CBOR fields |  | 
-387 | [ANMS UI] Fix broken link to API docs page |  | 
+| 9 |  (Agents): Date Filter | ANMS_FUN_AGT_001 (Agent Information) | Passed |
+| 18 |  ANMS_EXP_SYS_001 (User Profile): User Profile tabs | ANMS_EXP_SYS_00i1 (User Profile) | Passed |
+| 42 |  ANMS_EXP_AGT_004 (Alerts): Alert IDs | ANMS_FUN_TCC_002 (Invalid Message Conversion)<br>ANMS_FUN_SYS_001 (System Status) | Passed |
+| 185 |  anms-core failure | ANMS_FUN_ADM_004 (Valid Modifications to Existing ADM)<br>ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM) | Passed |
+| 187 |  Improve initial default ADM load process | ANMS_FUN_ADM_001 (ADM Listing) | Passed |
+| 206 |  update docs to include instruction on displaying version in UI | ANMS_EXP_DAP_001 (Default Displays)<br>ANMS_EXP_SYS_003 (Help Page) | Passed |
+| 220 |  dtnma-tools agent and manager SchedulerRunner segfault | ANMS_FUN_BLD_002 (Generate Reports)<br>ANMS_FUN_AGT_001 (Agent Information) | Passed |
+| 237 |  Status window for UI actions | ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM)<br>ANMS_EXP_BLD_001 (Navigation)<br>ANMS_FUN_AGT_002 (Manage Agents) | Passed |
+| 245 |  Submit in build tab does not refresh table | ANMS_EXP_BLD_001 (Navigation) | Passed |
+| 246 |  JS dependencies (Node, Vue, etc.) | ANMS_EXP_DAP_001 (Default Displays) | Passed |
+| 253 |  UI has uncaught exception on failure to retrieve Agents listing | ANMS_FUN_AGT_002 (Manage Agents) | Passed |
+| 255 |  ARI Transcoding Performance | ANMS_EXP_BLD_001 (Navigation)<br>ANMS_FUN_BLD_002 (Generate Reports) | Passed |
+| 266 |  UI: Builder should better filter ARI dropdowns | ANMS_EXP_BLD_001 (Navigation)<br>ANMS_FUN_BLD_002 (Generate Reports) | Passed |
+| 270 |  Caching sometimes causes build failures | ANMS_EXP_DAP_001 (Default Displays) | Passed |
+| 271 |  opensearch containers | ANMS_EXP_DAP_001 (Default Displays) | Passed |
+| 279 |  Broken network manager report URLs | ANMS_FUN_AGT_002 (Manage Agents)<br>ANMS_FUN_BLD_002 (Generate Reports) | Passed |
+| 281 |  User friendly decommutation of received reports | ANMS_EXP_DAP_004 (Received Reports)<br>ANMS_FUN_DAP_002 (Received Reports) | Passed |
+| 305 |  Improve anms-core REST API Erorr Handling/Reporting | ANMS_FUN_TCC_001 (Valid Message Conversion)<br>ANMS_FUN_TCC_002 (Invalid Message Conversion)<br>ANMS_FUN_ADM_002 (Upload New, Valid ADM)<br>ANMS_FUN_ADM_003 (Upload New, Invalid ADM)<br>ANMS_FUN_ADM_004 (Valid Modifications to Existing ADM)<br>ANMS_FUN_ADM_005 (Invalid Modifications to Existing ADM) | Passed |
+| 314 |  ADM Related errors in anms-core startup logs | ANMS_FUN_ADM_001 (ADM Listing) | Passed |
+| 385 |  UI: Input validation for ARI builder text and CBOR fields | ANMS_EXP_BLD_001 (Navigation)<br>ANMS_FUN_BLD_002 (Generate Reports) | Passed |
+| 387 |  [ANMS UI] Fix broken link to API docs page | ANMS_EXP_SYS_003 (Help Page) | Passed |
+
 
 
 # 7. Sustaining Activities
