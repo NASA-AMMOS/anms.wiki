@@ -71,13 +71,13 @@ Issue ID|Description|Verification Procedure ID|Test Status
 --:|--|--|:-:
 1 | Investigate potential scalability bottlenecks | Regression | Pass
 145 | Proxy Certificate handling cleanup for public distribution | Regression | Pass
-177 | Consider Publishing CI-built Docker/Podman Containers to ghcr.io |  | 
-240 | ADM Upload Page should allow for multiple files |  | 
+177 | Consider Publishing CI-built Docker/Podman Containers to ghcr.io | ANMS_FUN_DPT_003 (Run Github CI/CD) | Pass
+240 | ADM Upload Page should allow for multiple files | ANMS_FUN_ADM_002 (Upload New, Valid ADM) | Pass
 247 | Container Build Size Optimization | Regression | Pass
 267 | Improve Version reporting and tracking | Regression | Pass
 268 | UI: Help Center | Regression | Pass
 280 | Updating grafana to 12.0.0 | Regression | Pass
-282 | Monitor Tab; Grafana UI Dashboard Enhancements | 
+282 | Monitor Tab; Grafana UI Dashboard Enhancements | ANMS_EXP_DAP_001 (Default Displays) | Pass
 283 | Consider switching Grafana from SQLITE to PostgreSQL and move initial config to provisioning files | Regression | Pass
 292 | Core routes cleanup | Regression | Pass
 295 | new configuration of transcoder | Regression | Pass
