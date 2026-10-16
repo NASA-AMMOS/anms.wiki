@@ -44,7 +44,7 @@ In addition to the JPL-managed MGSS Controlling and Reference Documents (specifi
 Document Title | DMS Doc and Revision ID | DMS Document Status
 -- | -- | --
 | ANMS TIP | DOC-002847 | Released 
-| ANMS Release Plan | N/A | N/A
+| ANMS Release Plan | DOC-005111 Rev A | Released
 | ANMS Concept of Operations for V0.1 | DOC-005437 | Released 
 | ANMS Requirements (SRD) | DOC-005083 rev B | Released
 | ANMS Architecture Design Document (ADD) | DOC-005089 | Released
