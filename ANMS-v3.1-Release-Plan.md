@@ -81,12 +81,12 @@ Specific issues with [`bug`](https://github.com/NASA-AMMOS/ANMS/issues?q=is%3Ais
 | Ticket | Customer | Security-related | Criticality 
 |--|--|--|--|
 | [#399 Warning when building images](https://github.com/NASA-AMMOS/anms/issues/399) |  | no | CRIT-4 
-| (#406 User settings in UI](https://github.com/NASA-AMMOS/anms/issues/406) |  | no | CRIT-4 
-| (#423 ARI text encoder stack overflow error in CACE](https://github.com/NASA-AMMOS/anms/issues/423) |  | no | CRIT-3 
-| (#424 amp-manager image builds QCBOR without the dtnma-tools nesting-depth patch](https://github.com/NASA-AMMOS/anms/issues/424) |  | no | CRIT-4
-| (#426 Production docker compose should only expose port 443](https://github.com/NASA-AMMOS/anms/issues/426) |  | yes | CRIT-3
-| (#427 Resolve vulnerability VDP-3315](https://github.com/NASA-AMMOS/anms/issues/427) |  | yes | CRIT-2
-| (#428 Resolve vulnerability VDP-3322](https://github.com/NASA-AMMOS/anms/issues/428) |  | yes | CRIT-4
+| [#406 User settings in UI](https://github.com/NASA-AMMOS/anms/issues/406) |  | no | CRIT-4 
+| [#423 ARI text encoder stack overflow error in CACE](https://github.com/NASA-AMMOS/anms/issues/423) |  | no | CRIT-3 
+| [#424 amp-manager image builds QCBOR without the dtnma-tools nesting-depth patch](https://github.com/NASA-AMMOS/anms/issues/424) |  | no | CRIT-4
+| [#426 Production docker compose should only expose port 443](https://github.com/NASA-AMMOS/anms/issues/426) |  | yes | CRIT-3
+| [#427 Resolve vulnerability VDP-3315](https://github.com/NASA-AMMOS/anms/issues/427) |  | yes | CRIT-2
+| [#428 Resolve vulnerability VDP-3322](https://github.com/NASA-AMMOS/anms/issues/428) |  | yes | CRIT-4
 
 Total: 7
 
