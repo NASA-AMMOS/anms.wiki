@@ -14,6 +14,8 @@ This release includes the following categories of changes:
 * CRIT-3 and CRIT-4 bug fixes from issues identified in ANMS v3.0 testing and from user input
 * Updates to third-party libraries 
 
+Moreover, this release will include a change in the formal documentation review process, marking a shift from doing doc review within the internal JPL system to using the [anms-docs](https://github.com/NASA-AMMOS/anms-docs) repo, to keep doc review as open source as possible. 
+
 Note that this release will include some funding from outside sources. 
 
 # Release Customers
